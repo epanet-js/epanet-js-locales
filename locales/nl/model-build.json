@@ -16,7 +16,10 @@
     "buildAnyway": "Toch bouwen",
     "keepEditing": "Blijven bewerken",
     "unmappedLayersWarning": "Er zijn geen attributen gekoppeld voor {{1}}, dus worden ze gebouwd met standaardwaarden.",
-    "backToLayerAssignment": "Laagtoewijzing"
+    "backToLayerAssignment": "Laagtoewijzing",
+    "defaultValue": "Standaard",
+    "fromSetting": "Van instelling",
+    "selectValues": "Selecteer..."
   },
   "attributes": {
     "year": "Installatiejaar",

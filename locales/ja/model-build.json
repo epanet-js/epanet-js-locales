@@ -16,7 +16,10 @@
     "buildAnyway": "とにかく構築",
     "keepEditing": "編集を続ける",
     "unmappedLayersWarning": "{{1}}に属性がマッピングされていないため、デフォルト値で構築されます。",
-    "backToLayerAssignment": "レイヤー割り当て"
+    "backToLayerAssignment": "レイヤー割り当て",
+    "defaultValue": "デフォルト",
+    "fromSetting": "設定から",
+    "selectValues": "選択..."
   },
   "attributes": {
     "year": "設置年",

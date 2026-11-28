@@ -16,7 +16,10 @@
     "buildAnyway": "Construir de todos modos",
     "keepEditing": "Mantener edición",
     "unmappedLayersWarning": "No se han mapeado atributos para {{1}}, por lo que se construirán con valores predeterminados.",
-    "backToLayerAssignment": "Asignación de capas"
+    "backToLayerAssignment": "Asignación de capas",
+    "defaultValue": "Predeterminado",
+    "fromSetting": "Desde la configuración",
+    "selectValues": "Seleccionar..."
   },
   "attributes": {
     "year": "Año de instalación",

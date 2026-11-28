@@ -16,7 +16,10 @@
     "buildAnyway": "Bangun saja",
     "keepEditing": "Lanjutkan mengedit",
     "unmappedLayersWarning": "Tidak ada atribut yang dipetakan untuk {{1}}, jadi mereka akan dibangun dengan nilai default.",
-    "backToLayerAssignment": "Penugasan lapisan"
+    "backToLayerAssignment": "Penugasan lapisan",
+    "defaultValue": "Default",
+    "fromSetting": "Dari pengaturan",
+    "selectValues": "Pilih..."
   },
   "attributes": {
     "year": "Tahun pemasangan",

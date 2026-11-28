@@ -150,6 +150,9 @@
       "selectedCount_one": "{{count}} selected",
       "selectedCount_other": "{{count}} selected"
     },
+    "selectValues": "Select...",
+    "defaultValue": "Default",
+    "fromSetting": "From setting",
     "backToLayerAssignment": "Layer assignment"
   },
   "buildProgress": {

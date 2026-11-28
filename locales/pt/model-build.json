@@ -16,7 +16,10 @@
     "buildAnyway": "Construir mesmo assim",
     "keepEditing": "Continuar editando",
     "unmappedLayersWarning": "Nenhum atributo é mapeado para {{1}}, então eles serão construídos com valores padrão.",
-    "backToLayerAssignment": "Atribuição de camadas"
+    "backToLayerAssignment": "Atribuição de camadas",
+    "defaultValue": "Padrão",
+    "fromSetting": "Da configuração",
+    "selectValues": "Selecionar..."
   },
   "attributes": {
     "year": "Ano de instalação",
