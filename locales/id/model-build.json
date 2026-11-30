@@ -19,7 +19,10 @@
     "backToLayerAssignment": "Penugasan lapisan",
     "defaultValue": "Default",
     "fromSetting": "Dari pengaturan",
-    "selectValues": "Pilih..."
+    "selectValues": "Pilih...",
+    "addValveType": "Tambah jenis katup",
+    "removeValveType": "Hapus {{1}}",
+    "valveType": "Jenis katup"
   },
   "attributes": {
     "year": "Tahun pemasangan",
@@ -360,5 +363,14 @@
   },
   "resizeColumn": "Ubah ukuran kolom",
   "paidFeature": "Fitur berbayar",
-  "upgrade": "Tingkatkan"
+  "upgrade": "Tingkatkan",
+  "valveKind": {
+    "fcv": "Katup Kontrol Aliran",
+    "gpv": "Katup Serbaguna",
+    "pbv": "Katup Pemutus Tekanan",
+    "pcv": "Katup Kontrol Posisi",
+    "prv": "Katup Pengurang Tekanan",
+    "psv": "Katup Penjaga Tekanan",
+    "tcv": "Katup Kontrol Throttle"
+  }
 }

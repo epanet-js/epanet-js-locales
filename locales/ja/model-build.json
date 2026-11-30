@@ -19,7 +19,10 @@
     "backToLayerAssignment": "レイヤー割り当て",
     "defaultValue": "デフォルト",
     "fromSetting": "設定から",
-    "selectValues": "選択..."
+    "selectValues": "選択...",
+    "addValveType": "弁タイプを追加",
+    "removeValveType": "{{1}} を削除",
+    "valveType": "弁タイプ"
   },
   "attributes": {
     "year": "設置年",
@@ -360,5 +363,14 @@
   },
   "resizeColumn": "列のサイズを変更",
   "paidFeature": "有料機能",
-  "upgrade": "アップグレード"
+  "upgrade": "アップグレード",
+  "valveKind": {
+    "fcv": "流量制御弁",
+    "gpv": "一般用途弁",
+    "pbv": "減圧弁",
+    "pcv": "位置制御弁",
+    "prv": "減圧弁",
+    "psv": "圧力維持弁",
+    "tcv": "スロットル制御弁"
+  }
 }

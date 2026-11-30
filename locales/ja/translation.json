@@ -2466,5 +2466,6 @@
     }
   },
   "legendCollapsed": "凡例を表示",
-  "alertExportInpLsxLevelOpeningValves": "連続的な調整を行うレベルベースの弁"
+  "alertExportInpLsxLevelOpeningValves": "連続的な調整を行うレベルベースの弁",
+  "copied": "コピーしました"
 }

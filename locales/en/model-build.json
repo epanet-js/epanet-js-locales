@@ -153,6 +153,9 @@
     "selectValues": "Select...",
     "defaultValue": "Default",
     "fromSetting": "From setting",
+    "addValveType": "Add valve type",
+    "valveType": "Valve type",
+    "removeValveType": "Remove {{1}}",
     "backToLayerAssignment": "Layer assignment"
   },
   "buildProgress": {
@@ -349,6 +352,15 @@
     "open": "Open",
     "closed": "Closed",
     "active": "Active"
+  },
+  "valveKind": {
+    "prv": "Pressure Reducing Valve",
+    "psv": "Pressure Sustaining Valve",
+    "fcv": "Flow Control Valve",
+    "pbv": "Pressure Breaker Valve",
+    "tcv": "Throttle Control Valve",
+    "gpv": "General Purpose Valve",
+    "pcv": "Positional Control Valve"
   },
   "pump": {
     "on": "On",

@@ -19,7 +19,10 @@
     "backToLayerAssignment": "Attribution des couches",
     "defaultValue": "Défaut",
     "fromSetting": "Depuis réglage",
-    "selectValues": "Sélectionner..."
+    "selectValues": "Sélectionner...",
+    "addValveType": "Ajouter un type de vanne",
+    "removeValveType": "Supprimer {{1}}",
+    "valveType": "Type de vanne"
   },
   "attributes": {
     "year": "Année d'installation",
@@ -360,5 +363,14 @@
   },
   "resizeColumn": "Redimensionner la colonne",
   "paidFeature": "Fonctionnalité payante",
-  "upgrade": "Upgrade"
+  "upgrade": "Upgrade",
+  "valveKind": {
+    "fcv": "Vanne de Contrôle de Débit",
+    "gpv": "Vanne à Usage Général",
+    "pbv": "Vanne Briseuse de Pression",
+    "pcv": "Vanne de Contrôle de Position",
+    "prv": "Vanne Réductrice de Pression",
+    "psv": "Vanne de Maintien de Pression",
+    "tcv": "Vanne de Contrôle par Étranglement"
+  }
 }

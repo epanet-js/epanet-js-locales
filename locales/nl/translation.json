@@ -2466,5 +2466,6 @@
     }
   },
   "legendCollapsed": "Legenda tonen",
-  "alertExportInpLsxLevelOpeningValves": "Niveaugebaseerde ventielen met continue regeling"
+  "alertExportInpLsxLevelOpeningValves": "Niveaugebaseerde ventielen met continue regeling",
+  "copied": "Gekopieerd"
 }

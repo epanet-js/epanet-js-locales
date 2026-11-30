@@ -19,7 +19,10 @@
     "backToLayerAssignment": "Atribuição de camadas",
     "defaultValue": "Padrão",
     "fromSetting": "Da configuração",
-    "selectValues": "Selecionar..."
+    "selectValues": "Selecionar...",
+    "addValveType": "Adicionar tipo de válvula",
+    "removeValveType": "Remover {{1}}",
+    "valveType": "Tipo de Válvula"
   },
   "attributes": {
     "year": "Ano de instalação",
@@ -360,5 +363,14 @@
   },
   "resizeColumn": "Redimensionar coluna",
   "paidFeature": "Recurso pago",
-  "upgrade": "Atualizar"
+  "upgrade": "Atualizar",
+  "valveKind": {
+    "fcv": "Válvula de Controle de Vazão",
+    "gpv": "Válvula de Uso Geral",
+    "pbv": "Válvula Quebra-Pressão",
+    "pcv": "Válvula de Controle Posicional",
+    "prv": "Válvula Redutora de Pressão",
+    "psv": "Válvula Sustentadora de Pressão",
+    "tcv": "Válvula de Controle por Estrangulamento"
+  }
 }

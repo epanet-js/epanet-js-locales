@@ -19,7 +19,10 @@
     "backToLayerAssignment": "Laagtoewijzing",
     "defaultValue": "Standaard",
     "fromSetting": "Van instelling",
-    "selectValues": "Selecteer..."
+    "selectValues": "Selecteer...",
+    "addValveType": "Ventieltype toevoegen",
+    "removeValveType": "{{1}} verwijderen",
+    "valveType": "Ventieltype"
   },
   "attributes": {
     "year": "Installatiejaar",
@@ -360,5 +363,14 @@
   },
   "resizeColumn": "Kolomgrootte wijzigen",
   "paidFeature": "Betaalde functie",
-  "upgrade": "Upgraden"
+  "upgrade": "Upgraden",
+  "valveKind": {
+    "fcv": "Volumeregelventiel",
+    "gpv": "Algemeen Doel Ventiel",
+    "pbv": "Overdrukventiel",
+    "pcv": "Positieregelventiel",
+    "prv": "Drukreduceerventiel",
+    "psv": "Drukhoudventiel",
+    "tcv": "Smoorventiel"
+  }
 }

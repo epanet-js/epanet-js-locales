@@ -19,7 +19,10 @@
     "backToLayerAssignment": "Asignación de capas",
     "defaultValue": "Predeterminado",
     "fromSetting": "Desde la configuración",
-    "selectValues": "Seleccionar..."
+    "selectValues": "Seleccionar...",
+    "addValveType": "Añadir tipo de válvula",
+    "removeValveType": "Eliminar {{1}}",
+    "valveType": "Tipo de válvula"
   },
   "attributes": {
     "year": "Año de instalación",
@@ -360,5 +363,14 @@
   },
   "resizeColumn": "Redimensionar columna",
   "paidFeature": "Función de pago",
-  "upgrade": "Mejorar cuenta"
+  "upgrade": "Mejorar cuenta",
+  "valveKind": {
+    "fcv": "Válvula de Control de Caudal",
+    "gpv": "Válvula de Propósito General",
+    "pbv": "Válvula Rompedora de Presión",
+    "pcv": "Válvula de Control Posicional",
+    "prv": "Válvula Reductora de Presión",
+    "psv": "Válvula de Mantenimiento de Presión",
+    "tcv": "Válvula de Regulación por Estrangulamiento"
+  }
 }

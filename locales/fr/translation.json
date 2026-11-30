@@ -2466,5 +2466,6 @@
     }
   },
   "legendCollapsed": "Afficher la légende",
-  "alertExportInpLsxLevelOpeningValves": "Vannes basées sur le niveau avec régulation continue"
+  "alertExportInpLsxLevelOpeningValves": "Vannes basées sur le niveau avec régulation continue",
+  "copied": "Copié"
 }

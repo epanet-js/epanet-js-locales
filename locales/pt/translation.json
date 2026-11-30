@@ -2466,5 +2466,6 @@
     }
   },
   "legendCollapsed": "Mostrar legenda",
-  "alertExportInpLsxLevelOpeningValves": "Válvulas baseadas em nível com regulagem contínua"
+  "alertExportInpLsxLevelOpeningValves": "Válvulas baseadas em nível com regulagem contínua",
+  "copied": "Copiado"
 }
