@@ -2469,5 +2469,7 @@
   "alertExportInpLsxLevelOpeningValves": "Niveaugebaseerde ventielen met continue regeling",
   "copied": "Gekopieerd",
   "madeBy": "Door",
-  "recents": "Recents"
+  "recents": "Recents",
+  "createProject": "Project aanmaken",
+  "recommended": "aanbevolen"
 }

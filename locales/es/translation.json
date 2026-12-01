@@ -2476,5 +2476,7 @@
   "alertExportInpLsxLevelOpeningValves": "Válvulas basadas en nivel con regulación continua",
   "copied": "Copiado",
   "madeBy": "Por",
-  "recents": "Recientes"
+  "recents": "Recientes",
+  "createProject": "Crear proyecto",
+  "recommended": "recomendado"
 }

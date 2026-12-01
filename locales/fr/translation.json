@@ -2469,5 +2469,7 @@
   "alertExportInpLsxLevelOpeningValves": "Vannes basées sur le niveau avec régulation continue",
   "copied": "Copié",
   "madeBy": "Par",
-  "recents": "Récents"
+  "recents": "Récents",
+  "createProject": "Créer un projet",
+  "recommended": "recommandé"
 }

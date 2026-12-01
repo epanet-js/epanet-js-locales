@@ -2469,5 +2469,7 @@
   "alertExportInpLsxLevelOpeningValves": "連続的な調整を行うレベルベースの弁",
   "copied": "コピーしました",
   "madeBy": "作成者",
-  "recents": "最近"
+  "recents": "最近",
+  "createProject": "プロジェクトを作成",
+  "recommended": "推奨"
 }
