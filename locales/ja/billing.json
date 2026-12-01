@@ -130,6 +130,35 @@
       "openApp": "epanet-jsを開く",
       "paidFeatures": "モデルが取り込まれたら、シナリオ、モデル検証、スクリプト実行などの有料機能を試してみてください。そこでepanet-jsの真価がわかります。",
       "subject": "epanet-jsのトライアル期間が開始しました"
-    }
+    },
+    "unsubscribe": "これらのメールが不要ですか？",
+    "unsubscribeLink": "購読解除"
+  },
+  "invalidUnsubscribeLink": {
+    "detail": "このリンクは不完全です。メール内の購読解除リンクを使用してください。",
+    "title": "無効な購読解除リンク"
+  },
+  "resubscribed": {
+    "action": "購読解除",
+    "detail": "epanet-jsのトライアルに関するメールは引き続き届きます。",
+    "title": "購読を再開しました"
+  },
+  "resubscribeFailed": {
+    "detail": "購読を再開する際に問題が発生しました。もう一度お試しください。",
+    "title": "購読の再開に失敗しました"
+  },
+  "unsubscribe": {
+    "action": "購読解除",
+    "detail": "epanet-jsのトライアルに関するメールは停止されます。",
+    "title": "トライアルメールの購読解除"
+  },
+  "unsubscribed": {
+    "action": "再度購読する",
+    "detail": "epanet-jsのトライアルに関するメールはこれ以上届きません。",
+    "title": "購読を解除しました"
+  },
+  "unsubscribeFailed": {
+    "detail": "購読解除中に問題が発生しました。もう一度お試しいただくか、メールに返信していただければリストから削除いたします。",
+    "title": "購読解除に失敗しました"
   }
 }

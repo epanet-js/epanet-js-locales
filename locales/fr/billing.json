@@ -130,6 +130,35 @@
       "openApp": "Ouvrir epanet-js",
       "paidFeatures": "Une fois votre modèle importé, essayez les fonctionnalités payantes comme les scénarios, la validation de modèle et l'exécution de scripts. C'est là que vous verrez ce qu'epanet-js peut vraiment faire.",
       "subject": "Votre essai epanet-js a commencé"
-    }
+    },
+    "unsubscribe": "Vous ne voulez pas ces e-mails ?",
+    "unsubscribeLink": "Désinscription"
+  },
+  "invalidUnsubscribeLink": {
+    "detail": "Ce lien est incomplet. Utilisez le lien de désinscription de l'e-mail lui-même.",
+    "title": "Lien de désinscription invalide"
+  },
+  "resubscribed": {
+    "action": "Se désabonner",
+    "detail": "Vous continuerez à recevoir des e-mails concernant votre essai epanet-js.",
+    "title": "Vous êtes de nouveau abonné"
+  },
+  "resubscribeFailed": {
+    "detail": "Un problème est survenu lors de votre réabonnement. Veuillez réessayer.",
+    "title": "Échec du réabonnement"
+  },
+  "unsubscribe": {
+    "action": "Se désabonner",
+    "detail": "Vous ne recevrez plus d'e-mails concernant votre essai epanet-js.",
+    "title": "Se désabonner des e-mails d'essai"
+  },
+  "unsubscribed": {
+    "action": "S'abonner de nouveau",
+    "detail": "Vous ne recevrez plus d'e-mails concernant votre essai epanet-js.",
+    "title": "Vous êtes désabonné"
+  },
+  "unsubscribeFailed": {
+    "detail": "Un problème est survenu lors de votre désabonnement. Veuillez réessayer, ou répondez à l'e-mail et nous vous retirerons de la liste.",
+    "title": "Échec de la désinscription"
   }
 }

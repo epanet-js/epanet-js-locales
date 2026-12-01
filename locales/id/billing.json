@@ -130,6 +130,35 @@
       "openApp": "Buka epanet-js",
       "paidFeatures": "Setelah model Anda dimasukkan, coba fitur berbayar seperti skenario, validasi model, dan menjalankan skrip di dalamnya. Di situlah Anda akan melihat apa yang sebenarnya bisa dilakukan epanet-js.",
       "subject": "Uji coba epanet-js Anda telah dimulai"
-    }
+    },
+    "unsubscribe": "Tidak ingin menerima email ini?",
+    "unsubscribeLink": "Berhenti berlangganan"
+  },
+  "invalidUnsubscribeLink": {
+    "detail": "Tautan ini tidak lengkap. Gunakan tautan berhenti berlangganan dari email itu sendiri.",
+    "title": "Tautan berhenti berlangganan tidak valid"
+  },
+  "resubscribed": {
+    "action": "Berhenti berlangganan",
+    "detail": "Anda akan terus menerima email tentang uji coba epanet-js Anda.",
+    "title": "Anda sudah berlangganan lagi"
+  },
+  "resubscribeFailed": {
+    "detail": "Terjadi kesalahan saat berlangganan Anda lagi. Silakan coba lagi.",
+    "title": "Gagal berlangganan lagi"
+  },
+  "unsubscribe": {
+    "action": "Berhenti berlangganan",
+    "detail": "Anda tidak akan lagi menerima email tentang uji coba epanet-js Anda.",
+    "title": "Berhenti berlangganan dari email uji coba"
+  },
+  "unsubscribed": {
+    "action": "Berlangganan lagi",
+    "detail": "Anda tidak akan lagi menerima email tentang uji coba epanet-js Anda.",
+    "title": "Anda sudah berhenti berlangganan"
+  },
+  "unsubscribeFailed": {
+    "detail": "Terjadi kesalahan saat menghentikan langganan Anda. Silakan coba lagi, atau balas email tersebut dan kami akan menghapus Anda dari daftar.",
+    "title": "Gagal berhenti berlangganan"
   }
 }

@@ -92,9 +92,7 @@
     "showingAll": "Exibindo todas as {{1}} feições",
     "showingFirst": "Exibindo as primeiras 100 de {{1}} feições",
     "yearParseHelp": "Não foi possível ler um ano a partir deste valor. Mapeie uma propriedade que contenha um ano de 4 dígitos. Formatos suportados incluem: 2004, 1960-10-29, 29/10/1960, 1960-01-01T00:00:00Z",
-    "statusParseHelp": "Não foi possível ler um estado de \"{{1}}\". Será importado como {{2}}. Valores suportados: {{3}}.",
-    "valveSettingParseHelp": "Não foi possível ler um número de \"{{1}}\". A configuração será importada como ausente. Mapeie uma propriedade que contenha um número.",
-    "valveTypeParseHelp": "Não foi possível ler um tipo de válvula de \"{{1}}\". Será importado como {{2}}. Valores suportados: {{3}}."
+    "valveSettingParseHelp": "Não foi possível ler um número de \"{{1}}\". A configuração será importada como ausente. Mapeie uma propriedade que contenha um número."
   },
   "elements": {
     "nodes": "Nós",

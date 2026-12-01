@@ -105,11 +105,40 @@
     "title": "Billing details unavailable",
     "detail": "Something went wrong opening your billing details. Please try again."
   },
+  "unsubscribe": {
+    "title": "Unsubscribe from trial emails",
+    "detail": "You'll stop getting emails about your epanet-js trial.",
+    "action": "Unsubscribe"
+  },
+  "unsubscribed": {
+    "title": "You're unsubscribed",
+    "detail": "You won't get any more emails about your epanet-js trial.",
+    "action": "Subscribe again"
+  },
+  "resubscribed": {
+    "title": "You're subscribed again",
+    "detail": "You'll keep getting emails about your epanet-js trial.",
+    "action": "Unsubscribe"
+  },
+  "invalidUnsubscribeLink": {
+    "title": "Invalid unsubscribe link",
+    "detail": "This link is incomplete. Use the unsubscribe link from the email itself."
+  },
+  "unsubscribeFailed": {
+    "title": "Unsubscribe failed",
+    "detail": "Something went wrong unsubscribing you. Please try again, or reply to the email and we'll take you off the list."
+  },
+  "resubscribeFailed": {
+    "title": "Subscribe again failed",
+    "detail": "Something went wrong subscribing you again. Please try again."
+  },
   "trialEmails": {
     "greeting": "Hi,",
     "signOff": "Cheers\n{{name}}",
     "upgradeHere": "You can upgrade from here:",
     "choosePlan": "Choose a plan",
+    "unsubscribe": "Don't want these emails?",
+    "unsubscribeLink": "Unsubscribe",
     "welcome": {
       "subject": "Your epanet-js trial has started",
       "intro": "Thanks for starting your epanet-js trial. You have {{days}} days to try it on your own networks, and there's no card to add.",

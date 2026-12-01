@@ -92,9 +92,7 @@
     "showingAll": "Affichage de toutes les {{1}} entités",
     "showingFirst": "Affichage des 100 premières des {{1}} entités",
     "yearParseHelp": "Nous n'avons pas pu lire une année à partir de cette valeur. Mappez une propriété qui contient une année à 4 chiffres. Les formats pris en charge incluent : 2004, 1960-10-29, 29/10/1960, 1960-01-01T00:00:00Z",
-    "statusParseHelp": "Nous n'avons pas pu lire un état depuis \"{{1}}\". Il sera importé comme {{2}}. Valeurs prises en charge : {{3}}.",
-    "valveSettingParseHelp": "Nous n'avons pas pu lire un nombre depuis \"{{1}}\". Le réglage sera importé comme manquant. Mappez une propriété qui contient un nombre.",
-    "valveTypeParseHelp": "Nous n'avons pas pu lire un type de vanne depuis \"{{1}}\". Il sera importé comme {{2}}. Valeurs prises en charge : {{3}}."
+    "valveSettingParseHelp": "Nous n'avons pas pu lire un nombre depuis \"{{1}}\". Le réglage sera importé comme manquant. Mappez une propriété qui contient un nombre."
   },
   "elements": {
     "nodes": "Nœuds",

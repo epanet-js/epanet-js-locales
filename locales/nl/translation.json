@@ -2467,5 +2467,7 @@
   },
   "legendCollapsed": "Legenda tonen",
   "alertExportInpLsxLevelOpeningValves": "Niveaugebaseerde ventielen met continue regeling",
-  "copied": "Gekopieerd"
+  "copied": "Gekopieerd",
+  "madeBy": "Door",
+  "recents": "Recents"
 }

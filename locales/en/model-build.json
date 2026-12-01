@@ -295,8 +295,6 @@
     "legendNormal": "Normal text = mapped data,",
     "legendDefault": "italic text = default values",
     "yearParseHelp": "We couldn't read a year from this value. Map a property that contains a 4-digit year. Supported formats include: 2004, 1960-10-29, 29/10/1960, 1960-01-01T00:00:00Z",
-    "statusParseHelp": "We couldn't read a status from \"{{1}}\". It will be imported as {{2}}. Supported values: {{3}}.",
-    "valveTypeParseHelp": "We couldn't read a valve type from \"{{1}}\". It will be imported as {{2}}. Supported values: {{3}}.",
     "valveSettingParseHelp": "We couldn't read a number from \"{{1}}\". The setting will be imported as missing. Map a property that contains a number."
   },
   "projection": {

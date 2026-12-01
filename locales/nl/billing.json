@@ -130,6 +130,35 @@
       "openApp": "Open epanet-js",
       "paidFeatures": "Zodra uw model is ingeladen, probeer dan betaalde functies zoals scenario's, modelvalidatie en het uitvoeren van scripts erop. Dat is waar u zult zien wat epanet-js echt kan doen.",
       "subject": "Uw epanet-js proefperiode is gestart"
-    }
+    },
+    "unsubscribe": "Wilt u deze e-mails niet?",
+    "unsubscribeLink": "Afmelden"
+  },
+  "invalidUnsubscribeLink": {
+    "detail": "Deze link is onvolledig. Gebruik de afmeldlink uit de e-mail zelf.",
+    "title": "Ongeldige afmeldlink"
+  },
+  "resubscribed": {
+    "action": "Afmelden",
+    "detail": "U blijft e-mails ontvangen over uw epanet-js proefperiode.",
+    "title": "U bent weer geabonneerd"
+  },
+  "resubscribeFailed": {
+    "detail": "Er is iets misgegaan bij het opnieuw abonneren. Probeer het opnieuw.",
+    "title": "Opnieuw abonneren mislukt"
+  },
+  "unsubscribe": {
+    "action": "Afmelden",
+    "detail": "U ontvangt geen e-mails meer over uw epanet-js proefperiode.",
+    "title": "Afmelden voor proef-e-mails"
+  },
+  "unsubscribed": {
+    "action": "Opnieuw abonneren",
+    "detail": "U ontvangt geen e-mails meer over uw epanet-js proefperiode.",
+    "title": "U bent afgemeld"
+  },
+  "unsubscribeFailed": {
+    "detail": "Er is iets misgegaan bij het afmelden. Probeer het opnieuw, of antwoord op de e-mail en we halen u van de lijst.",
+    "title": "Afmelden mislukt"
   }
 }

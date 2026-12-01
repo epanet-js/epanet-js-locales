@@ -2467,5 +2467,7 @@
   },
   "legendCollapsed": "Tampilkan legenda",
   "alertExportInpLsxLevelOpeningValves": "Katup berbasis level dengan regulasi berkelanjutan",
-  "copied": "Disalin"
+  "copied": "Disalin",
+  "madeBy": "Oleh",
+  "recents": "Terbaru"
 }

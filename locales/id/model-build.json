@@ -92,9 +92,7 @@
     "showingAll": "Menampilkan semua {{1}} fitur",
     "showingFirst": "Menampilkan 100 pertama dari {{1}} fitur",
     "yearParseHelp": "Kami tidak dapat membaca tahun dari nilai ini. Petakan properti yang berisi tahun 4 digit. Format yang didukung meliputi: 2004, 1960-10-29, 29/10/1960, 1960-01-01T00:00:00Z",
-    "statusParseHelp": "Kami tidak dapat membaca status dari \"{{1}}\". Ini akan diimpor sebagai {{2}}. Nilai yang didukung: {{3}}.",
-    "valveSettingParseHelp": "Kami tidak dapat membaca angka dari \"{{1}}\". Pengaturan akan diimpor sebagai hilang. Petakan properti yang berisi angka.",
-    "valveTypeParseHelp": "Kami tidak dapat membaca jenis katup dari \"{{1}}\". Ini akan diimpor sebagai {{2}}. Nilai yang didukung: {{3}}."
+    "valveSettingParseHelp": "Kami tidak dapat membaca angka dari \"{{1}}\". Pengaturan akan diimpor sebagai hilang. Petakan properti yang berisi angka."
   },
   "elements": {
     "nodes": "Sambungan",

@@ -2474,5 +2474,7 @@
   },
   "legendCollapsed": "Mostrar leyenda",
   "alertExportInpLsxLevelOpeningValves": "Válvulas basadas en nivel con regulación continua",
-  "copied": "Copiado"
+  "copied": "Copiado",
+  "madeBy": "Por",
+  "recents": "Recientes"
 }

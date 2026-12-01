@@ -130,6 +130,35 @@
       "openApp": "Abrir epanet-js",
       "paidFeatures": "Una vez que tengas tu modelo, prueba las funciones de pago como escenarios, validación del modelo y ejecución de scripts. Ahí es donde verás de lo que epanet-js es realmente capaz.",
       "subject": "Tu prueba de epanet-js ha comenzado"
-    }
+    },
+    "unsubscribe": "¿No quieres estos correos electrónicos?",
+    "unsubscribeLink": "Darse de baja"
+  },
+  "invalidUnsubscribeLink": {
+    "detail": "Este enlace está incompleto. Usa el enlace para darte de baja del propio correo electrónico.",
+    "title": "Enlace de cancelación de suscripción inválido"
+  },
+  "resubscribed": {
+    "action": "Darse de baja",
+    "detail": "Seguirás recibiendo correos electrónicos sobre tu prueba de epanet-js.",
+    "title": "Estás suscrito de nuevo"
+  },
+  "resubscribeFailed": {
+    "detail": "Algo salió mal al volverte a suscribir. Por favor, inténtalo de nuevo.",
+    "title": "Error al volver a suscribir"
+  },
+  "unsubscribe": {
+    "action": "Darse de baja",
+    "detail": "Dejarás de recibir correos electrónicos sobre tu prueba de epanet-js.",
+    "title": "Darse de baja de los correos electrónicos de la prueba"
+  },
+  "unsubscribed": {
+    "action": "Suscribirse de nuevo",
+    "detail": "No recibirás más correos electrónicos sobre tu prueba de epanet-js.",
+    "title": "Estás dado de baja"
+  },
+  "unsubscribeFailed": {
+    "detail": "Algo salió mal al darte de baja. Por favor, inténtalo de nuevo, o responde al correo electrónico y te eliminaremos de la lista.",
+    "title": "Error al darse de baja"
   }
 }

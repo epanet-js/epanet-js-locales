@@ -130,6 +130,35 @@
       "openApp": "Abrir epanet-js",
       "paidFeatures": "Assim que seu modelo estiver pronto, experimente recursos pagos como cenários, validação de modelo e execução de scripts. É aí que você verá o que o epanet-js realmente pode fazer.",
       "subject": "Seu teste do epanet-js foi iniciado"
-    }
+    },
+    "unsubscribe": "Não quer esses e-mails?",
+    "unsubscribeLink": "Cancelar inscrição"
+  },
+  "invalidUnsubscribeLink": {
+    "detail": "Este link está incompleto. Use o link de cancelamento de inscrição do próprio e-mail.",
+    "title": "Link de cancelamento de inscrição inválido"
+  },
+  "resubscribed": {
+    "action": "Cancelar inscrição",
+    "detail": "Você continuará recebendo e-mails sobre seu teste do epanet-js.",
+    "title": "Você está inscrito novamente"
+  },
+  "resubscribeFailed": {
+    "detail": "Algo deu errado ao inscrevê-lo novamente. Por favor, tente novamente.",
+    "title": "Falha ao inscrever-se novamente"
+  },
+  "unsubscribe": {
+    "action": "Cancelar inscrição",
+    "detail": "Você deixará de receber e-mails sobre seu teste do epanet-js.",
+    "title": "Cancelar inscrição de e-mails de teste"
+  },
+  "unsubscribed": {
+    "action": "Inscrever-se novamente",
+    "detail": "Você não receberá mais e-mails sobre seu teste do epanet-js.",
+    "title": "Você está com a inscrição cancelada"
+  },
+  "unsubscribeFailed": {
+    "detail": "Algo deu errado ao cancelar sua inscrição. Por favor, tente novamente, ou responda ao e-mail e nós o removeremos da lista.",
+    "title": "Falha ao cancelar inscrição"
   }
 }
