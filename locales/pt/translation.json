@@ -2005,7 +2005,11 @@
       "valveParallelRegulatorUnsupported_one": "1 Válvula reguladora funciona em paralelo com uma maior entre os mesmos nós, o que o EPANET não consegue resolver, então foi importada fechada",
       "valveParallelRegulatorUnsupported_other": "{{count}} Válvulas reguladoras funcionam em paralelo com uma maior entre os mesmos nós, o que o EPANET não consegue resolver, então foram importadas fechadas",
       "selectionSetGroupUnreadable_one": "1 Pasta de conjunto de seleção não pôde ser colocada na árvore de pastas, então seu conteúdo foi importado no nível superior",
-      "selectionSetGroupUnreadable_other": "{{count}} Pastas de conjunto de seleção não puderam ser colocadas na árvore de pastas, então seus conteúdos foram importados no nível superior"
+      "selectionSetGroupUnreadable_other": "{{count}} Pastas de conjunto de seleção não puderam ser colocadas na árvore de pastas, então seus conteúdos foram importados no nível superior",
+      "customerPointConnectionUnresolved_one": "1 Ponto de consumo indica uma tubulação ou um nó ao qual não pôde ser conectado, portanto foi importado desconectado",
+      "customerPointConnectionUnresolved_other": "{{count}} Pontos de consumo indicam uma tubulação ou um nó aos quais não puderam ser conectados, portanto foram importados desconectados",
+      "customerPointDemandPatternUnreadable_one": "1 Ponto de consumo possui uma demanda cujo padrão não pôde ser lido, portanto a demanda não foi importada",
+      "customerPointDemandPatternUnreadable_other": "{{count}} Pontos de consumo possuem demandas cujos padrões não puderam ser lidos, portanto essas demandas não foram importadas"
     },
     "paywall": {
       "captions": {
@@ -2471,5 +2475,13 @@
   "madeBy": "Por",
   "recents": "Recentes",
   "createProject": "Criar projeto",
-  "recommended": "recomendado"
+  "recommended": "recomendado",
+  "welcomeModelBuild": {
+    "newBuild": "Nova construção",
+    "signIn": "Entrar",
+    "signInNote": "A construção a partir de GIS requer uma conta gratuita. Contas gratuitas recebem o construtor de modelo básico.",
+    "unitSystem": "Sistema de unidades",
+    "untitledBuild": "Construção sem título",
+    "usCustomary": "Sistema americano"
+  }
 }

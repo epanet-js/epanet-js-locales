@@ -2005,7 +2005,11 @@
       "valveParallelRegulatorUnsupported_one": "1 Katup pengatur berjalan paralel dengan yang lebih besar di antara node yang sama, yang tidak dapat dipecahkan oleh EPANET, jadi diimpor dalam keadaan tertutup",
       "valveParallelRegulatorUnsupported_other": "{{count}} Katup pengatur berjalan paralel dengan yang lebih besar di antara node yang sama, yang tidak dapat dipecahkan oleh EPANET, jadi diimpor dalam keadaan tertutup",
       "selectionSetGroupUnreadable_one": "1 Folder set pilihan tidak dapat ditempatkan dalam struktur folder, sehingga isinya diimpor di tingkat teratas",
-      "selectionSetGroupUnreadable_other": "{{count}} Folder set pilihan tidak dapat ditempatkan dalam struktur folder, sehingga isinya diimpor di tingkat teratas"
+      "selectionSetGroupUnreadable_other": "{{count}} Folder set pilihan tidak dapat ditempatkan dalam struktur folder, sehingga isinya diimpor di tingkat teratas",
+      "customerPointConnectionUnresolved_one": "1 Titik pelanggan menyebutkan pipa atau node yang tidak dapat dihubungkan, jadi diimpor dalam keadaan tidak terhubung",
+      "customerPointConnectionUnresolved_other": "{{count}} Titik pelanggan menyebutkan pipa atau node yang tidak dapat dihubungkan, jadi diimpor dalam keadaan tidak terhubung",
+      "customerPointDemandPatternUnreadable_one": "1 Titik pelanggan memiliki kebutuhan yang polanya tidak dapat dibaca, jadi kebutuhan tersebut tidak diimpor",
+      "customerPointDemandPatternUnreadable_other": "{{count}} Titik pelanggan memiliki kebutuhan yang polanya tidak dapat dibaca, jadi kebutuhan tersebut tidak diimpor"
     },
     "paywall": {
       "captions": {
@@ -2471,5 +2475,13 @@
   "madeBy": "Oleh",
   "recents": "Terbaru",
   "createProject": "Buat proyek",
-  "recommended": "direkomendasikan"
+  "recommended": "direkomendasikan",
+  "welcomeModelBuild": {
+    "newBuild": "Build baru",
+    "signIn": "Masuk",
+    "signInNote": "Pembuatan dari GIS memerlukan akun gratis. Akun gratis mendapatkan pembangun model dasar.",
+    "unitSystem": "Sistem unit",
+    "untitledBuild": "Build tanpa judul",
+    "usCustomary": "Satuan AS"
+  }
 }

@@ -370,5 +370,7 @@
     "prv": "Drukreduceerventiel",
     "psv": "Drukhoudventiel",
     "tcv": "Smoorventiel"
-  }
+  },
+  "createProject": "Project aanmaken",
+  "loading": "Laden..."
 }

@@ -370,5 +370,7 @@
     "prv": "Katup Pengurang Tekanan",
     "psv": "Katup Penjaga Tekanan",
     "tcv": "Katup Kontrol Throttle"
-  }
+  },
+  "createProject": "Buat proyek",
+  "loading": "Memuat..."
 }

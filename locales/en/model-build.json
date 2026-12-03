@@ -43,6 +43,8 @@
     "continueAnyway": "Continue anyway",
     "keepEditing": "Keep editing"
   },
+  "createProject": "Create project",
+  "loading": "Loading...",
   "paidFeature": "Paid feature",
   "upgrade": "Upgrade",
   "layerAssignment": {

@@ -370,5 +370,7 @@
     "prv": "Válvula Redutora de Pressão",
     "psv": "Válvula Sustentadora de Pressão",
     "tcv": "Válvula de Controle por Estrangulamento"
-  }
+  },
+  "createProject": "Criar projeto",
+  "loading": "Carregando..."
 }

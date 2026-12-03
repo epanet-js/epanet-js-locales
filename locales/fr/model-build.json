@@ -370,5 +370,7 @@
     "prv": "Vanne Réductrice de Pression",
     "psv": "Vanne de Maintien de Pression",
     "tcv": "Vanne de Contrôle par Étranglement"
-  }
+  },
+  "createProject": "Créer un projet",
+  "loading": "Chargement..."
 }

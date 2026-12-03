@@ -2005,7 +2005,11 @@
       "valveParallelRegulatorUnsupported_one": "1 Vanne régulatrice fonctionne en parallèle avec une plus grande entre les mêmes nœuds, ce qu'EPANET ne peut pas résoudre, elle a donc été importée fermée",
       "valveParallelRegulatorUnsupported_other": "{{count}} Vannes régulatrices fonctionnent en parallèle avec une plus grande entre les mêmes nœuds, ce qu'EPANET ne peut pas résoudre, elles ont donc été importées fermées",
       "selectionSetGroupUnreadable_one": "1 dossier d'ensemble de sélection n'a pas pu être placé dans l'arborescence des dossiers, donc son contenu a été importé au niveau supérieur",
-      "selectionSetGroupUnreadable_other": "{{count}} dossiers d'ensembles de sélection n'ont pas pu être placés dans l'arborescence des dossiers, donc leur contenu a été importé au niveau supérieur"
+      "selectionSetGroupUnreadable_other": "{{count}} dossiers d'ensembles de sélection n'ont pas pu être placés dans l'arborescence des dossiers, donc leur contenu a été importé au niveau supérieur",
+      "customerPointConnectionUnresolved_one": "1 point de consommation nomme une conduite ou un nœud auquel il n'a pas pu être connecté, il a donc été importé non connecté",
+      "customerPointConnectionUnresolved_other": "{{count}} points de consommation nomment une conduite ou un nœud auxquels ils n'ont pas pu être connectés, ils ont donc été importés non connectés",
+      "customerPointDemandPatternUnreadable_one": "1 point de consommation a une demande dont le motif n'a pas pu être lu, donc la demande n'a pas été importée",
+      "customerPointDemandPatternUnreadable_other": "{{count}} points de consommation ont des demandes dont les motifs n'ont pas pu être lus, donc ces demandes n'ont pas été importées"
     },
     "paywall": {
       "captions": {
@@ -2471,5 +2475,13 @@
   "madeBy": "Par",
   "recents": "Récents",
   "createProject": "Créer un projet",
-  "recommended": "recommandé"
+  "recommended": "recommandé",
+  "welcomeModelBuild": {
+    "newBuild": "Nouvelle construction",
+    "signIn": "Se connecter",
+    "signInNote": "La construction à partir du SIG nécessite un compte gratuit. Les comptes gratuits disposent du générateur de modèle basique.",
+    "unitSystem": "Système d'unités",
+    "untitledBuild": "Construction sans titre",
+    "usCustomary": "Système américain"
+  }
 }

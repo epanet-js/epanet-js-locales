@@ -2005,7 +2005,11 @@
       "valveParallelRegulatorUnsupported_one": "1つの調整弁は、EPANETでは解決できない同じノード間でより大きな弁と並行して動作するため、閉鎖状態でインポートされました",
       "valveParallelRegulatorUnsupported_other": "{{count}}個の調整弁は、EPANETでは解決できない同じノード間でより大きな弁と並行して動作するため、閉鎖状態でインポートされました",
       "selectionSetGroupUnreadable_one": "選択セットフォルダー1件をフォルダーツリーに配置できなかったため、その内容はトップレベルにインポートされました",
-      "selectionSetGroupUnreadable_other": "{{count}} 件の選択セットフォルダーをフォルダーツリーに配置できなかったため、その内容はトップレベルにインポートされました"
+      "selectionSetGroupUnreadable_other": "{{count}} 件の選択セットフォルダーをフォルダーツリーに配置できなかったため、その内容はトップレベルにインポートされました",
+      "customerPointConnectionUnresolved_one": "1つの顧客ポイントが接続できなかった管またはノードを指定しているため、未接続としてインポートされました",
+      "customerPointConnectionUnresolved_other": "{{count}}個の顧客ポイントが接続できなかった管またはノードを指定しているため、未接続としてインポートされました",
+      "customerPointDemandPatternUnreadable_one": "1つの顧客ポイントにパターンを読み取れない需要があったため、その需要はインポートされませんでした",
+      "customerPointDemandPatternUnreadable_other": "{{count}}個の顧客ポイントにパターンを読み取れない需要があったため、それらの需要はインポートされませんでした"
     },
     "paywall": {
       "captions": {
@@ -2471,5 +2475,13 @@
   "madeBy": "作成者",
   "recents": "最近",
   "createProject": "プロジェクトを作成",
-  "recommended": "推奨"
+  "recommended": "推奨",
+  "welcomeModelBuild": {
+    "newBuild": "新規ビルド",
+    "signIn": "サインイン",
+    "signInNote": "GISからの構築には無料アカウントが必要です。無料アカウントでは基本モデルビルダーを利用できます。",
+    "unitSystem": "単位系",
+    "untitledBuild": "無題のビルド",
+    "usCustomary": "米国慣用単位"
+  }
 }

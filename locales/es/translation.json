@@ -2012,7 +2012,11 @@
       "valveParallelRegulatorUnsupported_one": "1 Válvula reguladora funciona en paralelo con una más grande entre los mismos nudos, que EPANET no puede resolver, por lo que fue importada cerrada",
       "valveParallelRegulatorUnsupported_other": "{{count}} Válvulas reguladoras funcionan en paralelo con una más grande entre los mismos nudos, que EPANET no puede resolver, por lo que fueron importadas cerradas",
       "selectionSetGroupUnreadable_one": "1 carpeta de conjunto de selección no pudo colocarse en el árbol de carpetas, por lo que su contenido fue importado al nivel superior",
-      "selectionSetGroupUnreadable_other": "{{count}} carpetas de conjuntos de selección no pudieron colocarse en el árbol de carpetas, por lo que su contenido fue importado al nivel superior"
+      "selectionSetGroupUnreadable_other": "{{count}} carpetas de conjuntos de selección no pudieron colocarse en el árbol de carpetas, por lo que su contenido fue importado al nivel superior",
+      "customerPointConnectionUnresolved_one": "1 punto de consumo nombra una tubería o un nudo al que no pudo conectarse, por lo que fue importado sin conexión",
+      "customerPointConnectionUnresolved_other": "{{count}} puntos de consumo nombran una tubería o un nudo a los que no pudieron conectarse, por lo que fueron importados sin conexión",
+      "customerPointDemandPatternUnreadable_one": "1 punto de consumo tiene una demanda cuyo patrón no pudo leerse, por lo que la demanda no fue importada",
+      "customerPointDemandPatternUnreadable_other": "{{count}} puntos de consumo tienen demandas cuyos patrones no pudieron leerse, por lo que esas demandas no fueron importadas"
     },
     "paywall": {
       "captions": {
@@ -2478,5 +2482,13 @@
   "madeBy": "Por",
   "recents": "Recientes",
   "createProject": "Crear proyecto",
-  "recommended": "recomendado"
+  "recommended": "recomendado",
+  "welcomeModelBuild": {
+    "newBuild": "Nueva construcción",
+    "signIn": "Iniciar sesión",
+    "signInNote": "La construcción a partir de GIS requiere una cuenta gratuita. Las cuentas gratuitas obtienen el constructor de modelos básico.",
+    "unitSystem": "Sistema de unidades",
+    "untitledBuild": "Construcción sin título",
+    "usCustomary": "Estadounidense (US)"
+  }
 }

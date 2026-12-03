@@ -2005,7 +2005,11 @@
       "valveParallelRegulatorUnsupported_one": "1 Regelventiel loopt parallel met een groter ventiel tussen dezelfde knooppunten, wat EPANET niet kan oplossen, dus het is gesloten geïmporteerd",
       "valveParallelRegulatorUnsupported_other": "{{count}} Regelventielen lopen parallel met een groter ventiel tussen dezelfde knooppunten, wat EPANET niet kan oplossen, dus ze zijn gesloten geïmporteerd",
       "selectionSetGroupUnreadable_one": "1 Selectiesetmap kon niet in de mappenstructuur worden geplaatst, dus de inhoud is op het hoogste niveau geïmporteerd",
-      "selectionSetGroupUnreadable_other": "{{count}} Selectiesetmappen konden niet in de mappenstructuur worden geplaatst, dus de inhoud is op het hoogste niveau geïmporteerd"
+      "selectionSetGroupUnreadable_other": "{{count}} Selectiesetmappen konden niet in de mappenstructuur worden geplaatst, dus de inhoud is op het hoogste niveau geïmporteerd",
+      "customerPointConnectionUnresolved_one": "1 klantpunt verwijst naar een leiding of een knooppunt waarmee het niet kon worden verbonden, dus het is niet-verbonden geïmporteerd",
+      "customerPointConnectionUnresolved_other": "{{count}} klantpunten verwijzen naar een leiding of een knooppunt waarmee ze niet konden worden verbonden, dus ze zijn niet-verbonden geïmporteerd",
+      "customerPointDemandPatternUnreadable_one": "1 klantpunt heeft een vraag waarvan het patroon niet kon worden gelezen, dus de vraag is niet geïmporteerd",
+      "customerPointDemandPatternUnreadable_other": "{{count}} klantpunten hebben vragen waarvan de patronen niet konden worden gelezen, dus die vragen zijn niet geïmporteerd"
     },
     "paywall": {
       "captions": {
@@ -2471,5 +2475,13 @@
   "madeBy": "Door",
   "recents": "Recents",
   "createProject": "Project aanmaken",
-  "recommended": "aanbevolen"
+  "recommended": "aanbevolen",
+  "welcomeModelBuild": {
+    "newBuild": "Nieuwe build",
+    "signIn": "Inloggen",
+    "signInNote": "Voor het bouwen vanuit GIS is een gratis account vereist. Gratis accounts krijgen de basismodelbouwer.",
+    "unitSystem": "Eenhedenstelsel",
+    "untitledBuild": "Naamloze build",
+    "usCustomary": "Amerikaanse standaard"
+  }
 }
