@@ -551,7 +551,6 @@
   "zoomTo": "ズーム",
   "location": "場所",
   "searchLocation": "場所を検索...",
-  "demoNetworksTitle": "デモネットワーク",
   "deprecatedImportFromGIS": "GISデータからインポート",
   "deprecatedStartBlankProject": "プロジェクトを開始",
   "startNotificationLanguageDescription": "epanet-jsをあなたの言語でお楽しみいただければと存じます。現在ベータ版であり、完全に正確ではない可能性があります。いつでも言語を切り替えることができます。",
@@ -1969,8 +1968,6 @@
       "pumpDefinitionUnsupported_other": "{{count}}個のポンプは点のない流量・揚程曲線を指定していたため、定義なしでインポートされました",
       "pumpPressureControlUnsupported_one": "1つのポンプは別のノードで設定圧力値を保持しますが、これはまだインポートされていないため、速度のみを維持します",
       "pumpPressureControlUnsupported_other": "{{count}}個のポンプは別のノードで設定圧力値を保持しますが、これはまだインポートされていないため、速度のみを維持します",
-      "remotePressureControlUnsupported_one": "1つのリンクは別のノードで圧力を保持しますが、EPANETでは表現できないため、制御はインポートされませんでした",
-      "remotePressureControlUnsupported_other": "{{count}}個のリンクは別のノードで圧力を保持しますが、EPANETでは表現できないため、それらの制御はインポートされませんでした",
       "sourceEmpty": "ファイルにはインポートできるものがありません。",
       "sourceFilesIncomplete": "このソースが必要とするファイルの一部が不足しています。それらを追加してもう一度お試しください。",
       "sourceUnreadable": "ファイルを読み取れませんでした。破損しているか、まだ対応していない形式である可能性があります。",
@@ -2009,7 +2006,15 @@
       "customerPointConnectionUnresolved_one": "1つの顧客ポイントが接続できなかった管またはノードを指定しているため、未接続としてインポートされました",
       "customerPointConnectionUnresolved_other": "{{count}}個の顧客ポイントが接続できなかった管またはノードを指定しているため、未接続としてインポートされました",
       "customerPointDemandPatternUnreadable_one": "1つの顧客ポイントにパターンを読み取れない需要があったため、その需要はインポートされませんでした",
-      "customerPointDemandPatternUnreadable_other": "{{count}}個の顧客ポイントにパターンを読み取れない需要があったため、それらの需要はインポートされませんでした"
+      "customerPointDemandPatternUnreadable_other": "{{count}}個の顧客ポイントにパターンを読み取れない需要があったため、それらの需要はインポートされませんでした",
+      "remoteSetpointNodeMissing_one": "1つのPRVはネットワーク内にないノードにリモート設定点を持っているため、自身の出口での圧力を減圧するようにインポートされました",
+      "remoteSetpointNodeMissing_other": "{{count}}個のPRVはネットワーク内にないノードにリモート設定点を持っているため、それぞれの出口での圧力を減圧するようにインポートされました",
+      "remoteSetpointPsvUnsupported_one": "1つのPSVにはサポートされていないリモート設定点があるため、自身の入口での圧力を維持するようにインポートされました",
+      "remoteSetpointPsvUnsupported_other": "{{count}}個のPSVにはサポートされていないリモート設定点があるため、それぞれの入口での圧力を維持するようにインポートされました",
+      "remoteSetpointScheduleUnsupported_one": "リモート設定点を持つ1つのPRVにはサポートされていない設定スケジュールがあるため、スケジュールはインポートされましたがソース通りには動作しません",
+      "remoteSetpointScheduleUnsupported_other": "リモート設定点を持つ{{count}}個のPRVにはサポートされていない設定スケジュールがあるため、スケジュールはインポートされましたがソース通りには動作しません",
+      "valveBuiltinCurveUnknown_one": "1つの弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました",
+      "valveBuiltinCurveUnknown_other": "{{count}}個の弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました"
     },
     "paywall": {
       "captions": {
@@ -2483,5 +2488,29 @@
     "unitSystem": "単位系",
     "untitledBuild": "無題のビルド",
     "usCustomary": "米国慣用単位"
-  }
+  },
+  "demandAdjustments": {
+    "addDemandAdjustment": "需要調整を追加",
+    "base": "ベース",
+    "baseColumn": "ベース",
+    "baseDescription": "ベースでは、モデルの需要がそのまま実行されます。",
+    "demandAdjustmentName": "需要調整名",
+    "factorColumn": "係数",
+    "fallbackFactor": "フォールバック係数",
+    "manage": "需要を管理…",
+    "noDemands": "このモデルにはスケーリングする需要がありません。",
+    "noSelection": "詳細を表示する需要調整を選択してください。",
+    "patternColumn": "パターン",
+    "scaledColumn": "スケーリング後",
+    "scaling": "需要スケーリング",
+    "switcherLabel": "需要",
+    "switcherTooltip": "需要を切り替え",
+    "title": "需要",
+    "total": "合計"
+  },
+  "junctionLeakage": "漏水",
+  "leakage": "漏水",
+  "leakArea": "漏水面積",
+  "leakExpansion": "漏水拡大",
+  "recentNetworksUnsupportedBrowser": "最近のプロジェクトは、Chromiumベースのブラウザ（Chrome、Edgeなど）を使用している場合にのみ利用可能です。"
 }

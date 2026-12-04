@@ -551,7 +551,6 @@
   },
   "location": "Localisation",
   "searchLocation": "Rechercher un lieu...",
-  "demoNetworksTitle": "Réseaux de Démonstration",
   "deprecatedImportFromGIS": "Importer depuis des données SIG",
   "deprecatedStartBlankProject": "Démarrer un projet",
   "startNotificationLanguageDescription": "Nous pensions que vous aimeriez utiliser epanet-js dans votre langue. Il est actuellement en version bêta, et il pourrait ne pas être entièrement précis. Vous pouvez changer de langue à tout moment.",
@@ -1969,8 +1968,6 @@
       "pumpDefinitionUnsupported_other": "{{count}} Pompes nomment une courbe débit-charge sans points, elles ont donc été importées sans définition",
       "pumpPressureControlUnsupported_one": "1 Pompe maintient une pression définie à un autre nœud, ce qui n'est pas encore importé, donc elle ne conserve que sa vitesse",
       "pumpPressureControlUnsupported_other": "{{count}} Pompes maintiennent une pression définie à un autre nœud, ce qui n'est pas encore importé, donc elles ne conservent que leur vitesse",
-      "remotePressureControlUnsupported_one": "1 Liaison maintient une pression à un autre nœud, ce qu'EPANET ne peut pas exprimer, donc le contrôle n'a pas été importé",
-      "remotePressureControlUnsupported_other": "{{count}} Liaisons maintiennent une pression à un autre nœud, ce qu'EPANET ne peut pas exprimer, donc ces contrôles n'ont pas été importés",
       "sourceEmpty": "Le fichier ne contient rien que nous puissions importer.",
       "sourceFilesIncomplete": "Certains des fichiers dont cette source a besoin sont manquants. Ajoutez-les et réessayez.",
       "sourceUnreadable": "Le fichier n'a pas pu être lu. Il peut être corrompu, ou dans un format que nous ne lisons pas encore.",
@@ -2009,7 +2006,15 @@
       "customerPointConnectionUnresolved_one": "1 point de consommation nomme une conduite ou un nœud auquel il n'a pas pu être connecté, il a donc été importé non connecté",
       "customerPointConnectionUnresolved_other": "{{count}} points de consommation nomment une conduite ou un nœud auxquels ils n'ont pas pu être connectés, ils ont donc été importés non connectés",
       "customerPointDemandPatternUnreadable_one": "1 point de consommation a une demande dont le motif n'a pas pu être lu, donc la demande n'a pas été importée",
-      "customerPointDemandPatternUnreadable_other": "{{count}} points de consommation ont des demandes dont les motifs n'ont pas pu être lus, donc ces demandes n'ont pas été importées"
+      "customerPointDemandPatternUnreadable_other": "{{count}} points de consommation ont des demandes dont les motifs n'ont pas pu être lus, donc ces demandes n'ont pas été importées",
+      "remoteSetpointNodeMissing_one": "1 PRV a un point de consigne distant à un nœud qui n'est pas dans le réseau, il a donc été importé en réduisant la pression à sa propre sortie",
+      "remoteSetpointNodeMissing_other": "{{count}} PRV ont un point de consigne distant à un nœud qui n'est pas dans le réseau, elles ont donc été importées en réduisant la pression à leur propre sortie",
+      "remoteSetpointPsvUnsupported_one": "1 PSV a un point de consigne distant, ce qui n'est pas supporté, elle a donc été importée en maintenant la pression à sa propre entrée",
+      "remoteSetpointPsvUnsupported_other": "{{count}} PSV ont un point de consigne distant, ce qui n'est pas supporté, elles ont donc été importées en maintenant la pression à leur propre entrée",
+      "remoteSetpointScheduleUnsupported_one": "1 PRV avec un point de consigne distant a un programme de réglage, ce qui n'est pas supporté, son programme a donc été importé mais ne fonctionnera pas comme dans la source",
+      "remoteSetpointScheduleUnsupported_other": "{{count}} PRV avec un point de consigne distant ont des programmes de réglage, ce qui n'est pas supporté, leurs programmes ont donc été importés mais ne fonctionneront pas comme dans la source",
+      "valveBuiltinCurveUnknown_one": "1 Vanne est partiellement ouverte en utilisant une courbe intégrée non supportée, elle a donc été importée comme une TCV sans réglage",
+      "valveBuiltinCurveUnknown_other": "{{count}} Vannes sont partiellement ouvertes en utilisant des courbes intégrées non supportées, elles ont donc été importées comme des TCV sans réglage"
     },
     "paywall": {
       "captions": {
@@ -2483,5 +2488,29 @@
     "unitSystem": "Système d'unités",
     "untitledBuild": "Construction sans titre",
     "usCustomary": "Système américain"
-  }
+  },
+  "demandAdjustments": {
+    "addDemandAdjustment": "Ajouter un ajustement de demande",
+    "base": "De base",
+    "baseColumn": "Base",
+    "baseDescription": "Base exécute les demandes du modèle telles quelles.",
+    "demandAdjustmentName": "Nom de l'ajustement de demande",
+    "factorColumn": "Facteur",
+    "fallbackFactor": "Facteur de repli",
+    "manage": "Gérer les demandes…",
+    "noDemands": "Ce modèle n'a aucune demande à mettre à l'échelle.",
+    "noSelection": "Sélectionnez un ajustement de demande pour afficher ses détails.",
+    "patternColumn": "Motif",
+    "scaledColumn": "Mis à l'échelle",
+    "scaling": "Mise à l'échelle de la demande",
+    "switcherLabel": "Demande",
+    "switcherTooltip": "Changer de demande",
+    "title": "Demandes",
+    "total": "Total"
+  },
+  "junctionLeakage": "Fuite",
+  "leakage": "Fuite",
+  "leakArea": "Zone de fuite",
+  "leakExpansion": "Expansion de fuite",
+  "recentNetworksUnsupportedBrowser": "Les projets récents sont uniquement disponibles lors de l'utilisation de navigateurs basés sur Chromium (Chrome, Edge...)."
 }

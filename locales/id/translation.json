@@ -310,7 +310,6 @@
   "demandCharge": "Biaya kebutuhan",
   "demandMultiplier": "Pengali kebutuhan",
   "demands": "Kebutuhan",
-  "demoNetworksTitle": "Jaringan demo",
   "demoShort": "Demo",
   "demoUKStyleDescription": "Jaringan gaya Inggris dengan unit metrik dan aliran dalam l/dtk.",
   "demoUSStyleDescription": "Jaringan gaya Amerika Utara dengan unit AS dan aliran dalam GPM.",
@@ -1969,8 +1968,6 @@
       "pumpDefinitionUnsupported_other": "{{count}} Pompa menamai kurva aliran dan head tanpa titik, jadi diimpor tanpa definisi",
       "pumpPressureControlUnsupported_one": "1 Pompa menahan tekanan yang diatur pada node lain, yang belum diimpor, jadi hanya menjaga kecepatannya",
       "pumpPressureControlUnsupported_other": "{{count}} Pompa menahan tekanan yang diatur pada node lain, yang belum diimpor, jadi hanya menjaga kecepatannya",
-      "remotePressureControlUnsupported_one": "1 Tautan menahan tekanan pada node lain, yang tidak dapat diekspresikan oleh EPANET, jadi kontrol tidak diimpor",
-      "remotePressureControlUnsupported_other": "{{count}} Tautan menahan tekanan pada node lain, yang tidak dapat diekspresikan oleh EPANET, jadi kontrol tersebut tidak diimpor",
       "sourceEmpty": "File tidak memiliki apa pun yang dapat kami impor.",
       "sourceFilesIncomplete": "Beberapa file yang dibutuhkan sumber ini hilang. Tambahkan dan coba lagi.",
       "sourceUnreadable": "File tidak dapat dibaca. Mungkin rusak, atau dalam format yang belum kami baca.",
@@ -2009,7 +2006,15 @@
       "customerPointConnectionUnresolved_one": "1 Titik pelanggan menyebutkan pipa atau node yang tidak dapat dihubungkan, jadi diimpor dalam keadaan tidak terhubung",
       "customerPointConnectionUnresolved_other": "{{count}} Titik pelanggan menyebutkan pipa atau node yang tidak dapat dihubungkan, jadi diimpor dalam keadaan tidak terhubung",
       "customerPointDemandPatternUnreadable_one": "1 Titik pelanggan memiliki kebutuhan yang polanya tidak dapat dibaca, jadi kebutuhan tersebut tidak diimpor",
-      "customerPointDemandPatternUnreadable_other": "{{count}} Titik pelanggan memiliki kebutuhan yang polanya tidak dapat dibaca, jadi kebutuhan tersebut tidak diimpor"
+      "customerPointDemandPatternUnreadable_other": "{{count}} Titik pelanggan memiliki kebutuhan yang polanya tidak dapat dibaca, jadi kebutuhan tersebut tidak diimpor",
+      "remoteSetpointNodeMissing_one": "1 PRV memiliki setpoint jarak jauh pada node yang tidak ada di jaringan, sehingga diimpor dengan mengurangi tekanan di outlet-nya sendiri",
+      "remoteSetpointNodeMissing_other": "{{count}} PRV memiliki setpoint jarak jauh pada node yang tidak ada di jaringan, sehingga diimpor dengan mengurangi tekanan di outlet mereka sendiri",
+      "remoteSetpointPsvUnsupported_one": "1 PSV memiliki setpoint jarak jauh, yang tidak didukung, sehingga diimpor dengan mempertahankan tekanan di inlet-nya sendiri",
+      "remoteSetpointPsvUnsupported_other": "{{count}} PSV memiliki setpoint jarak jauh, yang tidak didukung, sehingga diimpor dengan mempertahankan tekanan di inlet mereka sendiri",
+      "remoteSetpointScheduleUnsupported_one": "1 PRV dengan setpoint jarak jauh memiliki jadwal pengaturan, yang tidak didukung, sehingga jadwalnya diimpor tetapi tidak akan berfungsi seperti di sumbernya",
+      "remoteSetpointScheduleUnsupported_other": "{{count}} PRV dengan setpoint jarak jauh memiliki jadwal pengaturan, yang tidak didukung, sehingga jadwalnya diimpor tetapi tidak akan berfungsi seperti di sumbernya",
+      "valveBuiltinCurveUnknown_one": "1 Katup terbuka sebagian menggunakan kurva bawaan yang tidak didukung, sehingga diimpor sebagai TCV tanpa pengaturan",
+      "valveBuiltinCurveUnknown_other": "{{count}} Katup terbuka sebagian menggunakan kurva bawaan yang tidak didukung, sehingga diimpor sebagai TCV tanpa pengaturan"
     },
     "paywall": {
       "captions": {
@@ -2483,5 +2488,29 @@
     "unitSystem": "Sistem unit",
     "untitledBuild": "Build tanpa judul",
     "usCustomary": "Satuan AS"
-  }
+  },
+  "demandAdjustments": {
+    "addDemandAdjustment": "Tambah penyesuaian kebutuhan",
+    "base": "Dasar",
+    "baseColumn": "Dasar",
+    "baseDescription": "Dasar menjalankan kebutuhan model apa adanya.",
+    "demandAdjustmentName": "Nama penyesuaian kebutuhan",
+    "factorColumn": "Faktor",
+    "fallbackFactor": "Faktor cadangan",
+    "manage": "Kelola kebutuhan…",
+    "noDemands": "Model ini tidak memiliki kebutuhan untuk disesuaikan.",
+    "noSelection": "Pilih penyesuaian kebutuhan untuk melihat detailnya.",
+    "patternColumn": "Pola",
+    "scaledColumn": "Diskalakan",
+    "scaling": "Penskalaan kebutuhan",
+    "switcherLabel": "Kebutuhan",
+    "switcherTooltip": "Ganti kebutuhan",
+    "title": "Kebutuhan",
+    "total": "Total"
+  },
+  "junctionLeakage": "Kebocoran",
+  "leakage": "Kebocoran",
+  "leakArea": "Area kebocoran",
+  "leakExpansion": "Perluasan kebocoran",
+  "recentNetworksUnsupportedBrowser": "Proyek terbaru hanya tersedia saat menggunakan browser berbasis Chromium (Chrome, Edge...)."
 }

@@ -551,7 +551,6 @@
   },
   "location": "Localização",
   "searchLocation": "Pesquisar por uma localização...",
-  "demoNetworksTitle": "Redes de Exemplo",
   "deprecatedImportFromGIS": "Importar de Dados GIS",
   "deprecatedStartBlankProject": "Iniciar Projeto",
   "startNotificationLanguageDescription": "Achamos que você gostaria de usar o epanet-js em seu idioma. Atualmente, está em fase beta e pode não ser totalmente preciso. Você pode mudar de idioma a qualquer momento.",
@@ -1969,8 +1968,6 @@
       "pumpDefinitionUnsupported_other": "{{count}} Bombas nomeiam uma curva de vazão e carga sem pontos, então foram importadas sem definição",
       "pumpPressureControlUnsupported_one": "1 Bomba mantém uma pressão definida em outro nó, que ainda não foi importado, então ela mantém apenas sua velocidade",
       "pumpPressureControlUnsupported_other": "{{count}} Bombas mantêm uma pressão definida em outro nó, que ainda não foi importado, então elas mantêm apenas suas velocidades",
-      "remotePressureControlUnsupported_one": "1 Link mantém uma pressão em outro nó, que o EPANET não consegue expressar, então o controle não foi importado",
-      "remotePressureControlUnsupported_other": "{{count}} Links mantêm uma pressão em outro nó, que o EPANET não consegue expressar, então esses controles não foram importados",
       "sourceEmpty": "O arquivo não tem nada que possamos importar.",
       "sourceFilesIncomplete": "Alguns dos arquivos que esta fonte precisa estão faltando. Adicione-os e tente novamente.",
       "sourceUnreadable": "O arquivo não pôde ser lido. Pode estar corrompido ou em um formato que ainda não lemos.",
@@ -2009,7 +2006,15 @@
       "customerPointConnectionUnresolved_one": "1 Ponto de consumo indica uma tubulação ou um nó ao qual não pôde ser conectado, portanto foi importado desconectado",
       "customerPointConnectionUnresolved_other": "{{count}} Pontos de consumo indicam uma tubulação ou um nó aos quais não puderam ser conectados, portanto foram importados desconectados",
       "customerPointDemandPatternUnreadable_one": "1 Ponto de consumo possui uma demanda cujo padrão não pôde ser lido, portanto a demanda não foi importada",
-      "customerPointDemandPatternUnreadable_other": "{{count}} Pontos de consumo possuem demandas cujos padrões não puderam ser lidos, portanto essas demandas não foram importadas"
+      "customerPointDemandPatternUnreadable_other": "{{count}} Pontos de consumo possuem demandas cujos padrões não puderam ser lidos, portanto essas demandas não foram importadas",
+      "remoteSetpointNodeMissing_one": "1 PRV possui um ponto de ajuste remoto em um nó que não está na rede, portanto foi importada reduzindo a pressão em sua própria saída",
+      "remoteSetpointNodeMissing_other": "{{count}} PRVs possuem um ponto de ajuste remoto em um nó que não está na rede, portanto foram importadas reduzindo a pressão em suas próprias saídas",
+      "remoteSetpointPsvUnsupported_one": "1 PSV possui um ponto de ajuste remoto, o que não é suportado, portanto foi importada sustentando a pressão em sua própria entrada",
+      "remoteSetpointPsvUnsupported_other": "{{count}} PSVs possuem um ponto de ajuste remoto, o que não é suportado, portanto foram importadas sustentando a pressão em suas próprias entradas",
+      "remoteSetpointScheduleUnsupported_one": "1 PRV com um ponto de ajuste remoto possui um agendamento de ajuste, o que não é suportado, portanto seu agendamento foi importado mas não funcionará como na origem",
+      "remoteSetpointScheduleUnsupported_other": "{{count}} PRVs com um ponto de ajuste remoto possuem agendamentos de ajuste, o que não é suportado, portanto seus agendamentos foram importados mas não funcionarão como na origem",
+      "valveBuiltinCurveUnknown_one": "1 Válvula está parcialmente aberta usando uma curva interna não suportada, portanto foi importada como uma TCV sem ajuste",
+      "valveBuiltinCurveUnknown_other": "{{count}} Válvulas estão parcialmente abertas usando curvas internas não suportadas, portanto foram importadas como TCVs sem ajuste"
     },
     "paywall": {
       "captions": {
@@ -2483,5 +2488,29 @@
     "unitSystem": "Sistema de unidades",
     "untitledBuild": "Construção sem título",
     "usCustomary": "Sistema americano"
-  }
+  },
+  "demandAdjustments": {
+    "addDemandAdjustment": "Adicionar ajuste de demanda",
+    "base": "Base",
+    "baseColumn": "Base",
+    "baseDescription": "O modo Base executa as demandas do modelo como elas são.",
+    "demandAdjustmentName": "Nome do ajuste de demanda",
+    "factorColumn": "Fator",
+    "fallbackFactor": "Fator de fallback",
+    "manage": "Gerenciar demandas…",
+    "noDemands": "Este modelo não tem demandas para dimensionar.",
+    "noSelection": "Selecione um ajuste de demanda para ver seus detalhes.",
+    "patternColumn": "Padrão",
+    "scaledColumn": "Dimensionado",
+    "scaling": "Dimensionamento de demanda",
+    "switcherLabel": "Demanda",
+    "switcherTooltip": "Alternar demanda",
+    "title": "Demandas",
+    "total": "Total"
+  },
+  "junctionLeakage": "Vazamento",
+  "leakage": "Vazamento",
+  "leakArea": "Área de vazamento",
+  "leakExpansion": "Expansão de vazamento",
+  "recentNetworksUnsupportedBrowser": "Projetos recentes estão disponíveis apenas ao usar navegadores baseados em Chromium (Chrome, Edge...)."
 }

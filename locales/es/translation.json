@@ -564,7 +564,6 @@
   },
   "location": "Ubicación",
   "searchLocation": "Buscar una ubicación...",
-  "demoNetworksTitle": "Redes de Ejemplo",
   "deprecatedImportFromGIS": "Importar desde datos GIS",
   "deprecatedStartBlankProject": "Iniciar proyecto",
   "startNotificationLanguageDescription": "Pensamos que podrías disfrutar usando epanet-js en tu idioma. Actualmente está en beta y podría no ser completamente preciso. Puedes cambiar de idioma en cualquier momento.",
@@ -1976,8 +1975,6 @@
       "pumpDefinitionUnsupported_other": "{{count}} Bombas especifican una curva de caudal y carga sin puntos, por lo que fueron importadas sin definición",
       "pumpPressureControlUnsupported_one": "1 Bomba mantiene una presión establecida en otro nudo, que aún no está importado, por lo que solo mantiene su velocidad",
       "pumpPressureControlUnsupported_other": "{{count}} Bombas mantienen una presión establecida en otro nudo, que aún no está importado, por lo que solo mantienen su velocidad",
-      "remotePressureControlUnsupported_one": "1 Enlace mantiene una presión en otro nudo, que EPANET no puede expresar, por lo que el control no fue importado",
-      "remotePressureControlUnsupported_other": "{{count}} Enlaces mantienen una presión en otro nudo, que EPANET no puede expresar, por lo que esos controles no fueron importados",
       "sourceEmpty": "El archivo no contiene nada que podamos importar.",
       "sourceFilesIncomplete": "Faltan algunos de los archivos que esta fuente necesita. Añádelos e inténtalo de nuevo.",
       "sourceUnreadable": "El archivo no pudo leerse. Puede estar corrupto, o en un formato que aún no leemos.",
@@ -2016,7 +2013,15 @@
       "customerPointConnectionUnresolved_one": "1 punto de consumo nombra una tubería o un nudo al que no pudo conectarse, por lo que fue importado sin conexión",
       "customerPointConnectionUnresolved_other": "{{count}} puntos de consumo nombran una tubería o un nudo a los que no pudieron conectarse, por lo que fueron importados sin conexión",
       "customerPointDemandPatternUnreadable_one": "1 punto de consumo tiene una demanda cuyo patrón no pudo leerse, por lo que la demanda no fue importada",
-      "customerPointDemandPatternUnreadable_other": "{{count}} puntos de consumo tienen demandas cuyos patrones no pudieron leerse, por lo que esas demandas no fueron importadas"
+      "customerPointDemandPatternUnreadable_other": "{{count}} puntos de consumo tienen demandas cuyos patrones no pudieron leerse, por lo que esas demandas no fueron importadas",
+      "remoteSetpointNodeMissing_one": "1 PRV tiene un punto de ajuste remoto en un nudo que no está en la red, por lo que fue importado reduciendo la presión en su propia salida",
+      "remoteSetpointNodeMissing_other": "{{count}} PRVs tienen un punto de ajuste remoto en un nudo que no está en la red, por lo que fueron importados reduciendo la presión en sus propias salidas",
+      "remoteSetpointPsvUnsupported_one": "1 PSV tiene un punto de ajuste remoto, el cual no es compatible, por lo que fue importado manteniendo la presión en su propia entrada",
+      "remoteSetpointPsvUnsupported_other": "{{count}} PSVs tienen un punto de ajuste remoto, el cual no es compatible, por lo que fueron importados manteniendo la presión en sus propias entradas",
+      "remoteSetpointScheduleUnsupported_one": "1 PRV con un punto de ajuste remoto tiene un programa de ajuste, el cual no es compatible, por lo que su programa fue importado pero no funcionará como en el origen",
+      "remoteSetpointScheduleUnsupported_other": "{{count}} PRVs con un punto de ajuste remoto tienen programas de ajuste, los cuales no son compatibles, por lo que sus programas fueron importados pero no funcionarán como en el origen",
+      "valveBuiltinCurveUnknown_one": "1 Válvula está parcialmente abierta usando una curva integrada no compatible, por lo que fue importada como una TCV sin ajuste",
+      "valveBuiltinCurveUnknown_other": "{{count}} Válvulas están parcialmente abiertas usando curvas integradas no compatibles, por lo que fueron importadas como TCVs sin ajuste"
     },
     "paywall": {
       "captions": {
@@ -2490,5 +2495,29 @@
     "unitSystem": "Sistema de unidades",
     "untitledBuild": "Construcción sin título",
     "usCustomary": "Estadounidense (US)"
-  }
+  },
+  "demandAdjustments": {
+    "addDemandAdjustment": "Añadir ajuste de demanda",
+    "base": "Base",
+    "baseColumn": "Base",
+    "baseDescription": "Base ejecuta las demandas del modelo tal como están.",
+    "demandAdjustmentName": "Nombre del ajuste de demanda",
+    "factorColumn": "Factor",
+    "fallbackFactor": "Factor de respaldo",
+    "manage": "Gestionar demandas…",
+    "noDemands": "Este modelo no tiene demandas para escalar.",
+    "noSelection": "Selecciona un ajuste de demanda para ver sus detalles.",
+    "patternColumn": "Patrón",
+    "scaledColumn": "Escalado",
+    "scaling": "Escalado de demanda",
+    "switcherLabel": "Consumo",
+    "switcherTooltip": "Cambiar demanda",
+    "title": "Consumos",
+    "total": "Total"
+  },
+  "junctionLeakage": "Fugas",
+  "leakage": "Fugas",
+  "leakArea": "Área de fuga",
+  "leakExpansion": "Expansión de fuga",
+  "recentNetworksUnsupportedBrowser": "Los proyectos recientes solo están disponibles al usar navegadores basados en Chromium (Chrome, Edge...)."
 }

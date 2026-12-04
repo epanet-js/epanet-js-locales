@@ -551,7 +551,6 @@
   },
   "location": "Locatie",
   "searchLocation": "Zoeken naar een locatie...",
-  "demoNetworksTitle": "Demonetwerken",
   "deprecatedImportFromGIS": "Importeren uit GIS-gegevens",
   "deprecatedStartBlankProject": "Project starten",
   "startNotificationLanguageDescription": "We dachten dat u epanet-js graag in uw taal zou gebruiken. Het is momenteel in bèta en is mogelijk niet helemaal nauwkeurig. U kunt op elk moment van taal wisselen.",
@@ -1969,8 +1968,6 @@
       "pumpDefinitionUnsupported_other": "{{count}} pompen noemen een stromings- en opvoerhoogtecurve zonder punten, dus ze zijn geïmporteerd zonder definitie",
       "pumpPressureControlUnsupported_one": "1 pomp houdt een ingestelde druk aan bij een ander knooppunt, die nog niet is geïmporteerd, dus deze behoudt alleen zijn snelheid",
       "pumpPressureControlUnsupported_other": "{{count}} pompen houden een ingestelde druk aan bij een ander knooppunt, die nog niet is geïmporteerd, dus ze behouden alleen hun snelheid",
-      "remotePressureControlUnsupported_one": "1 verbinding houdt een druk aan bij een ander knooppunt, wat EPANET niet kan uitdrukken, dus de regeling is niet geïmporteerd",
-      "remotePressureControlUnsupported_other": "{{count}} verbindingen houden een druk aan bij een ander knooppunt, wat EPANET niet kan uitdrukken, dus die regelingen zijn niet geïmporteerd",
       "sourceEmpty": "Het bestand bevat niets wat we kunnen importeren.",
       "sourceFilesIncomplete": "Sommige shapefile onderdelen ontbreken. Een shapefile heeft zijn SHP-, DBF- en PRJ-bestanden samen nodig.",
       "sourceUnreadable": "Het bestand kon niet worden gelezen. Het is mogelijk beschadigd, of in een formaat dat we nog niet lezen.",
@@ -2009,7 +2006,15 @@
       "customerPointConnectionUnresolved_one": "1 klantpunt verwijst naar een leiding of een knooppunt waarmee het niet kon worden verbonden, dus het is niet-verbonden geïmporteerd",
       "customerPointConnectionUnresolved_other": "{{count}} klantpunten verwijzen naar een leiding of een knooppunt waarmee ze niet konden worden verbonden, dus ze zijn niet-verbonden geïmporteerd",
       "customerPointDemandPatternUnreadable_one": "1 klantpunt heeft een vraag waarvan het patroon niet kon worden gelezen, dus de vraag is niet geïmporteerd",
-      "customerPointDemandPatternUnreadable_other": "{{count}} klantpunten hebben vragen waarvan de patronen niet konden worden gelezen, dus die vragen zijn niet geïmporteerd"
+      "customerPointDemandPatternUnreadable_other": "{{count}} klantpunten hebben vragen waarvan de patronen niet konden worden gelezen, dus die vragen zijn niet geïmporteerd",
+      "remoteSetpointNodeMissing_one": "1 PRV heeft een remote setpoint op een knooppunt dat zich niet in het netwerk bevindt, dus deze is geïmporteerd met drukreductie bij de eigen uitlaat",
+      "remoteSetpointNodeMissing_other": "{{count}} PRV's hebben een remote setpoint op een knooppunt dat zich niet in het netwerk bevindt, dus deze zijn geïmporteerd met drukreductie bij hun eigen uitlaten",
+      "remoteSetpointPsvUnsupported_one": "1 PSV heeft een remote setpoint, wat niet wordt ondersteund, dus deze is geïmporteerd met drukhandhaving bij de eigen inlaat",
+      "remoteSetpointPsvUnsupported_other": "{{count}} PSV's hebben een remote setpoint, wat niet wordt ondersteund, dus deze zijn geïmporteerd met drukhandhaving bij hun eigen inlaten",
+      "remoteSetpointScheduleUnsupported_one": "1 PRV met een remote setpoint heeft een instelschema, wat niet wordt ondersteund, dus het schema is geïmporteerd maar zal niet werken zoals in de bron",
+      "remoteSetpointScheduleUnsupported_other": "{{count}} PRV's met een remote setpoint hebben instelschema's, wat niet wordt ondersteund, dus hun schema's zijn geïmporteerd maar zullen niet werken zoals in de bron",
+      "valveBuiltinCurveUnknown_one": "1 ventiel staat gedeeltelijk open via een niet-ondersteunde ingebouwde curve, dus het is geïmporteerd als een TCV zonder instelling",
+      "valveBuiltinCurveUnknown_other": "{{count}} ventielen staan gedeeltelijk open via niet-ondersteunde ingebouwde curves, dus deze zijn geïmporteerd als TCV's zonder instelling"
     },
     "paywall": {
       "captions": {
@@ -2483,5 +2488,29 @@
     "unitSystem": "Eenhedenstelsel",
     "untitledBuild": "Naamloze build",
     "usCustomary": "Amerikaanse standaard"
-  }
+  },
+  "demandAdjustments": {
+    "addDemandAdjustment": "Vraagcorrectie toevoegen",
+    "base": "Basis",
+    "baseColumn": "Basis",
+    "baseDescription": "Basis voert de vragen van het model uit zoals ze zijn.",
+    "demandAdjustmentName": "Naam van vraagcorrectie",
+    "factorColumn": "Factor",
+    "fallbackFactor": "Terugvalfactor",
+    "manage": "Vragen beheren…",
+    "noDemands": "Dit model heeft geen te schalen vragen.",
+    "noSelection": "Selecteer een vraagcorrectie om de details ervan te bekijken.",
+    "patternColumn": "Patroon",
+    "scaledColumn": "Geschaald",
+    "scaling": "Vraagschaling",
+    "switcherLabel": "Vraag",
+    "switcherTooltip": "Schakel vraag",
+    "title": "Vragen",
+    "total": "Totaal"
+  },
+  "junctionLeakage": "Lekkage",
+  "leakage": "Lekkage",
+  "leakArea": "Lekoppervlak",
+  "leakExpansion": "Lekuitbreiding",
+  "recentNetworksUnsupportedBrowser": "Recente projecten zijn alleen beschikbaar bij gebruik van op Chromium gebaseerde browsers (Chrome, Edge...)."
 }
