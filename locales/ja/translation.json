@@ -2014,7 +2014,9 @@
       "remoteSetpointScheduleUnsupported_one": "リモート設定点を持つ1つのPRVにはサポートされていない設定スケジュールがあるため、スケジュールはインポートされましたがソース通りには動作しません",
       "remoteSetpointScheduleUnsupported_other": "リモート設定点を持つ{{count}}個のPRVにはサポートされていない設定スケジュールがあるため、スケジュールはインポートされましたがソース通りには動作しません",
       "valveBuiltinCurveUnknown_one": "1つの弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました",
-      "valveBuiltinCurveUnknown_other": "{{count}}個の弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました"
+      "valveBuiltinCurveUnknown_other": "{{count}}個の弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました",
+      "valveParallelRegulatorSeparated_one": "EPANETでは解決できないため、1つの調整弁が他の弁と同じノードを保持しているため、そのノードに1 mの管で接続された独自の接点で調整を行います",
+      "valveParallelRegulatorSeparated_other": "EPANETでは解決できないため、{{count}}個の調整弁が他の弁と同じノードを保持しているため、それぞれがそのノードに1 mの管で接続された独自の接点で調整を行います"
     },
     "paywall": {
       "captions": {

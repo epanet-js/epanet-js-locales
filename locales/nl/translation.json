@@ -2014,7 +2014,9 @@
       "remoteSetpointScheduleUnsupported_one": "1 PRV met een remote setpoint heeft een instelschema, wat niet wordt ondersteund, dus het schema is geïmporteerd maar zal niet werken zoals in de bron",
       "remoteSetpointScheduleUnsupported_other": "{{count}} PRV's met een remote setpoint hebben instelschema's, wat niet wordt ondersteund, dus hun schema's zijn geïmporteerd maar zullen niet werken zoals in de bron",
       "valveBuiltinCurveUnknown_one": "1 ventiel staat gedeeltelijk open via een niet-ondersteunde ingebouwde curve, dus het is geïmporteerd als een TCV zonder instelling",
-      "valveBuiltinCurveUnknown_other": "{{count}} ventielen staan gedeeltelijk open via niet-ondersteunde ingebouwde curves, dus deze zijn geïmporteerd als TCV's zonder instelling"
+      "valveBuiltinCurveUnknown_other": "{{count}} ventielen staan gedeeltelijk open via niet-ondersteunde ingebouwde curves, dus deze zijn geïmporteerd als TCV's zonder instelling",
+      "valveParallelRegulatorSeparated_one": "1 regelventiel deelt hetzelfde knooppunt als een ander, wat EPANET niet kan oplossen, dus het regelt op een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m",
+      "valveParallelRegulatorSeparated_other": "{{count}} regelventielen delen hetzelfde knooppunt als een ander, wat EPANET niet kan oplossen, dus elk regelt op een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m"
     },
     "paywall": {
       "captions": {

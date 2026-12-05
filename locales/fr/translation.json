@@ -2014,7 +2014,9 @@
       "remoteSetpointScheduleUnsupported_one": "1 PRV avec un point de consigne distant a un programme de réglage, ce qui n'est pas supporté, son programme a donc été importé mais ne fonctionnera pas comme dans la source",
       "remoteSetpointScheduleUnsupported_other": "{{count}} PRV avec un point de consigne distant ont des programmes de réglage, ce qui n'est pas supporté, leurs programmes ont donc été importés mais ne fonctionneront pas comme dans la source",
       "valveBuiltinCurveUnknown_one": "1 Vanne est partiellement ouverte en utilisant une courbe intégrée non supportée, elle a donc été importée comme une TCV sans réglage",
-      "valveBuiltinCurveUnknown_other": "{{count}} Vannes sont partiellement ouvertes en utilisant des courbes intégrées non supportées, elles ont donc été importées comme des TCV sans réglage"
+      "valveBuiltinCurveUnknown_other": "{{count}} Vannes sont partiellement ouvertes en utilisant des courbes intégrées non supportées, elles ont donc été importées comme des TCV sans réglage",
+      "valveParallelRegulatorSeparated_one": "1 vanne régulatrice maintient le même nœud qu'une autre, ce qu'EPANET ne peut pas résoudre, elle régule donc au niveau d'un nœud qui lui est propre, relié à ce nœud par une conduite de 1 m",
+      "valveParallelRegulatorSeparated_other": "{{count}} vannes régulatrices maintiennent le même nœud qu'une autre, ce qu'EPANET ne peut pas résoudre, elles régulent donc chacune au niveau d'un nœud qui leur est propre, relié à ce nœud par une conduite de 1 m"
     },
     "paywall": {
       "captions": {

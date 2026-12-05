@@ -2014,7 +2014,9 @@
       "remoteSetpointScheduleUnsupported_one": "1 PRV com um ponto de ajuste remoto possui um agendamento de ajuste, o que não é suportado, portanto seu agendamento foi importado mas não funcionará como na origem",
       "remoteSetpointScheduleUnsupported_other": "{{count}} PRVs com um ponto de ajuste remoto possuem agendamentos de ajuste, o que não é suportado, portanto seus agendamentos foram importados mas não funcionarão como na origem",
       "valveBuiltinCurveUnknown_one": "1 Válvula está parcialmente aberta usando uma curva interna não suportada, portanto foi importada como uma TCV sem ajuste",
-      "valveBuiltinCurveUnknown_other": "{{count}} Válvulas estão parcialmente abertas usando curvas internas não suportadas, portanto foram importadas como TCVs sem ajuste"
+      "valveBuiltinCurveUnknown_other": "{{count}} Válvulas estão parcialmente abertas usando curvas internas não suportadas, portanto foram importadas como TCVs sem ajuste",
+      "valveParallelRegulatorSeparated_one": "1 Válvula reguladora mantém o mesmo nó que outra, o que o EPANET não consegue resolver, então ela regula em um nó próprio conectado a esse nó por uma tubulação de 1 m",
+      "valveParallelRegulatorSeparated_other": "{{count}} Válvulas reguladoras mantêm o mesmo nó que outra, o que o EPANET não consegue resolver, então cada uma regula em um nó próprio conectado a esse nó por uma tubulação de 1 m"
     },
     "paywall": {
       "captions": {
