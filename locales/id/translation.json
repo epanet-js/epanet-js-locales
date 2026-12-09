@@ -2016,7 +2016,13 @@
       "valveBuiltinCurveUnknown_one": "1 Katup terbuka sebagian menggunakan kurva bawaan yang tidak didukung, sehingga diimpor sebagai TCV tanpa pengaturan",
       "valveBuiltinCurveUnknown_other": "{{count}} Katup terbuka sebagian menggunakan kurva bawaan yang tidak didukung, sehingga diimpor sebagai TCV tanpa pengaturan",
       "valveParallelRegulatorSeparated_one": "1 Katup pengatur menahan node yang sama dengan yang lain, yang tidak dapat dipecahkan oleh EPANET, sehingga ia meregulasi pada sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m",
-      "valveParallelRegulatorSeparated_other": "{{count}} Katup pengatur menahan node yang sama dengan yang lain, yang tidak dapat dipecahkan oleh EPANET, sehingga masing-masing meregulasi pada sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m"
+      "valveParallelRegulatorSeparated_other": "{{count}} Katup pengatur menahan node yang sama dengan yang lain, yang tidak dapat dipecahkan oleh EPANET, sehingga masing-masing meregulasi pada sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m",
+      "controlScriptUnsupported_one": "1 Pompa atau katup dioperasikan oleh skrip kontrol yang tidak dapat diimpor, sehingga tetap berada pada status awalnya",
+      "controlScriptUnsupported_other": "{{count}} Pompa atau katup dioperasikan oleh skrip kontrol yang tidak dapat diimpor, sehingga tetap berada pada status awalnya",
+      "pumpPressureBandUnsupported_one": "1 Pompa memiliki kontrol kecepatan variabel dengan rentang target tekanan yang tidak dapat direpresentasikan, sehingga rentang tersebut tidak diimpor",
+      "pumpPressureBandUnsupported_other": "{{count}} Pompa memiliki kontrol kecepatan variabel dengan rentang target tekanan yang tidak dapat direpresentasikan, sehingga rentang tersebut tidak diimpor",
+      "selectionSetCustomerPointsUnsupported_one": "1 Set pilihan mencakup titik pelanggan, yang tidak ditambahkan ke set",
+      "selectionSetCustomerPointsUnsupported_other": "{{count}} Set pilihan mencakup titik pelanggan, yang tidak ditambahkan ke set"
     },
     "paywall": {
       "captions": {
@@ -2186,7 +2192,8 @@
       "tag-assets-by-zone": "Beri tag aset dengan zonanya",
       "upsize-fastest-pipes": "Perbesar pipa tercepat",
       "infer-pipe-attributes": "Menyimpulkan atribut pipa yang hilang",
-      "close-pipes-impact": "Dampak penutupan pipa yang dipilih"
+      "close-pipes-impact": "Dampak penutupan pipa yang dipilih",
+      "reverse-backward-pipes": "Balikkan pipa yang mengalir ke belakang"
     },
     "downloadAllAsZip": "Unduh semua sebagai zip",
     "saveAll": "Simpan semua",
@@ -2503,12 +2510,12 @@
     "noDemands": "Model ini tidak memiliki kebutuhan untuk disesuaikan.",
     "noSelection": "Pilih penyesuaian kebutuhan untuk melihat detailnya.",
     "patternColumn": "Pola",
-    "scaledColumn": "Diskalakan",
     "scaling": "Penskalaan kebutuhan",
     "switcherLabel": "Kebutuhan",
     "switcherTooltip": "Ganti kebutuhan",
     "title": "Kebutuhan",
-    "total": "Total"
+    "total": "Total",
+    "averageDemandColumn": "Rata-rata"
   },
   "junctionLeakage": "Kebocoran",
   "leakage": "Kebocoran",

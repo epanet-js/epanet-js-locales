@@ -2016,7 +2016,13 @@
       "valveBuiltinCurveUnknown_one": "1 Vanne est partiellement ouverte en utilisant une courbe intégrée non supportée, elle a donc été importée comme une TCV sans réglage",
       "valveBuiltinCurveUnknown_other": "{{count}} Vannes sont partiellement ouvertes en utilisant des courbes intégrées non supportées, elles ont donc été importées comme des TCV sans réglage",
       "valveParallelRegulatorSeparated_one": "1 vanne régulatrice maintient le même nœud qu'une autre, ce qu'EPANET ne peut pas résoudre, elle régule donc au niveau d'un nœud qui lui est propre, relié à ce nœud par une conduite de 1 m",
-      "valveParallelRegulatorSeparated_other": "{{count}} vannes régulatrices maintiennent le même nœud qu'une autre, ce qu'EPANET ne peut pas résoudre, elles régulent donc chacune au niveau d'un nœud qui leur est propre, relié à ce nœud par une conduite de 1 m"
+      "valveParallelRegulatorSeparated_other": "{{count}} vannes régulatrices maintiennent le même nœud qu'une autre, ce qu'EPANET ne peut pas résoudre, elles régulent donc chacune au niveau d'un nœud qui leur est propre, relié à ce nœud par une conduite de 1 m",
+      "controlScriptUnsupported_one": "1 Pompe ou vanne est actionnée par un script de contrôle qui n'a pas pu être importé, elle conserve donc son état initial",
+      "controlScriptUnsupported_other": "{{count}} Pompes ou vannes sont actionnées par des scripts de contrôle qui n'ont pas pu être importés, elles conservent donc leur état initial",
+      "pumpPressureBandUnsupported_one": "1 Pompe a un contrôle de vitesse variable avec une plage de pression cible qui ne peut pas être représentée, la plage n'a donc pas été importée",
+      "pumpPressureBandUnsupported_other": "{{count}} Pompes ont des contrôles de vitesse variable avec des plages de pression cible qui ne peuvent pas être représentées, les plages n'ont donc pas été importées",
+      "selectionSetCustomerPointsUnsupported_one": "1 Ensemble de sélection inclut des points de consommation, qui n'ont pas été ajoutés à l'ensemble",
+      "selectionSetCustomerPointsUnsupported_other": "{{count}} Ensembles de sélection incluent des points de consommation, qui n'ont pas été ajoutés aux ensembles"
     },
     "paywall": {
       "captions": {
@@ -2186,7 +2192,8 @@
       "tag-assets-by-zone": "Étiqueter les éléments avec leur zone",
       "upsize-fastest-pipes": "Augmenter le diamètre des conduites les plus rapides",
       "infer-pipe-attributes": "Déduire les attributs de conduite manquants",
-      "close-pipes-impact": "Impact de la fermeture des conduites sélectionnées"
+      "close-pipes-impact": "Impact de la fermeture des conduites sélectionnées",
+      "reverse-backward-pipes": "Inverser les conduites dont le flux s'écoule à l'envers"
     },
     "downloadAllAsZip": "Télécharger tout en zip",
     "saveAll": "Tout enregistrer",
@@ -2503,12 +2510,12 @@
     "noDemands": "Ce modèle n'a aucune demande à mettre à l'échelle.",
     "noSelection": "Sélectionnez un ajustement de demande pour afficher ses détails.",
     "patternColumn": "Motif",
-    "scaledColumn": "Mis à l'échelle",
     "scaling": "Mise à l'échelle de la demande",
     "switcherLabel": "Demande",
     "switcherTooltip": "Changer de demande",
     "title": "Demandes",
-    "total": "Total"
+    "total": "Total",
+    "averageDemandColumn": "Moyenne"
   },
   "junctionLeakage": "Fuite",
   "leakage": "Fuite",

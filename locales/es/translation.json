@@ -2023,7 +2023,13 @@
       "valveBuiltinCurveUnknown_one": "1 Válvula está parcialmente abierta usando una curva integrada no compatible, por lo que fue importada como una TCV sin ajuste",
       "valveBuiltinCurveUnknown_other": "{{count}} Válvulas están parcialmente abiertas usando curvas integradas no compatibles, por lo que fueron importadas como TCVs sin ajuste",
       "valveParallelRegulatorSeparated_one": "1 Válvula reguladora mantiene el mismo nudo que otra, lo cual EPANET no puede resolver, por lo que regula en un nudo propio unido a ese nudo por una tubería de 1 m",
-      "valveParallelRegulatorSeparated_other": "{{count}} Válvulas reguladoras mantienen el mismo nudo que otra, lo cual EPANET no puede resolver, por lo que cada una regula en un nudo propio unido a ese nudo por una tubería de 1 m"
+      "valveParallelRegulatorSeparated_other": "{{count}} Válvulas reguladoras mantienen el mismo nudo que otra, lo cual EPANET no puede resolver, por lo que cada una regula en un nudo propio unido a ese nudo por una tubería de 1 m",
+      "controlScriptUnsupported_one": "1 Bomba o válvula es operada por un script de control que no pudo importarse, por lo que mantiene su estado inicial",
+      "controlScriptUnsupported_other": "{{count}} Bombas o válvulas son operadas por scripts de control que no pudieron importarse, por lo que mantienen su estado inicial",
+      "pumpPressureBandUnsupported_one": "1 Bomba tiene un control de velocidad variable con una banda de presión objetivo que no se puede representar, por lo que la banda no fue importada",
+      "pumpPressureBandUnsupported_other": "{{count}} Bombas tienen controles de velocidad variable con bandas de presión objetivo que no se pueden representar, por lo que las bandas no fueron importadas",
+      "selectionSetCustomerPointsUnsupported_one": "1 Conjunto de selección incluye puntos de consumo, los cuales no fueron añadidos al conjunto",
+      "selectionSetCustomerPointsUnsupported_other": "{{count}} Conjuntos de selección incluyen puntos de consumo, los cuales no fueron añadidos a los conjuntos"
     },
     "paywall": {
       "captions": {
@@ -2193,7 +2199,8 @@
       "tag-assets-by-zone": "Etiquetar elementos con su zona",
       "upsize-fastest-pipes": "Aumentar el tamaño de las tuberías más rápidas",
       "infer-pipe-attributes": "Inferir atributos de tubería faltantes",
-      "close-pipes-impact": "Impacto de cerrar las tuberías seleccionadas"
+      "close-pipes-impact": "Impacto de cerrar las tuberías seleccionadas",
+      "reverse-backward-pipes": "Invertir tuberías que fluyen hacia atrás"
     },
     "downloadAllAsZip": "Descargar todo como zip",
     "saveAll": "Guardar todo",
@@ -2510,12 +2517,12 @@
     "noDemands": "Este modelo no tiene demandas para escalar.",
     "noSelection": "Selecciona un ajuste de demanda para ver sus detalles.",
     "patternColumn": "Patrón",
-    "scaledColumn": "Escalado",
     "scaling": "Escalado de demanda",
     "switcherLabel": "Consumo",
     "switcherTooltip": "Cambiar demanda",
     "title": "Consumos",
-    "total": "Total"
+    "total": "Total",
+    "averageDemandColumn": "Promedio"
   },
   "junctionLeakage": "Fugas",
   "leakage": "Fugas",

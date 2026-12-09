@@ -2016,7 +2016,13 @@
       "valveBuiltinCurveUnknown_one": "1 ventiel staat gedeeltelijk open via een niet-ondersteunde ingebouwde curve, dus het is geïmporteerd als een TCV zonder instelling",
       "valveBuiltinCurveUnknown_other": "{{count}} ventielen staan gedeeltelijk open via niet-ondersteunde ingebouwde curves, dus deze zijn geïmporteerd als TCV's zonder instelling",
       "valveParallelRegulatorSeparated_one": "1 regelventiel deelt hetzelfde knooppunt als een ander, wat EPANET niet kan oplossen, dus het regelt op een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m",
-      "valveParallelRegulatorSeparated_other": "{{count}} regelventielen delen hetzelfde knooppunt als een ander, wat EPANET niet kan oplossen, dus elk regelt op een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m"
+      "valveParallelRegulatorSeparated_other": "{{count}} regelventielen delen hetzelfde knooppunt als een ander, wat EPANET niet kan oplossen, dus elk regelt op een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m",
+      "controlScriptUnsupported_one": "1 pomp of ventiel wordt bediend door een besturingsscript dat niet kon worden geïmporteerd, dus behoudt het zijn startstatus",
+      "controlScriptUnsupported_other": "{{count}} pompen of ventielen worden bediend door besturingsscripts die niet konden worden geïmporteerd, dus behouden ze hun startstatus",
+      "pumpPressureBandUnsupported_one": "1 pomp heeft een regeling voor variabele snelheid met een drukdoelbereik dat niet kan worden weergegeven, dus het bereik is niet geïmporteerd",
+      "pumpPressureBandUnsupported_other": "{{count}} pompen hebben regelingen voor variabele snelheid met drukdoelbereiken die niet kunnen worden weergegeven, dus de bereiken zijn niet geïmporteerd",
+      "selectionSetCustomerPointsUnsupported_one": "1 selectieset bevat klantpunten, die niet aan de set zijn toegevoegd",
+      "selectionSetCustomerPointsUnsupported_other": "{{count}} selectiesets bevatten klantpunten, die niet aan de sets zijn toegevoegd"
     },
     "paywall": {
       "captions": {
@@ -2186,7 +2192,8 @@
       "tag-assets-by-zone": "Onderdelen taggen met hun zone",
       "upsize-fastest-pipes": "De snelste leidingen vergroten",
       "infer-pipe-attributes": "Ontbrekende leidingattributen afleiden",
-      "close-pipes-impact": "Gevolg van het sluiten van de geselecteerde leidingen"
+      "close-pipes-impact": "Gevolg van het sluiten van de geselecteerde leidingen",
+      "reverse-backward-pipes": "Leidingen met een omgekeerde stroming omdraaien"
     },
     "downloadAllAsZip": "Alles downloaden als zip",
     "saveAll": "Alles opslaan",
@@ -2503,12 +2510,12 @@
     "noDemands": "Dit model heeft geen te schalen vragen.",
     "noSelection": "Selecteer een vraagcorrectie om de details ervan te bekijken.",
     "patternColumn": "Patroon",
-    "scaledColumn": "Geschaald",
     "scaling": "Vraagschaling",
     "switcherLabel": "Vraag",
     "switcherTooltip": "Schakel vraag",
     "title": "Vragen",
-    "total": "Totaal"
+    "total": "Totaal",
+    "averageDemandColumn": "Gemiddeld"
   },
   "junctionLeakage": "Lekkage",
   "leakage": "Lekkage",

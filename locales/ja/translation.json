@@ -2016,7 +2016,13 @@
       "valveBuiltinCurveUnknown_one": "1つの弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました",
       "valveBuiltinCurveUnknown_other": "{{count}}個の弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました",
       "valveParallelRegulatorSeparated_one": "EPANETでは解決できないため、1つの調整弁が他の弁と同じノードを保持しているため、そのノードに1 mの管で接続された独自の接点で調整を行います",
-      "valveParallelRegulatorSeparated_other": "EPANETでは解決できないため、{{count}}個の調整弁が他の弁と同じノードを保持しているため、それぞれがそのノードに1 mの管で接続された独自の接点で調整を行います"
+      "valveParallelRegulatorSeparated_other": "EPANETでは解決できないため、{{count}}個の調整弁が他の弁と同じノードを保持しているため、それぞれがそのノードに1 mの管で接続された独自の接点で調整を行います",
+      "controlScriptUnsupported_one": "インポートできなかった制御スクリプトによって操作されるポンプまたは弁が1つあるため、開始状態が維持されます",
+      "controlScriptUnsupported_other": "インポートできなかった制御スクリプトによって操作されるポンプまたは弁が {{count}} 個あるため、それぞれの開始状態が維持されます",
+      "pumpPressureBandUnsupported_one": "1つのポンプには表現できない圧力目標範囲を持つ可変速制御があるため、範囲はインポートされませんでした",
+      "pumpPressureBandUnsupported_other": "{{count}}個のポンプには表現できない圧力目標範囲を持つ可変速制御があるため、それらの範囲はインポートされませんでした",
+      "selectionSetCustomerPointsUnsupported_one": "1つの選択セットに顧客ポイントが含まれていましたが、セットに追加されませんでした",
+      "selectionSetCustomerPointsUnsupported_other": "{{count}}個の選択セットに顧客ポイントが含まれていましたが、セットに追加されませんでした"
     },
     "paywall": {
       "captions": {
@@ -2186,7 +2192,8 @@
       "tag-assets-by-zone": "アセットをゾーンでタグ付け",
       "upsize-fastest-pipes": "最も速い管を大口径化",
       "infer-pipe-attributes": "不足している管属性を推測",
-      "close-pipes-impact": "選択した管を閉じることの影響"
+      "close-pipes-impact": "選択した管を閉じることの影響",
+      "reverse-backward-pipes": "逆方向に流れる管を反転"
     },
     "downloadAllAsZip": "すべてをzipでダウンロード",
     "saveAll": "すべて保存",
@@ -2503,12 +2510,12 @@
     "noDemands": "このモデルにはスケーリングする需要がありません。",
     "noSelection": "詳細を表示する需要調整を選択してください。",
     "patternColumn": "パターン",
-    "scaledColumn": "スケーリング後",
     "scaling": "需要スケーリング",
     "switcherLabel": "需要",
     "switcherTooltip": "需要を切り替え",
     "title": "需要",
-    "total": "合計"
+    "total": "合計",
+    "averageDemandColumn": "平均"
   },
   "junctionLeakage": "漏水",
   "leakage": "漏水",
