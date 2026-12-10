@@ -2507,7 +2507,6 @@
     "factorColumn": "係数",
     "fallbackFactor": "フォールバック係数",
     "manage": "需要を管理…",
-    "noDemands": "このモデルにはスケーリングする需要がありません。",
     "noSelection": "詳細を表示する需要調整を選択してください。",
     "patternColumn": "パターン",
     "scaling": "需要スケーリング",
@@ -2515,11 +2514,19 @@
     "switcherTooltip": "需要を切り替え",
     "title": "需要",
     "total": "合計",
-    "averageDemandColumn": "平均"
+    "averageDemandColumn": "平均",
+    "addPatternRule": "パターンルールを追加",
+    "allPatterns": "すべてのパターン",
+    "otherPatterns": "その他のパターン",
+    "removePatternRule": "パターンルールを削除",
+    "searchPatterns": "パターンを検索"
   },
   "junctionLeakage": "漏水",
   "leakage": "漏水",
   "leakArea": "漏水面積",
   "leakExpansion": "漏水拡大",
-  "recentNetworksUnsupportedBrowser": "最近のプロジェクトは、Chromiumベースのブラウザ（Chrome、Edgeなど）を使用している場合にのみ利用可能です。"
+  "recentNetworksUnsupportedBrowser": "最近のプロジェクトは、Chromiumベースのブラウザ（Chrome、Edgeなど）を使用している場合にのみ利用可能です。",
+  "clipboardCopyFailed": "ブラウザがコピーを許可しませんでした。もう一度お試しください。",
+  "clipboardCopyFocusLost": "コピーが完了する前にアプリから離れたため、ブラウザが許可しませんでした。もう一度コピーし、完了するまでこのタブにとどまってください。",
+  "clipboardPasteUnsupported": "このブラウザではアプリによるクリップボードの読み取りが許可されていません。代わりにCtrl+V（Macでは⌘V）を押して貼り付けてください。"
 }

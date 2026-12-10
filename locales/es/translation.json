@@ -2514,7 +2514,6 @@
     "factorColumn": "Factor",
     "fallbackFactor": "Factor de respaldo",
     "manage": "Gestionar demandas…",
-    "noDemands": "Este modelo no tiene demandas para escalar.",
     "noSelection": "Selecciona un ajuste de demanda para ver sus detalles.",
     "patternColumn": "Patrón",
     "scaling": "Escalado de demanda",
@@ -2522,11 +2521,19 @@
     "switcherTooltip": "Cambiar demanda",
     "title": "Consumos",
     "total": "Total",
-    "averageDemandColumn": "Promedio"
+    "averageDemandColumn": "Promedio",
+    "addPatternRule": "Añadir regla de patrón",
+    "allPatterns": "Todos los patrones",
+    "otherPatterns": "Otros patrones",
+    "removePatternRule": "Eliminar regla de patrón",
+    "searchPatterns": "Buscar patrones"
   },
   "junctionLeakage": "Fugas",
   "leakage": "Fugas",
   "leakArea": "Área de fuga",
   "leakExpansion": "Expansión de fuga",
-  "recentNetworksUnsupportedBrowser": "Los proyectos recientes solo están disponibles al usar navegadores basados en Chromium (Chrome, Edge...)."
+  "recentNetworksUnsupportedBrowser": "Los proyectos recientes solo están disponibles al usar navegadores basados en Chromium (Chrome, Edge...).",
+  "clipboardCopyFailed": "El navegador no permitió la copia. Inténtalo de nuevo.",
+  "clipboardCopyFocusLost": "Cambiaste de aplicación antes de que terminara la copia, por lo que el navegador no lo permitió. Vuelve a copiar y quédate en esta pestaña hasta que se complete.",
+  "clipboardPasteUnsupported": "Este navegador no permite que la aplicación lea el portapapeles. Presiona Ctrl+V (⌘V en Mac) para pegar en su lugar."
 }

@@ -2507,7 +2507,6 @@
     "factorColumn": "Faktor",
     "fallbackFactor": "Faktor cadangan",
     "manage": "Kelola kebutuhan…",
-    "noDemands": "Model ini tidak memiliki kebutuhan untuk disesuaikan.",
     "noSelection": "Pilih penyesuaian kebutuhan untuk melihat detailnya.",
     "patternColumn": "Pola",
     "scaling": "Penskalaan kebutuhan",
@@ -2515,11 +2514,19 @@
     "switcherTooltip": "Ganti kebutuhan",
     "title": "Kebutuhan",
     "total": "Total",
-    "averageDemandColumn": "Rata-rata"
+    "averageDemandColumn": "Rata-rata",
+    "addPatternRule": "Tambah aturan pola",
+    "allPatterns": "Semua pola",
+    "otherPatterns": "Pola lain",
+    "removePatternRule": "Hapus aturan pola",
+    "searchPatterns": "Cari pola"
   },
   "junctionLeakage": "Kebocoran",
   "leakage": "Kebocoran",
   "leakArea": "Area kebocoran",
   "leakExpansion": "Perluasan kebocoran",
-  "recentNetworksUnsupportedBrowser": "Proyek terbaru hanya tersedia saat menggunakan browser berbasis Chromium (Chrome, Edge...)."
+  "recentNetworksUnsupportedBrowser": "Proyek terbaru hanya tersedia saat menggunakan browser berbasis Chromium (Chrome, Edge...).",
+  "clipboardCopyFailed": "Browser tidak mengizinkan penyalinan. Coba lagi.",
+  "clipboardCopyFocusLost": "Anda beralih dari aplikasi sebelum penyalinan selesai, sehingga browser tidak mengizinkannya. Salin lagi dan tetap berada di tab ini hingga selesai.",
+  "clipboardPasteUnsupported": "Browser ini tidak mengizinkan aplikasi membaca papan klip. Tekan Ctrl+V (⌘V di Mac) untuk menempelkan sebagai gantinya."
 }

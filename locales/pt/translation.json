@@ -2507,7 +2507,6 @@
     "factorColumn": "Fator",
     "fallbackFactor": "Fator de fallback",
     "manage": "Gerenciar demandas…",
-    "noDemands": "Este modelo não tem demandas para dimensionar.",
     "noSelection": "Selecione um ajuste de demanda para ver seus detalhes.",
     "patternColumn": "Padrão",
     "scaling": "Dimensionamento de demanda",
@@ -2515,11 +2514,19 @@
     "switcherTooltip": "Alternar demanda",
     "title": "Demandas",
     "total": "Total",
-    "averageDemandColumn": "Média"
+    "averageDemandColumn": "Média",
+    "addPatternRule": "Adicionar regra de padrão",
+    "allPatterns": "Todos os padrões",
+    "otherPatterns": "Outros padrões",
+    "removePatternRule": "Remover regra de padrão",
+    "searchPatterns": "Pesquisar padrões"
   },
   "junctionLeakage": "Vazamento",
   "leakage": "Vazamento",
   "leakArea": "Área de vazamento",
   "leakExpansion": "Expansão de vazamento",
-  "recentNetworksUnsupportedBrowser": "Projetos recentes estão disponíveis apenas ao usar navegadores baseados em Chromium (Chrome, Edge...)."
+  "recentNetworksUnsupportedBrowser": "Projetos recentes estão disponíveis apenas ao usar navegadores baseados em Chromium (Chrome, Edge...).",
+  "clipboardCopyFailed": "O navegador não permitiu a cópia. Tente novamente.",
+  "clipboardCopyFocusLost": "Você saiu do aplicativo antes de a cópia terminar, portanto o navegador não permitiu. Copie novamente e permaneça nesta aba até que o processo seja concluído.",
+  "clipboardPasteUnsupported": "Este navegador não permite que o aplicativo leia a área de transferência. Pressione Ctrl+V (⌘V no Mac) para colar."
 }

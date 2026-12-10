@@ -2507,7 +2507,6 @@
     "factorColumn": "Facteur",
     "fallbackFactor": "Facteur de repli",
     "manage": "Gérer les demandes…",
-    "noDemands": "Ce modèle n'a aucune demande à mettre à l'échelle.",
     "noSelection": "Sélectionnez un ajustement de demande pour afficher ses détails.",
     "patternColumn": "Motif",
     "scaling": "Mise à l'échelle de la demande",
@@ -2515,11 +2514,19 @@
     "switcherTooltip": "Changer de demande",
     "title": "Demandes",
     "total": "Total",
-    "averageDemandColumn": "Moyenne"
+    "averageDemandColumn": "Moyenne",
+    "addPatternRule": "Ajouter une règle de motif",
+    "allPatterns": "Tous les motifs",
+    "otherPatterns": "Autres motifs",
+    "removePatternRule": "Supprimer la règle de motif",
+    "searchPatterns": "Rechercher des motifs"
   },
   "junctionLeakage": "Fuite",
   "leakage": "Fuite",
   "leakArea": "Zone de fuite",
   "leakExpansion": "Expansion de fuite",
-  "recentNetworksUnsupportedBrowser": "Les projets récents sont uniquement disponibles lors de l'utilisation de navigateurs basés sur Chromium (Chrome, Edge...)."
+  "recentNetworksUnsupportedBrowser": "Les projets récents sont uniquement disponibles lors de l'utilisation de navigateurs basés sur Chromium (Chrome, Edge...).",
+  "clipboardCopyFailed": "Le navigateur n'a pas autorisé la copie. Réessayez.",
+  "clipboardCopyFocusLost": "Vous avez quitté l'application avant la fin de la copie, le navigateur l'a donc refusée. Copiez à nouveau et restez sur cet onglet jusqu'à ce qu'elle soit terminée.",
+  "clipboardPasteUnsupported": "Ce navigateur ne permet pas à l'application de lire le presse-papiers. Appuyez sur Ctrl+V (⌘V sur Mac) pour coller à la place."
 }

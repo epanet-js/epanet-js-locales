@@ -841,6 +841,9 @@
   "clipboardPermissionDeniedTitle": "Could not copy to clipboard",
   "clipboardPasteDeniedTitle": "Could not paste from clipboard",
   "clipboardPermissionDenied": "Clipboard access is blocked. Enable it in your browser's site settings, then try again.",
+  "clipboardCopyFailed": "The browser didn't allow the copy. Try again.",
+  "clipboardCopyFocusLost": "You switched away from the app before the copy finished, so the browser didn't allow it. Copy again and stay on this tab until it completes.",
+  "clipboardPasteUnsupported": "This browser doesn't let the app read the clipboard. Press Ctrl+V (⌘V on Mac) to paste instead.",
   "savePermissionDenied": "Permission to write the file was denied. The project was not saved.",
   "onlyOneInp": "Multiple INPs",
   "onlyOneInpExplain": "Only one INP file is allowed at a time.\nThe first one will be used.",
@@ -2042,8 +2045,12 @@
     "factorColumn": "Factor",
     "averageDemandColumn": "Average",
     "fallbackFactor": "Fallback factor",
-    "total": "Total",
-    "noDemands": "This model has no demands to scale."
+    "addPatternRule": "Add pattern rule",
+    "searchPatterns": "Search patterns",
+    "otherPatterns": "Other patterns",
+    "allPatterns": "All patterns",
+    "removePatternRule": "Remove pattern rule",
+    "total": "Total"
   },
   "curves": {
     "title": "Curves",

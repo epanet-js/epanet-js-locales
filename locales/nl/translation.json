@@ -2507,7 +2507,6 @@
     "factorColumn": "Factor",
     "fallbackFactor": "Terugvalfactor",
     "manage": "Vragen beheren…",
-    "noDemands": "Dit model heeft geen te schalen vragen.",
     "noSelection": "Selecteer een vraagcorrectie om de details ervan te bekijken.",
     "patternColumn": "Patroon",
     "scaling": "Vraagschaling",
@@ -2515,11 +2514,19 @@
     "switcherTooltip": "Schakel vraag",
     "title": "Vragen",
     "total": "Totaal",
-    "averageDemandColumn": "Gemiddeld"
+    "averageDemandColumn": "Gemiddeld",
+    "addPatternRule": "Patroonregel toevoegen",
+    "allPatterns": "Alle patronen",
+    "otherPatterns": "Overige patronen",
+    "removePatternRule": "Patroonregel verwijderen",
+    "searchPatterns": "Patronen zoeken"
   },
   "junctionLeakage": "Lekkage",
   "leakage": "Lekkage",
   "leakArea": "Lekoppervlak",
   "leakExpansion": "Lekuitbreiding",
-  "recentNetworksUnsupportedBrowser": "Recente projecten zijn alleen beschikbaar bij gebruik van op Chromium gebaseerde browsers (Chrome, Edge...)."
+  "recentNetworksUnsupportedBrowser": "Recente projecten zijn alleen beschikbaar bij gebruik van op Chromium gebaseerde browsers (Chrome, Edge...).",
+  "clipboardCopyFailed": "De browser stond het kopiëren niet toe. Probeer het opnieuw.",
+  "clipboardCopyFocusLost": "U bent van de app weggeschakeld voordat het kopiëren was voltooid, dus de browser stond dit niet toe. Kopieer opnieuw en blijf op dit tabblad totdat het is voltooid.",
+  "clipboardPasteUnsupported": "Deze browser laat de app het klembord niet lezen. Druk op Ctrl+V (⌘V op Mac) om te plakken."
 }
