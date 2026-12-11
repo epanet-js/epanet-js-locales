@@ -2029,7 +2029,9 @@
       "pumpPressureBandUnsupported_one": "1 Bomba tiene un control de velocidad variable con una banda de presión objetivo que no se puede representar, por lo que la banda no fue importada",
       "pumpPressureBandUnsupported_other": "{{count}} Bombas tienen controles de velocidad variable con bandas de presión objetivo que no se pueden representar, por lo que las bandas no fueron importadas",
       "selectionSetCustomerPointsUnsupported_one": "1 Conjunto de selección incluye puntos de consumo, los cuales no fueron añadidos al conjunto",
-      "selectionSetCustomerPointsUnsupported_other": "{{count}} Conjuntos de selección incluyen puntos de consumo, los cuales no fueron añadidos a los conjuntos"
+      "selectionSetCustomerPointsUnsupported_other": "{{count}} Conjuntos de selección incluyen puntos de consumo, los cuales no fueron añadidos a los conjuntos",
+      "valveSeparatedFromTank_one": "1 Válvula reguladora se conecta directamente a un tanque o embalse, lo cual EPANET no permite, por lo que se conecta a un nudo propio unido a ese nudo por una tubería de 1 m",
+      "valveSeparatedFromTank_other": "{{count}} Válvulas reguladoras se conectan directamente a un tanque o embalse, lo cual EPANET não permite, por lo que cada una se conecta a un nudo propio unido a ese nudo por una tubería de 1 m"
     },
     "paywall": {
       "captions": {
@@ -2042,6 +2044,17 @@
       "plans": "La conversión de modelos está disponible en planes de pago.",
       "title": "Mejora para convertir modelos",
       "trial": "La conversión de modelos es una función de pago. Activa tu prueba gratuita para obtener acceso completo durante 14 días—no se requiere tarjeta de crédito."
+    },
+    "welcome": {
+      "notifyMe": "Notificarme",
+      "willNotify": "Te avisaremos"
+    },
+    "wizard": {
+      "noNetworks": "No pudimos encontrar ninguna red en este archivo.",
+      "selectNetworkDetail": "Un archivo {{1}} puede contener varias redes. Selecciona la que deseas convertir.",
+      "selectNetworkTitle": "Selecciona la red a cargar",
+      "selectProjectionTitle": "Seleccionar proyección de la red",
+      "title": "Convertir modelo {{1}}"
     }
   },
   "dbUnavailable.description": "Algo salió mal y este proyecto ya no se puede guardar. Intenta de nuevo, o recarga la página para continuar — cualquier cambio sin guardar se perderá.",
@@ -2526,7 +2539,12 @@
     "allPatterns": "Todos los patrones",
     "otherPatterns": "Otros patrones",
     "removePatternRule": "Eliminar regla de patrón",
-    "searchPatterns": "Buscar patrones"
+    "searchPatterns": "Buscar patrones",
+    "exampleIndustrial": "Industrial",
+    "exampleResidential": "Residencial",
+    "patternRulesDescription": "Escala cada patrón de demanda por su propio factor o promedio objetivo, para que las demandas residenciales e industriales puedan crecer de forma independiente.",
+    "patternRulesExample": "Ejemplo de reglas de patrón",
+    "patternRulesUpgradeTitle": "Ajustar demandas por patrón"
   },
   "junctionLeakage": "Fugas",
   "leakage": "Fugas",

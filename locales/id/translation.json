@@ -2022,7 +2022,9 @@
       "pumpPressureBandUnsupported_one": "1 Pompa memiliki kontrol kecepatan variabel dengan rentang target tekanan yang tidak dapat direpresentasikan, sehingga rentang tersebut tidak diimpor",
       "pumpPressureBandUnsupported_other": "{{count}} Pompa memiliki kontrol kecepatan variabel dengan rentang target tekanan yang tidak dapat direpresentasikan, sehingga rentang tersebut tidak diimpor",
       "selectionSetCustomerPointsUnsupported_one": "1 Set pilihan mencakup titik pelanggan, yang tidak ditambahkan ke set",
-      "selectionSetCustomerPointsUnsupported_other": "{{count}} Set pilihan mencakup titik pelanggan, yang tidak ditambahkan ke set"
+      "selectionSetCustomerPointsUnsupported_other": "{{count}} Set pilihan mencakup titik pelanggan, yang tidak ditambahkan ke set",
+      "valveSeparatedFromTank_one": "1 Katup pengatur terhubung langsung ke tangki atau reservoir, yang tidak diizinkan oleh EPANET, sehingga ia terhubung ke sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m",
+      "valveSeparatedFromTank_other": "{{count}} Katup pengatur terhubung langsung ke tangki atau reservoir, yang tidak diizinkan oleh EPANET, sehingga masing-masing terhubung ke sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m"
     },
     "paywall": {
       "captions": {
@@ -2035,6 +2037,17 @@
       "plans": "Konversi model tersedia pada paket berbayar.",
       "title": "Tingkatkan untuk mengonversi model",
       "trial": "Konversi model adalah fitur berbayar. Aktifkan uji coba gratis Anda untuk mendapatkan akses penuh selama 14 hari—tanpa kartu kredit diperlukan."
+    },
+    "welcome": {
+      "notifyMe": "Beritahu saya",
+      "willNotify": "Kami akan memberi tahu Anda"
+    },
+    "wizard": {
+      "noNetworks": "Kami tidak dapat menemukan jaringan apa pun dalam file ini.",
+      "selectNetworkDetail": "File {{1}} dapat menampung beberapa jaringan. Pilih yang ingin Anda konversi.",
+      "selectNetworkTitle": "Pilih jaringan yang akan dimuat",
+      "selectProjectionTitle": "Pilih proyeksi jaringan",
+      "title": "Konversi model {{1}}"
     }
   },
   "dbUnavailable.description": "Terjadi kesalahan dan proyek ini tidak dapat disimpan lagi. Coba lagi, atau muat ulang halaman untuk melanjutkan — perubahan yang belum disimpan akan hilang.",
@@ -2519,7 +2532,12 @@
     "allPatterns": "Semua pola",
     "otherPatterns": "Pola lain",
     "removePatternRule": "Hapus aturan pola",
-    "searchPatterns": "Cari pola"
+    "searchPatterns": "Cari pola",
+    "exampleIndustrial": "Industri",
+    "exampleResidential": "Perumahan",
+    "patternRulesDescription": "Skalakan setiap pola kebutuhan dengan faktor atau target rata-ratanya sendiri, sehingga kebutuhan perumahan dan industri dapat tumbuh secara independen.",
+    "patternRulesExample": "Contoh aturan pola",
+    "patternRulesUpgradeTitle": "Sesuaikan kebutuhan berdasarkan pola"
   },
   "junctionLeakage": "Kebocoran",
   "leakage": "Kebocoran",

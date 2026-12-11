@@ -2022,7 +2022,9 @@
       "pumpPressureBandUnsupported_one": "1 pomp heeft een regeling voor variabele snelheid met een drukdoelbereik dat niet kan worden weergegeven, dus het bereik is niet geïmporteerd",
       "pumpPressureBandUnsupported_other": "{{count}} pompen hebben regelingen voor variabele snelheid met drukdoelbereiken die niet kunnen worden weergegeven, dus de bereiken zijn niet geïmporteerd",
       "selectionSetCustomerPointsUnsupported_one": "1 selectieset bevat klantpunten, die niet aan de set zijn toegevoegd",
-      "selectionSetCustomerPointsUnsupported_other": "{{count}} selectiesets bevatten klantpunten, die niet aan de sets zijn toegevoegd"
+      "selectionSetCustomerPointsUnsupported_other": "{{count}} selectiesets bevatten klantpunten, die niet aan de sets zijn toegevoegd",
+      "valveSeparatedFromTank_one": "1 regelventiel verbindt direct met een tank of reservoir, wat EPANET niet toestaat, dus het verbindt met een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m",
+      "valveSeparatedFromTank_other": "{{count}} regelventielen verbinden direct met een tank of reservoir, wat EPANET niet toestaat, dus elk verbindt met een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m"
     },
     "paywall": {
       "captions": {
@@ -2035,6 +2037,17 @@
       "plans": "Modelconversie is beschikbaar op betaalde abonnementen.",
       "title": "Upgrade om modellen te converteren",
       "trial": "Modelconversie is een betaalde functie. Activeer uw gratis proefperiode om 14 dagen lang volledige toegang te krijgen — geen creditcard vereist."
+    },
+    "welcome": {
+      "notifyMe": "Breng mij op de hoogte",
+      "willNotify": "We houden u op de hoogte"
+    },
+    "wizard": {
+      "noNetworks": "We konden geen netwerk vinden in dit bestand.",
+      "selectNetworkDetail": "Een {{1}}-bestand kan meerdere netwerken bevatten. Selecteer degene die u wilt converteren.",
+      "selectNetworkTitle": "Selecteer het te laden netwerk",
+      "selectProjectionTitle": "Selecteer netwerkprojectie",
+      "title": "Converteer {{1}} model"
     }
   },
   "dbUnavailable.description": "Er is iets misgegaan en dit project kan niet langer worden opgeslagen. Probeer het opnieuw, of herlaad de pagina om door te gaan — niet-opgeslagen wijzigingen gaan verloren.",
@@ -2519,7 +2532,12 @@
     "allPatterns": "Alle patronen",
     "otherPatterns": "Overige patronen",
     "removePatternRule": "Patroonregel verwijderen",
-    "searchPatterns": "Patronen zoeken"
+    "searchPatterns": "Patronen zoeken",
+    "exampleIndustrial": "Industrieel",
+    "exampleResidential": "Residentieel",
+    "patternRulesDescription": "Schaal elk vraagpatroon met zijn eigen factor of doalgemiddelde, zodat residentiële en industriële vragen onafhankelijk kunnen groeien.",
+    "patternRulesExample": "Voorbeeld van patroonregels",
+    "patternRulesUpgradeTitle": "Pas vragen aan per patroon"
   },
   "junctionLeakage": "Lekkage",
   "leakage": "Lekkage",

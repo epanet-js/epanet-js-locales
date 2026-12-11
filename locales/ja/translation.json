@@ -2022,7 +2022,9 @@
       "pumpPressureBandUnsupported_one": "1つのポンプには表現できない圧力目標範囲を持つ可変速制御があるため、範囲はインポートされませんでした",
       "pumpPressureBandUnsupported_other": "{{count}}個のポンプには表現できない圧力目標範囲を持つ可変速制御があるため、それらの範囲はインポートされませんでした",
       "selectionSetCustomerPointsUnsupported_one": "1つの選択セットに顧客ポイントが含まれていましたが、セットに追加されませんでした",
-      "selectionSetCustomerPointsUnsupported_other": "{{count}}個の選択セットに顧客ポイントが含まれていましたが、セットに追加されませんでした"
+      "selectionSetCustomerPointsUnsupported_other": "{{count}}個の選択セットに顧客ポイントが含まれていましたが、セットに追加されませんでした",
+      "valveSeparatedFromTank_one": "1つの調整弁が配水池または貯水池に直接接続されていますが、EPANETでは許可されていないため、1 mの管でそのノードに接続された独自の接点に接続されます",
+      "valveSeparatedFromTank_other": "{{count}}個の調整弁が配水池または貯水池に直接接続されていますが、EPANETでは許可されていないため、それぞれが1 mの管でそのノードに接続された独自の接点に接続されます"
     },
     "paywall": {
       "captions": {
@@ -2035,6 +2037,17 @@
       "plans": "モデル変換は有料プランで利用できます。",
       "title": "モデルを変換するにはアップグレードしてください",
       "trial": "モデル変換は有料機能です。無料トライアルを有効にして、14日間フルアクセスをお楽しみください—クレジットカードは不要です。"
+    },
+    "welcome": {
+      "notifyMe": "通知を受け取る",
+      "willNotify": "通知します"
+    },
+    "wizard": {
+      "noNetworks": "このファイル内にネットワークが見つかりませんでした。",
+      "selectNetworkDetail": "{{1}} ファイルには複数のネットワークを含めることができます。変換するネットワークを選択してください。",
+      "selectNetworkTitle": "読み込むネットワークを選択",
+      "selectProjectionTitle": "ネットワークの投影を選択",
+      "title": "{{1}} モデルを変換"
     }
   },
   "dbUnavailable.description": "問題が発生し、このプロジェクトは保存できなくなりました。もう一度お試しいただくか、ページをリロードして続行してください — 未保存の変更はすべて失われます。",
@@ -2519,7 +2532,12 @@
     "allPatterns": "すべてのパターン",
     "otherPatterns": "その他のパターン",
     "removePatternRule": "パターンルールを削除",
-    "searchPatterns": "パターンを検索"
+    "searchPatterns": "パターンを検索",
+    "exampleIndustrial": "工業用",
+    "exampleResidential": "住宅用",
+    "patternRulesDescription": "各需要パターンを独自の係数またはターゲット平均でスケーリングし、住宅需要と工業需要を独立して増加させることができます。",
+    "patternRulesExample": "パターンルールの例",
+    "patternRulesUpgradeTitle": "パターンごとに需要を調整"
   },
   "junctionLeakage": "漏水",
   "leakage": "漏水",
