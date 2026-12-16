@@ -261,7 +261,6 @@
   "accessToken": "Token de acceso",
   "upgradeYourAccount": "Mejora tu cuenta",
   "upgrade": "Mejorar cuenta",
-  "planExplain": "Plan {{1}}",
   "plan.pro": "Plan profesional",
   "plan.free": "Plan gratuito",
   "plan.education": "Educación",
@@ -1192,6 +1191,16 @@
       "unsupportedFormat": "Solo se pueden importar archivos .csv y .xlsx",
       "updated": "{{1}} actualizados",
       "notModified": "{{1}} sin modificar"
+    },
+    "patternUsedBy": {
+      "customerPointDemand": "Una demanda en el punto de consumo {{1}} lo utiliza.",
+      "demandAdjustment": "El ajuste de demanda \"{{1}}\" tiene una regla de patrón para él.",
+      "energyGlobalPrice": "El precio global de la energía de la simulación lo utiliza.",
+      "junctionDemand": "Una demanda en el nudo {{1}} lo utiliza.",
+      "pumpEnergyPrice": "La bomba {{1}} lo utiliza para su precio de la energía.",
+      "pumpSpeed": "La bomba {{1}} lo utiliza para su velocidad.",
+      "qualitySource": "La fuente de calidad en {{1}} lo utiliza.",
+      "reservoirHead": "El embalse {{1}} lo utiliza para su carga."
     }
   },
   "curves": {
@@ -1241,6 +1250,12 @@
       "unsupportedFormat": "Solo se pueden importar archivos .csv y .xlsx",
       "updated": "{{1}} actualizados",
       "wrongDialog": "La curva pertenece a otra biblioteca. Ignorada"
+    },
+    "curveUsedBy": {
+      "pumpCurve": "La bomba {{1}} la utiliza como su curva de bomba.",
+      "pumpEfficiency": "La bomba {{1}} la utiliza como su curva de eficiencia.",
+      "tankVolume": "El tanque {{1}} la utiliza como su curva de volumen.",
+      "valveCurve": "La válvula {{1}} la utiliza como su curva."
     }
   },
   "openCurvesLibrary": "Abrir biblioteca...",
@@ -2031,7 +2046,11 @@
       "selectionSetCustomerPointsUnsupported_one": "1 Conjunto de selección incluye puntos de consumo, los cuales no fueron añadidos al conjunto",
       "selectionSetCustomerPointsUnsupported_other": "{{count}} Conjuntos de selección incluyen puntos de consumo, los cuales no fueron añadidos a los conjuntos",
       "valveSeparatedFromTank_one": "1 Válvula reguladora se conecta directamente a un tanque o embalse, lo cual EPANET no permite, por lo que se conecta a un nudo propio unido a ese nudo por una tubería de 1 m",
-      "valveSeparatedFromTank_other": "{{count}} Válvulas reguladoras se conectan directamente a un tanque o embalse, lo cual EPANET não permite, por lo que cada una se conecta a un nudo propio unido a ese nudo por una tubería de 1 m"
+      "valveSeparatedFromTank_other": "{{count}} Válvulas reguladoras se conectan directamente a un tanque o embalse, lo cual EPANET não permite, por lo que cada una se conecta a un nudo propio unido a ese nudo por una tubería de 1 m",
+      "flowModulatedSourceNotFound_one": "1 Válvula ajusta su presión desde el caudal a través de un enlace que no pudo encontrarse, por lo que lee el caudal a través de sí misma en su lugar",
+      "flowModulatedSourceNotFound_other": "{{count}} Válvulas ajustan su presión desde el caudal a través de enlaces que no pudieron encontrarse, por lo que leen el caudal a través de sí mismas en su lugar",
+      "junctionElevationMissing_one": "1 Nudo no especifica elevación, por lo que fue importado a elevación 0, que es a la que el origen lo simula",
+      "junctionElevationMissing_other": "{{count}} Nudos no especifican elevación, por lo que fueron importados a elevación 0, que es a la que el origen los simula"
     },
     "paywall": {
       "captions": {

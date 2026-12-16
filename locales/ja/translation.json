@@ -413,7 +413,6 @@
   "plan.pro": "プロフェッショナルプラン",
   "planChangesFromSupport": "プラン変更にはサポートが必要です",
   "planChangesFromSupportExplain": "サブスクリプションを変更するには、サポートチームにお問い合わせください。",
-  "planExplain": "{{1}}プラン",
   "power": "動力",
   "pressure": "圧力",
   "pressures": "圧力",
@@ -1179,6 +1178,16 @@
       "unsupportedFormat": ".csv および .xlsx ファイルのみインポートできます",
       "updated": "{{1}} 件更新されました",
       "notModified": "{{1}} 件変更されませんでした"
+    },
+    "patternUsedBy": {
+      "customerPointDemand": "顧客ポイント {{1}} の需要がこれを使用しています。",
+      "demandAdjustment": "需要調整「{{1}}}」にはこれに対するパターンルールがあります。",
+      "energyGlobalPrice": "シミュレーションのグローバルエネルギー価格はこれを使用しています。",
+      "junctionDemand": "接点 {{1}} の需要がこれを使用しています。",
+      "pumpEnergyPrice": "ポンプ {{1}} はエネルギー価格にこれを使用しています。",
+      "pumpSpeed": "ポンプ {{1}} は速度にこれを使用しています。",
+      "qualitySource": "{{1}} の水質源がこれを使用しています。",
+      "reservoirHead": "貯水池 {{1}} は水頭にこれを使用しています。"
     }
   },
   "curves": {
@@ -1228,6 +1237,12 @@
       "unsupportedFormat": ".csv および .xlsx ファイルのみインポートできます",
       "updated": "{{1}} 件更新されました",
       "wrongDialog": "曲線は別のライブラリに属しています。無視されました"
+    },
+    "curveUsedBy": {
+      "pumpCurve": "ポンプ {{1}} はこれをポンプ曲線として使用します。",
+      "pumpEfficiency": "ポンプ {{1}} はこれを効率曲線として使用します。",
+      "tankVolume": "配水池 {{1}} はこれを容量曲線として使用します。",
+      "valveCurve": "弁 {{1}} はこれを曲線として使用します。"
     }
   },
   "openCurvesLibrary": "ライブラリを開く...",
@@ -2024,7 +2039,11 @@
       "selectionSetCustomerPointsUnsupported_one": "1つの選択セットに顧客ポイントが含まれていましたが、セットに追加されませんでした",
       "selectionSetCustomerPointsUnsupported_other": "{{count}}個の選択セットに顧客ポイントが含まれていましたが、セットに追加されませんでした",
       "valveSeparatedFromTank_one": "1つの調整弁が配水池または貯水池に直接接続されていますが、EPANETでは許可されていないため、1 mの管でそのノードに接続された独自の接点に接続されます",
-      "valveSeparatedFromTank_other": "{{count}}個の調整弁が配水池または貯水池に直接接続されていますが、EPANETでは許可されていないため、それぞれが1 mの管でそのノードに接続された独自の接点に接続されます"
+      "valveSeparatedFromTank_other": "{{count}}個の調整弁が配水池または貯水池に直接接続されていますが、EPANETでは許可されていないため、それぞれが1 mの管でそのノードに接続された独自の接点に接続されます",
+      "flowModulatedSourceNotFound_one": "1つの弁は、見つからなかったリンクを通る流量から圧力を設定するため、代わりに自身の通過流量を読み取ります",
+      "flowModulatedSourceNotFound_other": "{{count}}個の弁は、見つからなかったリンクを通る流量から圧力を設定するため、それぞれ自身の通過流量を代わりに読み取ります",
+      "junctionElevationMissing_one": "1つの接点が標高を指定していないため、ソースがシミュレートしている値である標高0でインポートされました",
+      "junctionElevationMissing_other": "{{count}}個の接点が標高を指定していないため、ソースがシミュレートしている値である標高0でインポートされました"
     },
     "paywall": {
       "captions": {

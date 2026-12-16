@@ -227,7 +227,6 @@
   "accessToken": "Toegangstoken",
   "upgradeYourAccount": "Upgrade uw account",
   "upgrade": "Upgraden",
-  "planExplain": "{{1}} abonnement",
   "plan.pro": "Professioneel abonnement",
   "plan.free": "Gratis abonnement",
   "plan.education": "Onderwijs",
@@ -1179,6 +1178,16 @@
       "unsupportedFormat": "Alleen .csv en .xlsx bestanden kunnen worden geïmporteerd",
       "updated": "{{1}} bijgewerkt",
       "notModified": "{{1}} niet gewijzigd"
+    },
+    "patternUsedBy": {
+      "customerPointDemand": "Een vraag op klantpunt {{1}} gebruikt dit.",
+      "demandAdjustment": "Vraagcorrectie \"{{1}}\" heeft hiervoor een patroonregel.",
+      "energyGlobalPrice": "De globale energieprijs van de simulatie gebruikt dit.",
+      "junctionDemand": "Een vraag op knooppunt {{1}} gebruikt dit.",
+      "pumpEnergyPrice": "Pomp {{1}} gebruikt dit voor zijn energieprijs.",
+      "pumpSpeed": "Pomp {{1}} gebruikt dit voor zijn snelheid.",
+      "qualitySource": "De kwaliteitsbron op {{1}} gebruikt dit.",
+      "reservoirHead": "Reservoir {{1}} gebruikt dit voor zijn opvoerhoogte."
     }
   },
   "curves": {
@@ -1228,6 +1237,12 @@
       "unsupportedFormat": "Alleen .csv- en .xlsx-bestanden kunnen worden geïmporteerd",
       "updated": "{{1}} bijgewerkt",
       "wrongDialog": "Curve behoort tot een andere bibliotheek. Genegeerd"
+    },
+    "curveUsedBy": {
+      "pumpCurve": "Pomp {{1}} gebruikt dit als pompcurve.",
+      "pumpEfficiency": "Pomp {{1}} gebruikt dit als rendementscurve.",
+      "tankVolume": "Tank {{1}} gebruikt dit als volumecurve.",
+      "valveCurve": "Ventiel {{1}} gebruikt dit als curve."
     }
   },
   "openCurvesLibrary": "Bibliotheek openen...",
@@ -2024,7 +2039,11 @@
       "selectionSetCustomerPointsUnsupported_one": "1 selectieset bevat klantpunten, die niet aan de set zijn toegevoegd",
       "selectionSetCustomerPointsUnsupported_other": "{{count}} selectiesets bevatten klantpunten, die niet aan de sets zijn toegevoegd",
       "valveSeparatedFromTank_one": "1 regelventiel verbindt direct met een tank of reservoir, wat EPANET niet toestaat, dus het verbindt met een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m",
-      "valveSeparatedFromTank_other": "{{count}} regelventielen verbinden direct met een tank of reservoir, wat EPANET niet toestaat, dus elk verbindt met een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m"
+      "valveSeparatedFromTank_other": "{{count}} regelventielen verbinden direct met een tank of reservoir, wat EPANET niet toestaat, dus elk verbindt met een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m",
+      "flowModulatedSourceNotFound_one": "1 ventiel stelt zijn druk in op basis van de stroming door een verbinding die niet kon worden gevonden, dus leest het in plaats daarvan de stroming door zichzelf",
+      "flowModulatedSourceNotFound_other": "{{count}} ventielen stellen hun druk in op basis van de stroming door verbindingen die niet konden worden gevonden, dus lezen ze in plaats daarvan de stroming door zichzelf",
+      "junctionElevationMissing_one": "1 knooppunt vermeldt geen hoogte, dus het is geïmporteerd op hoogte 0, wat de hoogte is waarop de bron het simuleert",
+      "junctionElevationMissing_other": "{{count}} knooppunten vermelden geen hoogte, dus ze zijn geïmporteerd op hoogte 0, wat de hoogte is waarop de bron ze simuleert"
     },
     "paywall": {
       "captions": {

@@ -217,6 +217,12 @@
       "unsupportedFormat": "Hanya file .csv dan .xlsx yang dapat diimpor",
       "updated": "{{1}} diperbarui",
       "wrongDialog": "Kurva termasuk dalam pustaka lain. Diabaikan"
+    },
+    "curveUsedBy": {
+      "pumpCurve": "Pompa {{1}} menggunakannya sebagai kurva pompanya.",
+      "pumpEfficiency": "Pompa {{1}} menggunakannya sebagai kurva efisiensinya.",
+      "tankVolume": "Tangki {{1}} menggunakannya sebagai kurva volumenya.",
+      "valveCurve": "Katup {{1}} menggunakannya sebagai kurvanya."
     }
   },
   "curveType": "Jenis kurva",
@@ -1091,6 +1097,16 @@
       "unsupportedFormat": "Hanya file .csv dan .xlsx yang dapat diimpor",
       "updated": "{{1}} diperbarui",
       "notModified": "{{1}} tidak dimodifikasi"
+    },
+    "patternUsedBy": {
+      "customerPointDemand": "Kebutuhan pada titik pelanggan {{1}} menggunakannya.",
+      "demandAdjustment": "Penyesuaian kebutuhan \"{{1}}\" memiliki aturan pola untuknya.",
+      "energyGlobalPrice": "Harga energi global simulasi menggunakannya.",
+      "junctionDemand": "Kebutuhan pada sambungan {{1}} menggunakannya.",
+      "pumpEnergyPrice": "Pompa {{1}} menggunakannya untuk harga energinya.",
+      "pumpSpeed": "Pompa {{1}} menggunakannya untuk kecepatannya.",
+      "qualitySource": "Sumber kualitas pada {{1}} menggunakannya.",
+      "reservoirHead": "Reservoir {{1}} menggunakannya untuk head-nya."
     }
   },
   "pausePlayback": "Jeda pemutaran",
@@ -1115,7 +1131,6 @@
   "plan.pro": "Paket profesional",
   "planChangesFromSupport": "Perubahan paket memerlukan dukungan",
   "planChangesFromSupportExplain": "Silakan hubungi tim dukungan kami untuk mengubah langganan Anda.",
-  "planExplain": "Paket {{1}}",
   "playbackSpeedAuto": "1x",
   "playbackSpeedWarningSlow": "Memperbarui peta membutuhkan waktu lebih dari 1 detik per langkah — pemutaran akan lambat.",
   "playbackSpeedWarningTooFast": "Hasil mungkin tidak terlihat sebelum pembaruan berikutnya pada kecepatan ini.",
@@ -2024,7 +2039,11 @@
       "selectionSetCustomerPointsUnsupported_one": "1 Set pilihan mencakup titik pelanggan, yang tidak ditambahkan ke set",
       "selectionSetCustomerPointsUnsupported_other": "{{count}} Set pilihan mencakup titik pelanggan, yang tidak ditambahkan ke set",
       "valveSeparatedFromTank_one": "1 Katup pengatur terhubung langsung ke tangki atau reservoir, yang tidak diizinkan oleh EPANET, sehingga ia terhubung ke sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m",
-      "valveSeparatedFromTank_other": "{{count}} Katup pengatur terhubung langsung ke tangki atau reservoir, yang tidak diizinkan oleh EPANET, sehingga masing-masing terhubung ke sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m"
+      "valveSeparatedFromTank_other": "{{count}} Katup pengatur terhubung langsung ke tangki atau reservoir, yang tidak diizinkan oleh EPANET, sehingga masing-masing terhubung ke sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m",
+      "flowModulatedSourceNotFound_one": "1 Katup mengatur tekanannya dari aliran melalui tautan yang tidak dapat ditemukan, sehingga ia membaca aliran melalui dirinya sendiri sebagai gantinya",
+      "flowModulatedSourceNotFound_other": "{{count}} Katup mengatur tekanan mereka dari aliran melalui tautan yang tidak dapat ditemukan, sehingga mereka membaca aliran melalui diri mereka sendiri sebagai gantinya",
+      "junctionElevationMissing_one": "1 Sambungan tidak menyatakan elevasi, sehingga diimpor pada elevasi 0, yang merupakan cara sumber mensimulasikannya",
+      "junctionElevationMissing_other": "{{count}} Sambungan tidak menyatakan elevasi, sehingga diimpor pada elevasi 0, yang merupakan cara sumber mensimulasikannya"
     },
     "paywall": {
       "captions": {
