@@ -2537,7 +2537,8 @@
     "exampleResidential": "Perumahan",
     "patternRulesDescription": "Skalakan setiap pola kebutuhan dengan faktor atau target rata-ratanya sendiri, sehingga kebutuhan perumahan dan industri dapat tumbuh secara independen.",
     "patternRulesExample": "Contoh aturan pola",
-    "patternRulesUpgradeTitle": "Sesuaikan kebutuhan berdasarkan pola"
+    "patternRulesUpgradeTitle": "Sesuaikan kebutuhan berdasarkan pola",
+    "addAllPatternRules": "Tambahkan semua pola yang digunakan"
   },
   "junctionLeakage": "Kebocoran",
   "leakage": "Kebocoran",

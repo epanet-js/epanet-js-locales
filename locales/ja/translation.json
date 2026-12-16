@@ -2537,7 +2537,8 @@
     "exampleResidential": "住宅用",
     "patternRulesDescription": "各需要パターンを独自の係数またはターゲット平均でスケーリングし、住宅需要と工業需要を独立して増加させることができます。",
     "patternRulesExample": "パターンルールの例",
-    "patternRulesUpgradeTitle": "パターンごとに需要を調整"
+    "patternRulesUpgradeTitle": "パターンごとに需要を調整",
+    "addAllPatternRules": "使用されているすべてのパターンを追加"
   },
   "junctionLeakage": "漏水",
   "leakage": "漏水",

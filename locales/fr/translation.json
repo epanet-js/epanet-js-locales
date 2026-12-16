@@ -2537,7 +2537,8 @@
     "exampleResidential": "Résidentiel",
     "patternRulesDescription": "Mettre à l'échelle chaque motif de demande selon son propre facteur ou sa moyenne cible, de sorte que les demandes résidentielles et industrielles puissent croître indépendamment.",
     "patternRulesExample": "Exemple de règles de motifs",
-    "patternRulesUpgradeTitle": "Ajuster les demandes par motif"
+    "patternRulesUpgradeTitle": "Ajuster les demandes par motif",
+    "addAllPatternRules": "Ajouter tous les motifs utilisés"
   },
   "junctionLeakage": "Fuite",
   "leakage": "Fuite",

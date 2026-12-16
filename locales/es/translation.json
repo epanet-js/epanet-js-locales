@@ -2544,7 +2544,8 @@
     "exampleResidential": "Residencial",
     "patternRulesDescription": "Escala cada patrón de demanda por su propio factor o promedio objetivo, para que las demandas residenciales e industriales puedan crecer de forma independiente.",
     "patternRulesExample": "Ejemplo de reglas de patrón",
-    "patternRulesUpgradeTitle": "Ajustar demandas por patrón"
+    "patternRulesUpgradeTitle": "Ajustar demandas por patrón",
+    "addAllPatternRules": "Añadir todos los patrones utilizados"
   },
   "junctionLeakage": "Fugas",
   "leakage": "Fugas",

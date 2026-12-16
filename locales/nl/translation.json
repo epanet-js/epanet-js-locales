@@ -2537,7 +2537,8 @@
     "exampleResidential": "Residentieel",
     "patternRulesDescription": "Schaal elk vraagpatroon met zijn eigen factor of doalgemiddelde, zodat residentiële en industriële vragen onafhankelijk kunnen groeien.",
     "patternRulesExample": "Voorbeeld van patroonregels",
-    "patternRulesUpgradeTitle": "Pas vragen aan per patroon"
+    "patternRulesUpgradeTitle": "Pas vragen aan per patroon",
+    "addAllPatternRules": "Alle gebruikte patronen toevoegen"
   },
   "junctionLeakage": "Lekkage",
   "leakage": "Lekkage",

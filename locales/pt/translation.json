@@ -2537,7 +2537,8 @@
     "exampleResidential": "Residencial",
     "patternRulesDescription": "Escalone cada padrão de demanda por seu próprio fator ou média alvo, para que as demandas residenciais e industriais possam crescer de forma independente.",
     "patternRulesExample": "Exemplo de regras de padrão",
-    "patternRulesUpgradeTitle": "Ajustar demandas por padrão"
+    "patternRulesUpgradeTitle": "Ajustar demandas por padrão",
+    "addAllPatternRules": "Adicionar todos os padrões usados"
   },
   "junctionLeakage": "Vazamento",
   "leakage": "Vazamento",
