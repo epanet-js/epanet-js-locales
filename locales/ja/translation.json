@@ -2533,7 +2533,6 @@
   "demandAdjustments": {
     "addDemandAdjustment": "需要調整を追加",
     "base": "ベース",
-    "baseColumn": "ベース",
     "baseDescription": "ベースでは、モデルの需要がそのまま実行されます。",
     "demandAdjustmentName": "需要調整名",
     "factorColumn": "係数",
@@ -2546,7 +2545,6 @@
     "switcherTooltip": "需要を切り替え",
     "title": "需要",
     "total": "合計",
-    "averageDemandColumn": "平均",
     "addPatternRule": "パターンルールを追加",
     "allPatterns": "すべてのパターン",
     "otherPatterns": "その他のパターン",
@@ -2557,7 +2555,9 @@
     "patternRulesDescription": "各需要パターンを独自の係数またはターゲット平均でスケーリングし、住宅需要と工業需要を独立して増加させることができます。",
     "patternRulesExample": "パターンルールの例",
     "patternRulesUpgradeTitle": "パターンごとに需要を調整",
-    "addAllPatternRules": "使用されているすべてのパターンを追加"
+    "addAllPatternRules": "使用されているすべてのパターンを追加",
+    "averageDemand": "平均需要",
+    "scaledDemand": "スケーリングされた需要"
   },
   "junctionLeakage": "漏水",
   "leakage": "漏水",

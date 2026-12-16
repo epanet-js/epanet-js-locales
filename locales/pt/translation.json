@@ -2533,7 +2533,6 @@
   "demandAdjustments": {
     "addDemandAdjustment": "Adicionar ajuste de demanda",
     "base": "Base",
-    "baseColumn": "Base",
     "baseDescription": "O modo Base executa as demandas do modelo como elas são.",
     "demandAdjustmentName": "Nome do ajuste de demanda",
     "factorColumn": "Fator",
@@ -2546,7 +2545,6 @@
     "switcherTooltip": "Alternar demanda",
     "title": "Demandas",
     "total": "Total",
-    "averageDemandColumn": "Média",
     "addPatternRule": "Adicionar regra de padrão",
     "allPatterns": "Todos os padrões",
     "otherPatterns": "Outros padrões",
@@ -2557,7 +2555,9 @@
     "patternRulesDescription": "Escalone cada padrão de demanda por seu próprio fator ou média alvo, para que as demandas residenciais e industriais possam crescer de forma independente.",
     "patternRulesExample": "Exemplo de regras de padrão",
     "patternRulesUpgradeTitle": "Ajustar demandas por padrão",
-    "addAllPatternRules": "Adicionar todos os padrões usados"
+    "addAllPatternRules": "Adicionar todos os padrões usados",
+    "averageDemand": "Demanda média",
+    "scaledDemand": "Demanda escalonada"
   },
   "junctionLeakage": "Vazamento",
   "leakage": "Vazamento",

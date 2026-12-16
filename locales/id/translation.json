@@ -2533,7 +2533,6 @@
   "demandAdjustments": {
     "addDemandAdjustment": "Tambah penyesuaian kebutuhan",
     "base": "Dasar",
-    "baseColumn": "Dasar",
     "baseDescription": "Dasar menjalankan kebutuhan model apa adanya.",
     "demandAdjustmentName": "Nama penyesuaian kebutuhan",
     "factorColumn": "Faktor",
@@ -2546,7 +2545,6 @@
     "switcherTooltip": "Ganti kebutuhan",
     "title": "Kebutuhan",
     "total": "Total",
-    "averageDemandColumn": "Rata-rata",
     "addPatternRule": "Tambah aturan pola",
     "allPatterns": "Semua pola",
     "otherPatterns": "Pola lain",
@@ -2557,7 +2555,9 @@
     "patternRulesDescription": "Skalakan setiap pola kebutuhan dengan faktor atau target rata-ratanya sendiri, sehingga kebutuhan perumahan dan industri dapat tumbuh secara independen.",
     "patternRulesExample": "Contoh aturan pola",
     "patternRulesUpgradeTitle": "Sesuaikan kebutuhan berdasarkan pola",
-    "addAllPatternRules": "Tambahkan semua pola yang digunakan"
+    "addAllPatternRules": "Tambahkan semua pola yang digunakan",
+    "averageDemand": "Rata-rata kebutuhan",
+    "scaledDemand": "Kebutuhan terskala"
   },
   "junctionLeakage": "Kebocoran",
   "leakage": "Kebocoran",

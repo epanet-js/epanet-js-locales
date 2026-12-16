@@ -2533,7 +2533,6 @@
   "demandAdjustments": {
     "addDemandAdjustment": "Ajouter un ajustement de demande",
     "base": "De base",
-    "baseColumn": "Base",
     "baseDescription": "Base exécute les demandes du modèle telles quelles.",
     "demandAdjustmentName": "Nom de l'ajustement de demande",
     "factorColumn": "Facteur",
@@ -2546,7 +2545,6 @@
     "switcherTooltip": "Changer de demande",
     "title": "Demandes",
     "total": "Total",
-    "averageDemandColumn": "Moyenne",
     "addPatternRule": "Ajouter une règle de motif",
     "allPatterns": "Tous les motifs",
     "otherPatterns": "Autres motifs",
@@ -2557,7 +2555,9 @@
     "patternRulesDescription": "Mettre à l'échelle chaque motif de demande selon son propre facteur ou sa moyenne cible, de sorte que les demandes résidentielles et industrielles puissent croître indépendamment.",
     "patternRulesExample": "Exemple de règles de motifs",
     "patternRulesUpgradeTitle": "Ajuster les demandes par motif",
-    "addAllPatternRules": "Ajouter tous les motifs utilisés"
+    "addAllPatternRules": "Ajouter tous les motifs utilisés",
+    "averageDemand": "Demande moyenne",
+    "scaledDemand": "Demande mise à l'échelle"
   },
   "junctionLeakage": "Fuite",
   "leakage": "Fuite",

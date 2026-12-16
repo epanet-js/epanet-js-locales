@@ -2540,7 +2540,6 @@
   "demandAdjustments": {
     "addDemandAdjustment": "Añadir ajuste de demanda",
     "base": "Base",
-    "baseColumn": "Base",
     "baseDescription": "Base ejecuta las demandas del modelo tal como están.",
     "demandAdjustmentName": "Nombre del ajuste de demanda",
     "factorColumn": "Factor",
@@ -2553,7 +2552,6 @@
     "switcherTooltip": "Cambiar demanda",
     "title": "Consumos",
     "total": "Total",
-    "averageDemandColumn": "Promedio",
     "addPatternRule": "Añadir regla de patrón",
     "allPatterns": "Todos los patrones",
     "otherPatterns": "Otros patrones",
@@ -2564,7 +2562,9 @@
     "patternRulesDescription": "Escala cada patrón de demanda por su propio factor o promedio objetivo, para que las demandas residenciales e industriales puedan crecer de forma independiente.",
     "patternRulesExample": "Ejemplo de reglas de patrón",
     "patternRulesUpgradeTitle": "Ajustar demandas por patrón",
-    "addAllPatternRules": "Añadir todos los patrones utilizados"
+    "addAllPatternRules": "Añadir todos los patrones utilizados",
+    "averageDemand": "Demanda promedio",
+    "scaledDemand": "Demanda escalada"
   },
   "junctionLeakage": "Fugas",
   "leakage": "Fugas",

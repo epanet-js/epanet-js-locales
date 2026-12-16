@@ -2533,7 +2533,6 @@
   "demandAdjustments": {
     "addDemandAdjustment": "Vraagcorrectie toevoegen",
     "base": "Basis",
-    "baseColumn": "Basis",
     "baseDescription": "Basis voert de vragen van het model uit zoals ze zijn.",
     "demandAdjustmentName": "Naam van vraagcorrectie",
     "factorColumn": "Factor",
@@ -2546,7 +2545,6 @@
     "switcherTooltip": "Schakel vraag",
     "title": "Vragen",
     "total": "Totaal",
-    "averageDemandColumn": "Gemiddeld",
     "addPatternRule": "Patroonregel toevoegen",
     "allPatterns": "Alle patronen",
     "otherPatterns": "Overige patronen",
@@ -2557,7 +2555,9 @@
     "patternRulesDescription": "Schaal elk vraagpatroon met zijn eigen factor of doalgemiddelde, zodat residentiële en industriële vragen onafhankelijk kunnen groeien.",
     "patternRulesExample": "Voorbeeld van patroonregels",
     "patternRulesUpgradeTitle": "Pas vragen aan per patroon",
-    "addAllPatternRules": "Alle gebruikte patronen toevoegen"
+    "addAllPatternRules": "Alle gebruikte patronen toevoegen",
+    "averageDemand": "Gemiddelde vraag",
+    "scaledDemand": "Geschaalde vraag"
   },
   "junctionLeakage": "Lekkage",
   "leakage": "Lekkage",
