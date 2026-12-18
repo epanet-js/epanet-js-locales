@@ -64,7 +64,6 @@
   "definitionType": "定義タイプ",
   "delete": "削除",
   "demand": "需要",
-  "demandMultiplier": "需要乗数",
   "demoUKStyleDescription": "国際単位系管網解析（メートル法単位、流量単位l/s）。",
   "demoUSStyleDescription": "米国単位系管網解析（米国単位、流量単位GPM）。",
   "diameter": "直径",
@@ -805,7 +804,6 @@
   },
   "simulationSettings": {
     "demand": "需要",
-    "demandMultiplier": "需要乗数",
     "epsExtended": "EPS - 拡張期間シミュレーション",
     "hydraulicTimestep": "水理計算ステップ",
     "notAvailable": "N/A",
@@ -826,8 +824,6 @@
     "emitterExponent": "エミッター指数",
     "emitterExponentDesc": "エミッターから流出する流量を計算する際に、接点での圧力を累乗する指数です。",
     "fieldMustBePositive": "ゼロより大きくなければなりません",
-    "globalDemandMultiplier": "グローバル需要乗数",
-    "globalDemandMultiplierDesc": "すべての接点とすべての需要カテゴリのベースライン需要値を調整します。例えば、2の値はすべてのベースライン需要を2倍にし、0.5の値はそれらを半分にします。",
     "hydraulicTimestepDesc": "ネットワークの新しい水理状態が計算される頻度です。パターンまたはレポートのタイムステップのいずれかより大きい場合、自動的に短縮されます。",
     "minimumPressure": "最小圧力",
     "minimumPressureDesc": "圧力駆動解析において、需要が供給されない下限圧力です。",
@@ -2043,7 +2039,23 @@
       "flowModulatedSourceNotFound_one": "1つの弁は、見つからなかったリンクを通る流量から圧力を設定するため、代わりに自身の通過流量を読み取ります",
       "flowModulatedSourceNotFound_other": "{{count}}個の弁は、見つからなかったリンクを通る流量から圧力を設定するため、それぞれ自身の通過流量を代わりに読み取ります",
       "junctionElevationMissing_one": "1つの接点が標高を指定していないため、ソースがシミュレートしている値である標高0でインポートされました",
-      "junctionElevationMissing_other": "{{count}}個の接点が標高を指定していないため、ソースがシミュレートしている値である標高0でインポートされました"
+      "junctionElevationMissing_other": "{{count}}個の接点が標高を指定していないため、ソースがシミュレートしている値である標高0でインポートされました",
+      "constantRatioPrvUnsupported_one": "1つのPRVは入口圧力の一定の比率を維持しますが、これはサポートされていないため、比率を設定値として開いた状態でインポートされました",
+      "constantRatioPrvUnsupported_other": "{{count}}個のPRVは入口圧力の一定の比率を維持しますが、これはサポートされていないため、それぞれ比率を設定値として開いた状態でインポートされました",
+      "pipeDiameterImplausible_one": "1本の管の直径が大きすぎて信頼性の高いシミュレーションができないため、接続されている最も太い管の直径でインポートされました",
+      "pipeDiameterImplausible_other": "{{count}}本の管の直径が大きすぎて信頼性の高いシミュレーションができないため、それぞれ接続されている最も太い管の直径でインポートされました",
+      "pumpLevelScheduleAsRules_one": "1つのポンプは日中に変化する閾値を持つ配水池水位でスイッチオンされますが、これはネイティブでサポートされていないため、閾値に従うルールとともにインポートされました",
+      "pumpLevelScheduleAsRules_other": "{{count}}個のポンプは日中に変化する閾値を持つ配水池水位でスイッチオンされますが、これらはネイティブでサポートされていないため、閾値に従うルールとともにインポートされました",
+      "pumpPressureBandAsTarget_one": "1台の可変速ポンプは接点での圧力によってオン/オフが切り替わるため、オンとオフの値の中間の圧力を維持するようにインポートされました",
+      "pumpPressureBandAsTarget_other": "{{count}}台の可変速ポンプは接点での圧力によってオン/オフが切り替わるため、それぞれオンとオフの値の中間の圧力を維持するようにインポートされました",
+      "pumpPressureSwitchAsRules_one": "1つのポンプは接点での圧力でスイッチオンされますが、これはネイティブでサポートされていないため、ルール付きでインポートされました",
+      "pumpPressureSwitchAsRules_other": "{{count}}個のポンプは接点での圧力でスイッチオンされますが、これらはネイティブでサポートされていないため、ルール付きでインポートされました",
+      "scheduledRatioPrvUnsupported_one": "1つのPRVは一日のうち時間帯によって入口圧力の比率を維持しますが、これはサポートされていないため、そのスケジュールは比率を圧力設定としてインポートされました",
+      "scheduledRatioPrvUnsupported_other": "{{count}}個のPRVは一日のうち時間帯によって入口圧力の比率を維持しますが、これらはサポートされていないため、それぞれのスケジュールは比率を圧力設定としてインポートされました",
+      "tankLevelFlowAsRules_one": "1つの弁は配水池水位テーブルから流量を設定しますが、これはネイティブでサポートされていないため、テーブルに従うルールを持つFCVとしてインポートされました",
+      "tankLevelFlowAsRules_other": "{{count}}個の弁は配水池水位テーブルから流量を設定しますが、これらはネイティブでサポートされていないため、テーブルに従うルールを持つFCVとしてインポートされました",
+      "tankLevelFlowUnsupported_one": "1つの弁はインポートできなかった配水池水位テーブルから流量を設定するため、初期流量でFCVとしてインポートされました",
+      "tankLevelFlowUnsupported_other": "{{count}}個の弁はインポートできなかった配水池水位テーブルから流量を設定するため、それぞれの初期流量でFCVとしてインポートされました"
     },
     "paywall": {
       "captions": {
@@ -2557,7 +2569,9 @@
     "patternRulesUpgradeTitle": "パターンごとに需要を調整",
     "addAllPatternRules": "使用されているすべてのパターンを追加",
     "averageDemand": "平均需要",
-    "scaledDemand": "スケーリングされた需要"
+    "scaledDemand": "スケーリングされた需要",
+    "noSwap": "変更なし",
+    "swapColumn": "置換"
   },
   "junctionLeakage": "漏水",
   "leakage": "漏水",

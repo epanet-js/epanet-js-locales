@@ -332,7 +332,6 @@
   "nodeSymbology": "Simbología de nudos",
   "linkSymbology": "Simbología de enlaces",
   "ckmeans": "Ckmeans",
-  "demandMultiplier": "Multiplicador de demanda",
   "saveAndRun": "Guardar y ejecutar",
   "failedToFetchElevation": "No se pudo obtener la elevación",
   "failedToFetchElevationExplain": "No se pueden recuperar los datos de elevación. Introdúcela manualmente si es necesario.",
@@ -818,7 +817,6 @@
   },
   "simulationSettings": {
     "demand": "Demanda",
-    "demandMultiplier": "Multiplicador de demanda",
     "epsExtended": "EPS - Simulación de período extendido",
     "hydraulicTimestep": "Paso de tiempo hidráulico",
     "notAvailable": "N/A",
@@ -839,8 +837,6 @@
     "emitterExponent": "Exponente del emisor",
     "emitterExponentDesc": "La potencia a la que se eleva la presión en un nudo al calcular el caudal que emite un emisor.",
     "fieldMustBePositive": "Debe ser mayor que cero",
-    "globalDemandMultiplier": "Multiplicador global de demanda",
-    "globalDemandMultiplierDesc": "Ajusta los valores de las demandas base para todos los nudos y todas las categorías de demanda. Por ejemplo, un valor de 2 duplica todas las demandas base, mientras que un valor de 0.5 las reduciría a la mitad.",
     "hydraulicTimestepDesc": "Con qué frecuencia se calcula un nuevo estado hidráulico de la red. Si es mayor que el paso de tiempo del patrón o del informe, se reducirá automáticamente.",
     "minimumPressure": "Presión mínima",
     "minimumPressureDesc": "La presión por debajo de la cual no se puede satisfacer ninguna demanda en un análisis de demanda por presión.",
@@ -2050,7 +2046,23 @@
       "flowModulatedSourceNotFound_one": "1 Válvula ajusta su presión desde el caudal a través de un enlace que no pudo encontrarse, por lo que lee el caudal a través de sí misma en su lugar",
       "flowModulatedSourceNotFound_other": "{{count}} Válvulas ajustan su presión desde el caudal a través de enlaces que no pudieron encontrarse, por lo que leen el caudal a través de sí mismas en su lugar",
       "junctionElevationMissing_one": "1 Nudo no especifica elevación, por lo que fue importado a elevación 0, que es a la que el origen lo simula",
-      "junctionElevationMissing_other": "{{count}} Nudos no especifican elevación, por lo que fueron importados a elevación 0, que es a la que el origen los simula"
+      "junctionElevationMissing_other": "{{count}} Nudos no especifican elevación, por lo que fueron importados a elevación 0, que es a la que el origen los simula",
+      "constantRatioPrvUnsupported_one": "1 PRV mantiene una relación constante de su presión de entrada, lo cual no es compatible, por lo que fue importado abierto con la relación como su ajuste",
+      "constantRatioPrvUnsupported_other": "{{count}} PRVs mantienen una relación constante de su presión de entrada, lo cual no es compatible, por lo que fueron importados abiertos con la relación como su ajuste",
+      "pipeDiameterImplausible_one": "1 Tubería tiene un diámetro demasiado grande para simular de forma fiable, por lo que fue importada con el diámetro de la tubería más ancha a la que se conecta",
+      "pipeDiameterImplausible_other": "{{count}} Tuberías tienen diámetros demasiado grandes para simular de forma fiable, por lo que fueron importadas con los diámetros de las tuberías más anchas a las que se conectan",
+      "pumpLevelScheduleAsRules_one": "1 Bomba se enciende según el nivel de un tanque con umbrales que cambian durante el día, lo cual no es compatible de forma nativa, por lo que fue importada con reglas que siguen los umbrales",
+      "pumpLevelScheduleAsRules_other": "{{count}} Bombas se encienden según los niveles de tanques con umbrales que cambian durante el día, lo cual no es compatible de forma nativa, por lo que fueron importadas con reglas que siguen los umbrales",
+      "pumpPressureBandAsTarget_one": "1 Bomba de velocidad variable se enciende y apaga mediante la presión en un nudo, por lo que fue importada manteniendo la presión a mitad de camino entre sus valores de encendido y apagado",
+      "pumpPressureBandAsTarget_other": "{{count}} Bombas de velocidad variable se encienden y apagan mediante la presión en un nudo, por lo que fueron importadas manteniendo la presión a mitad de camino entre sus valores de encendido y apagado",
+      "pumpPressureSwitchAsRules_one": "1 Bomba se enciende según la presión en un nudo, lo cual no es compatible de forma nativa, por lo que fue importada con reglas",
+      "pumpPressureSwitchAsRules_other": "{{count}} Bombas se encienden según la presión en un nudo, lo cual no es compatible de forma nativa, por lo que fueron importadas con reglas",
+      "scheduledRatioPrvUnsupported_one": "1 PRV mantiene una relación de su presión de entrada durante parte del día, lo cual no es compatible, por lo que su programa fue importado con la relación como un ajuste de presión",
+      "scheduledRatioPrvUnsupported_other": "{{count}} PRVs mantienen una relación de su presión de entrada durante parte del día, lo cual no es compatible, por lo que sus programas fueron importados con la relación como un ajuste de presión",
+      "tankLevelFlowAsRules_one": "1 Válvula establece su caudal a partir de una tabla de niveles de tanque, lo cual no es compatible de forma nativa, por lo que fue importada como una FCV con reglas que siguen la tabla",
+      "tankLevelFlowAsRules_other": "{{count}} Válvulas establecen su caudal a partir de tablas de niveles de tanque, lo cual no es compatible de forma nativa, por lo que fueron importadas como FCVs con reglas que siguen las tablas",
+      "tankLevelFlowUnsupported_one": "1 Válvula establece su caudal a partir de una tabla de niveles de tanque que no pudo importarse, por lo que fue importada como una FCV en su caudal inicial",
+      "tankLevelFlowUnsupported_other": "{{count}} Válvulas establecen su caudal a partir de tablas de niveles de tanque que no pudieron importarse, por lo que fueron importadas como FCVs en sus caudales iniciales"
     },
     "paywall": {
       "captions": {
@@ -2564,7 +2576,9 @@
     "patternRulesUpgradeTitle": "Ajustar demandas por patrón",
     "addAllPatternRules": "Añadir todos los patrones utilizados",
     "averageDemand": "Demanda media",
-    "scaledDemand": "Demanda ajustada"
+    "scaledDemand": "Demanda ajustada",
+    "noSwap": "Sin cambios",
+    "swapColumn": "Reemplazar con"
   },
   "junctionLeakage": "Fugas",
   "leakage": "Fugas",

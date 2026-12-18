@@ -298,7 +298,6 @@
   "nodeSymbology": "Knooppunt symbologie",
   "linkSymbology": "Verbinding symbologie",
   "ckmeans": "Ckmeans",
-  "demandMultiplier": "Vraagvermenigvuldiger",
   "saveAndRun": "Opslaan & uitvoeren",
   "failedToFetchElevation": "Ophalen van hoogte mislukt",
   "failedToFetchElevationExplain": "Hoogtegegevens kunnen niet worden opgehaald. Voer deze handmatig in indien nodig.",
@@ -805,7 +804,6 @@
   },
   "simulationSettings": {
     "demand": "Vraag",
-    "demandMultiplier": "Vraagvermenigvuldiger",
     "epsExtended": "EPS - Uitgebreide-periode simulatie",
     "hydraulicTimestep": "Hydraulische tijdstap",
     "notAvailable": "N.v.t.",
@@ -826,8 +824,6 @@
     "emitterExponent": "Emittorexponent",
     "emitterExponentDesc": "De macht waartoe de druk bij een knooppunt wordt verhoogd bij het berekenen van de stroming die uit een emittor komt.",
     "fieldMustBePositive": "Moet groter zijn dan nul",
-    "globalDemandMultiplier": "Globale vraagvermenigvuldiger",
-    "globalDemandMultiplierDesc": "Pas de waarden van de basisvragen aan voor alle knooppunten en alle vraagcategorieën. Een waarde van 2 verdubbelt bijvoorbeeld alle basisvragen, terwijl een waarde van 0,5 deze zou halveren.",
     "hydraulicTimestepDesc": "Hoe vaak een nieuwe hydraulische toestand van het netwerk wordt berekend. Indien groter dan de patroon- of rapportagetijdstap, wordt deze automatisch verlaagd.",
     "minimumPressure": "Minimale druk",
     "minimumPressureDesc": "De druk waaronder geen vraag kan worden geleverd onder een drukgestuurde analyse.",
@@ -2043,7 +2039,23 @@
       "flowModulatedSourceNotFound_one": "1 ventiel stelt zijn druk in op basis van de stroming door een verbinding die niet kon worden gevonden, dus leest het in plaats daarvan de stroming door zichzelf",
       "flowModulatedSourceNotFound_other": "{{count}} ventielen stellen hun druk in op basis van de stroming door verbindingen die niet konden worden gevonden, dus lezen ze in plaats daarvan de stroming door zichzelf",
       "junctionElevationMissing_one": "1 knooppunt vermeldt geen hoogte, dus het is geïmporteerd op hoogte 0, wat de hoogte is waarop de bron het simuleert",
-      "junctionElevationMissing_other": "{{count}} knooppunten vermelden geen hoogte, dus ze zijn geïmporteerd op hoogte 0, wat de hoogte is waarop de bron ze simuleert"
+      "junctionElevationMissing_other": "{{count}} knooppunten vermelden geen hoogte, dus ze zijn geïmporteerd op hoogte 0, wat de hoogte is waarop de bron ze simuleert",
+      "constantRatioPrvUnsupported_one": "1 PRV houdt een constante verhouding aan van zijn inlaatdruk, wat niet wordt ondersteund, dus het is open geïmporteerd met de verhouding als instelling",
+      "constantRatioPrvUnsupported_other": "{{count}} PRV's houden een constante verhouding aan van hun inlaatdruk, wat niet wordt ondersteund, dus ze zijn open geïmporteerd met de verhouding als instelling",
+      "pipeDiameterImplausible_one": "1 leiding heeft een diameter die te groot is om betrouwbaar te simuleren, dus deze is geïmporteerd met de diameter van de breedste leiding waarmee deze verbonden is",
+      "pipeDiameterImplausible_other": "{{count}} leidingen hebben diameters die te groot zijn om betrouwbaar te simuleren, dus ze zijn geïmporteerd met de diameters van de breedste leidingen waarmee ze verbonden zijn",
+      "pumpLevelScheduleAsRules_one": "1 pomp schakelt in op een tankniveau met drempelwaarden die overdag veranderen, wat niet native wordt ondersteund, dus deze is geïmporteerd met regels die de drempelwaarden volgen",
+      "pumpLevelScheduleAsRules_other": "{{count}} pompen schakelen in op tankniveaus met drempelwaarden die overdag veranderen, wat niet native wordt ondersteund, dus ze zijn geïmporteerd met regels die de drempelwaarden volgen",
+      "pumpPressureBandAsTarget_one": "1 pomp met variabele snelheid wordt in- en uitgeschakeld door de druk op een knooppunt, dus deze is geïmporteerd met een druk die halverwege de aan- en uit-waarden wordt gehouden",
+      "pumpPressureBandAsTarget_other": "{{count}} pompen met variabele snelheid worden in- en uitgeschakeld door de druk op een knooppunt, dus ze zijn geïmporteerd met een druk die halverwege hun aan- en uit-waarden wordt gehouden",
+      "pumpPressureSwitchAsRules_one": "1 pomp schakelt in op de druk op een knooppunt, wat niet native wordt ondersteund, dus deze is geïmporteerd met regels",
+      "pumpPressureSwitchAsRules_other": "{{count}} pompen schakelen in op de druk op een knooppunt, wat niet native wordt ondersteund, dus ze zijn geïmporteerd met regels",
+      "scheduledRatioPrvUnsupported_one": "1 PRV houdt een verhouding aan van zijn inlaatdruk voor een deel van de dag, wat niet wordt ondersteund, dus het schema is geïmporteerd met de verhouding als drukinstelling",
+      "scheduledRatioPrvUnsupported_other": "{{count}} PRV's houden een verhouding aan van hun inlaatdruk voor een deel van de dag, wat niet wordt ondersteund, dus hun schema's zijn geïmporteerd met de verhouding als drukinstelling",
+      "tankLevelFlowAsRules_one": "1 ventiel stelt zijn debiet in op basis van een tankniveau-tabel, wat niet native wordt ondersteund, dus het is geïmporteerd als een FCV met regels die de tabel volgen",
+      "tankLevelFlowAsRules_other": "{{count}} ventielen stellen hun debiet in op basis van tankniveau-tabellen, wat niet native wordt ondersteund, dus ze zijn geïmporteerd als FCV's met regels die de tabellen volgen",
+      "tankLevelFlowUnsupported_one": "1 ventiel stelt zijn debiet in op basis van een tankniveau-tabel die niet kon worden geïmporteerd, dus het is geïmporteerd als een FCV op zijn initiële debiet",
+      "tankLevelFlowUnsupported_other": "{{count}} ventielen stellen hun debiet in op basis van tankniveau-tabellen die niet konden worden geïmporteerd, dus ze zijn geïmporteerd als FCV's op hun initiële debieten"
     },
     "paywall": {
       "captions": {
@@ -2557,7 +2569,9 @@
     "patternRulesUpgradeTitle": "Pas vragen aan per patroon",
     "addAllPatternRules": "Alle gebruikte patronen toevoegen",
     "averageDemand": "Gemiddelde vraag",
-    "scaledDemand": "Geschaalde vraag"
+    "scaledDemand": "Geschaalde vraag",
+    "noSwap": "Geen wijziging",
+    "swapColumn": "Vervangen door"
   },
   "junctionLeakage": "Lekkage",
   "leakage": "Lekkage",

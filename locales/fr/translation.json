@@ -298,7 +298,6 @@
   "nodeSymbology": "Symbologie des Nœuds",
   "linkSymbology": "Symbologie des Liaisons",
   "ckmeans": "Ckmeans",
-  "demandMultiplier": "Multiplicateur de Demande",
   "saveAndRun": "Enregistrer et lancer",
   "failedToFetchElevation": "Échec de Récupération de l'Élévation",
   "failedToFetchElevationExplain": "Les données d'élévation ne peuvent pas être récupérées. Saisissez-la manuellement si nécessaire.",
@@ -805,7 +804,6 @@
   },
   "simulationSettings": {
     "demand": "Demande",
-    "demandMultiplier": "Multiplicateur de demande",
     "epsExtended": "EPS - Simulation en période étendue",
     "hydraulicTimestep": "Pas de temps hydraulique",
     "notAvailable": "N/A",
@@ -826,8 +824,6 @@
     "emitterExponent": "Exposant de l'émetteur",
     "emitterExponentDesc": "La puissance à laquelle la pression à un nœud est élevée lors du calcul du débit s'échappant d'un émetteur.",
     "fieldMustBePositive": "Doit être supérieur à zéro",
-    "globalDemandMultiplier": "Multiplicateur global de demande",
-    "globalDemandMultiplierDesc": "Ajuste les valeurs des demandes de base pour tous les nœuds et toutes les catégories de demande. Par exemple, une valeur de 2 double toutes les demandes de base, tandis qu'une valeur de 0,5 les réduit de moitié.",
     "hydraulicTimestepDesc": "La fréquence à laquelle un nouvel état hydraulique du réseau est calculé. S'il est supérieur au pas de temps du motif ou du rapport, il sera automatiquement réduit.",
     "minimumPressure": "Pression minimale",
     "minimumPressureDesc": "La pression en dessous de laquelle aucune demande ne peut être fournie dans le cadre d'une analyse basée sur la pression.",
@@ -2043,7 +2039,23 @@
       "flowModulatedSourceNotFound_one": "1 vanne règle sa pression à partir du débit à travers une liaison qui n'a pas pu être trouvée, elle lit donc le débit à travers elle-même à la place",
       "flowModulatedSourceNotFound_other": "{{count}} vannes règlent leur pression à partir du débit à travers des liaisons qui n'ont pas pu être trouvées, elles lisent donc le débit à travers elles-mêmes à la place",
       "junctionElevationMissing_one": "1 jonction ne spécifie pas d'élévation, elle a donc été importée à l'élévation 0, ce qui correspond à la simulation de la source",
-      "junctionElevationMissing_other": "{{count}} jonctions ne spécifient pas d'élévation, elles ont donc été importées à l'élévation 0, ce qui correspond à la simulation de la source"
+      "junctionElevationMissing_other": "{{count}} jonctions ne spécifient pas d'élévation, elles ont donc été importées à l'élévation 0, ce qui correspond à la simulation de la source",
+      "constantRatioPrvUnsupported_one": "1 PRV maintient un rapport constant de sa pression d'entrée, ce qui n'est pas supporté, elle a donc été importée ouverte avec le rapport comme réglage",
+      "constantRatioPrvUnsupported_other": "{{count}} PRV maintiennent un rapport constant de leur pression d'entrée, ce qui n'est pas supporté, elles ont donc été importées ouvertes avec le rapport comme réglage",
+      "pipeDiameterImplausible_one": "1 Conduite a un diamètre trop grand pour être simulée de manière fiable, elle a donc été importée avec le diamètre de la conduite la plus large à laquelle elle est connectée",
+      "pipeDiameterImplausible_other": "{{count}} Conduites ont des diamètres trop grands pour être simulées de manière fiable, elles ont donc été importées avec les diamètres des conduites les plus larges auxquelles elles sont connectées",
+      "pumpLevelScheduleAsRules_one": "1 Pompe s'active sur un niveau de réservoir avec des seuils qui changent pendant la journée, ce qui n'est pas supporté nativement, elle a donc été importée avec des règles qui suivent les seuils",
+      "pumpLevelScheduleAsRules_other": "{{count}} Pompes s'activent sur des niveaux de réservoir avec des seuils qui changent pendant la journée, ce qui n'est pas supporté nativement, elles ont donc été importées avec des règles qui suivent les seuils",
+      "pumpPressureBandAsTarget_one": "1 Pompe à vitesse variable est allumée et éteinte par la pression à une jonction, elle a donc été importée en maintenant la pression à mi-chemin entre ses valeurs de marche et d'arrêt",
+      "pumpPressureBandAsTarget_other": "{{count}} Pompes à vitesse variable sont allumées et éteintes par la pression à une jonction, elles ont donc été importées en maintenant la pression à mi-chemin entre leurs valeurs de marche et d'arrêt",
+      "pumpPressureSwitchAsRules_one": "1 Pompe s'active sur la pression à une jonction, ce qui n'est pas supporté nativement, elle a donc été importée avec des règles",
+      "pumpPressureSwitchAsRules_other": "{{count}} Pompes s'activent sur la pression à une jonction, ce qui n'est pas supporté nativement, elles ont donc été importées avec des règles",
+      "scheduledRatioPrvUnsupported_one": "1 PRV maintient un rapport de sa pression d'entrée pendant une partie de la journée, ce qui n'est pas supporté, son programme a donc été importé avec le rapport comme réglage de pression",
+      "scheduledRatioPrvUnsupported_other": "{{count}} PRV maintiennent un rapport de leur pression d'entrée pendant une partie de la journée, ce qui n'est pas supporté, leurs programmes ont donc été importés avec le rapport comme réglage de pression",
+      "tankLevelFlowAsRules_one": "1 Vanne règle son débit à partir d'un tableau de niveau de réservoir, ce qui n'est pas supporté nativement, elle a donc été importée comme une FCV avec des règles qui suivent le tableau",
+      "tankLevelFlowAsRules_other": "{{count}} Vannes règlent leur débit à partir de tableaux de niveau de réservoir, ce qui n'est pas supporté nativement, elles ont donc été importées comme des FCV avec des règles qui suivent les tableaux",
+      "tankLevelFlowUnsupported_one": "1 Vanne règle son débit à partir d'un tableau de niveau de réservoir qui n'a pas pu être importé, elle a donc été importée comme une FCV à son débit initial",
+      "tankLevelFlowUnsupported_other": "{{count}} Vannes règlent leur débit à partir de tableaux de niveau de réservoir qui n'ont pas pu être importés, elles ont donc été importées comme des FCV à leurs débits initiaux"
     },
     "paywall": {
       "captions": {
@@ -2557,7 +2569,9 @@
     "patternRulesUpgradeTitle": "Ajuster les demandes par motif",
     "addAllPatternRules": "Ajouter tous les motifs utilisés",
     "averageDemand": "Demande moyenne",
-    "scaledDemand": "Demande mise à l'échelle"
+    "scaledDemand": "Demande mise à l'échelle",
+    "noSwap": "Aucun changement",
+    "swapColumn": "Remplacer par"
   },
   "junctionLeakage": "Fuite",
   "leakage": "Fuite",

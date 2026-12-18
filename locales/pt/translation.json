@@ -298,7 +298,6 @@
   "nodeSymbology": "Simbologia de Nós",
   "linkSymbology": "Simbologia de Links",
   "ckmeans": "Ckmeans",
-  "demandMultiplier": "Multiplicador de Demanda",
   "saveAndRun": "Salvar e Executar",
   "failedToFetchElevation": "Falha ao buscar elevação",
   "failedToFetchElevationExplain": "Os dados de elevação não podem ser recuperados. Insira-os manualmente, se necessário.",
@@ -805,7 +804,6 @@
   },
   "simulationSettings": {
     "demand": "Demanda",
-    "demandMultiplier": "Multiplicador de demanda",
     "epsExtended": "EPS - Simulação de período estendido",
     "hydraulicTimestep": "Passo de tempo hidráulico",
     "notAvailable": "N/D",
@@ -826,8 +824,6 @@
     "emitterExponent": "Expoente do emissor",
     "emitterExponentDesc": "A potência à qual a pressão em um nó é elevada ao calcular o fluxo que sai de um emissor.",
     "fieldMustBePositive": "Deve ser maior que zero",
-    "globalDemandMultiplier": "Multiplicador de demanda global",
-    "globalDemandMultiplierDesc": "Ajusta os valores das demandas base para todos os nós e todas as categorias de demanda. Por exemplo, um valor de 2 duplica todas as demandas base, enquanto um valor de 0.5 as reduziria pela metade.",
     "hydraulicTimestepDesc": "Com que frequência um novo estado hidráulico da rede é calculado. Se for maior que o passo de tempo do padrão ou do relatório, será automaticamente reduzido.",
     "minimumPressure": "Pressão mínima",
     "minimumPressureDesc": "A pressão abaixo da qual nenhuma demanda pode ser entregue em uma análise acionada pela pressão.",
@@ -2043,7 +2039,23 @@
       "flowModulatedSourceNotFound_one": "1 Válvula define sua pressão a partir do fluxo através de um link que não pôde ser encontrado, portanto, ela lê o fluxo através de si mesma",
       "flowModulatedSourceNotFound_other": "{{count}} Válvulas definem sua pressão a partir do fluxo através de links que não puderam ser encontrados, portanto, elas leem o fluxo através de si mesmas",
       "junctionElevationMissing_one": "1 Nó não declara elevação, portanto foi importado na elevação 0, que é a elevação em que a origem o simula",
-      "junctionElevationMissing_other": "{{count}} Nós não declaram elevação, portanto foram importados na elevação 0, que é a elevação em que a origem os simula"
+      "junctionElevationMissing_other": "{{count}} Nós não declaram elevação, portanto foram importados na elevação 0, que é a elevação em que a origem os simula",
+      "constantRatioPrvUnsupported_one": "1 PRV mantém uma razão constante de sua pressão de entrada, o que não é suportado, então foi importada aberta com a razão como seu ajuste",
+      "constantRatioPrvUnsupported_other": "{{count}} PRVs mantêm uma razão constante de sua pressão de entrada, o que não é suportado, então foram importadas abertas com a razão como seu ajuste",
+      "pipeDiameterImplausible_one": "1 Tubulação tem um diâmetro muito grande para simular de forma confiável, então foi importada com o diâmetro da tubulação mais larga à qual se conecta",
+      "pipeDiameterImplausible_other": "{{count}} Tubulações têm diâmetros muito grandes para simular de forma confiável, então foram importadas com os diâmetros das tubulações mais largas às quais se conectam",
+      "pumpLevelScheduleAsRules_one": "1 Bomba liga em um nível do tanque com limites que mudam durante o dia, o que não é suportado nativamente, então foi importada com regras que seguem os limites",
+      "pumpLevelScheduleAsRules_other": "{{count}} Bombas ligam em níveis do tanque com limites que mudam durante o dia, o que não é suportado nativamente, então foram importadas com regras que seguem os limites",
+      "pumpPressureBandAsTarget_one": "1 Bomba de velocidade variável é ligada e desligada pela pressão em um nó, então foi importada mantendo a pressão na metade entre seus valores de ligado e desligado",
+      "pumpPressureBandAsTarget_other": "{{count}} Bombas de velocidade variável são ligadas e desligadas pela pressão em um nó, então foram importadas mantendo a pressão na metade entre seus valores de ligado e desligado",
+      "pumpPressureSwitchAsRules_one": "1 Bomba liga na pressão em um nó, o que não é suportado nativamente, então foi importada com regras",
+      "pumpPressureSwitchAsRules_other": "{{count}} Bombas ligam na pressão em um nó, o que não é suportado nativamente, então foram importadas com regras",
+      "scheduledRatioPrvUnsupported_one": "1 PRV mantém uma razão de sua pressão de entrada por parte do dia, o que não é suportado, então seu agendamento foi importado com a razão como um ajuste de pressão",
+      "scheduledRatioPrvUnsupported_other": "{{count}} PRVs mantêm uma razão de sua pressão de entrada por parte do dia, o que não é suportado, então seus agendamentos foram importados com a razão como um ajuste de pressão",
+      "tankLevelFlowAsRules_one": "1 Válvula define seu fluxo a partir de uma tabela de nível de tanque, o que não é suportado nativamente, então foi importada como uma FCV com regras que seguem a tabela",
+      "tankLevelFlowAsRules_other": "{{count}} Válvulas definem seu fluxo a partir de tabelas de nível de tanque, o que não é suportado nativamente, então foram importadas como FCVs com regras que seguem as tabelas",
+      "tankLevelFlowUnsupported_one": "1 Válvula define seu fluxo a partir de uma tabela de nível de tanque que não pôde ser importada, então foi importada como uma FCV em seu fluxo inicial",
+      "tankLevelFlowUnsupported_other": "{{count}} Válvulas definem seu fluxo a partir de tabelas de nível de tanque que não puderam ser importadas, então foram importadas como FCVs em seus fluxos iniciais"
     },
     "paywall": {
       "captions": {
@@ -2557,7 +2569,9 @@
     "patternRulesUpgradeTitle": "Ajustar demandas por padrão",
     "addAllPatternRules": "Adicionar todos os padrões usados",
     "averageDemand": "Demanda média",
-    "scaledDemand": "Demanda escalonada"
+    "scaledDemand": "Demanda escalonada",
+    "noSwap": "Sem alteração",
+    "swapColumn": "Substituir por"
   },
   "junctionLeakage": "Vazamento",
   "leakage": "Vazamento",
