@@ -1177,7 +1177,7 @@
     },
     "patternUsedBy": {
       "customerPointDemand": "Uma demanda no ponto de consumo {{1}} a utiliza.",
-      "demandAdjustment": "O ajuste de demanda \"{{1}}\" possui uma regra de padrão para ela.",
+      "demandAdjustment": "O ajuste de demanda \"{{1}}\" o utiliza em uma regra de padrão.",
       "energyGlobalPrice": "O preço global de energia da simulação a utiliza.",
       "junctionDemand": "Uma demanda no nó {{1}} a utiliza.",
       "pumpEnergyPrice": "A bomba {{1}} a utiliza para seu preço de energia.",

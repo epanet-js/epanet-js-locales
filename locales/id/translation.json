@@ -1099,7 +1099,7 @@
     },
     "patternUsedBy": {
       "customerPointDemand": "Kebutuhan pada titik pelanggan {{1}} menggunakannya.",
-      "demandAdjustment": "Penyesuaian kebutuhan \"{{1}}\" memiliki aturan pola untuknya.",
+      "demandAdjustment": "Penyesuaian kebutuhan \"{{1}}\" menggunakannya dalam aturan pola.",
       "energyGlobalPrice": "Harga energi global simulasi menggunakannya.",
       "junctionDemand": "Kebutuhan pada sambungan {{1}} menggunakannya.",
       "pumpEnergyPrice": "Pompa {{1}} menggunakannya untuk harga energinya.",

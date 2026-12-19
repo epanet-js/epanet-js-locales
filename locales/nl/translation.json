@@ -1177,7 +1177,7 @@
     },
     "patternUsedBy": {
       "customerPointDemand": "Een vraag op klantpunt {{1}} gebruikt dit.",
-      "demandAdjustment": "Vraagcorrectie \"{{1}}\" heeft hiervoor een patroonregel.",
+      "demandAdjustment": "Vraagcorrectie \"{{1}}\" gebruikt dit in een patroonregel.",
       "energyGlobalPrice": "De globale energieprijs van de simulatie gebruikt dit.",
       "junctionDemand": "Een vraag op knooppunt {{1}} gebruikt dit.",
       "pumpEnergyPrice": "Pomp {{1}} gebruikt dit voor zijn energieprijs.",
