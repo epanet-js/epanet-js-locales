@@ -698,7 +698,10 @@
         "valveCurveIdValid": "Les points de la courbe de la vanne sont invalides",
         "valveLevelOpeningControlOpenBelowClose": "Le niveau d'ouverture du contrôle basé sur le niveau doit être inférieur au niveau de fermeture",
         "valveLevelOpeningControlWithinTankLevels": "Les niveaux du contrôle basé sur le niveau doivent être compris entre les niveaux minimum et maximum du château d'eau",
-        "valveLevelOpeningTankActive": "Le château d'eau cible du contrôle basé sur le niveau doit être actif"
+        "valveLevelOpeningTankActive": "Le château d'eau cible du contrôle basé sur le niveau doit être actif",
+        "valveTimedSettingStepsSettingsNonNegative": "Les réglages d'étape du contrôle basé sur le temps doivent être supérieurs ou égaux à zéro",
+        "valveTimedSettingStepsTimesDistinct": "Les étapes du contrôle basé sur le temps ne doivent pas partager le même moment",
+        "valveTimedSettingStepsTimesInSequence": "Les moments d'étape du contrôle basé sur le temps doivent être en ordre"
       },
       "summary_one": "1 problème trouvé",
       "summary_other": "{{count}} problèmes trouvés",

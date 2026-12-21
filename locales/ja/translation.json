@@ -698,7 +698,10 @@
         "valveCurveIdValid": "弁曲線の点が無効です",
         "valveLevelOpeningControlOpenBelowClose": "レベルベース制御の開レベルは閉レベルより低くなければなりません",
         "valveLevelOpeningControlWithinTankLevels": "レベルベース制御のレベルは配水池の最小水位と最大水位の間である必要があります",
-        "valveLevelOpeningTankActive": "レベルベース制御のターゲット配水池はアクティブである必要があります"
+        "valveLevelOpeningTankActive": "レベルベース制御のターゲット配水池はアクティブである必要があります",
+        "valveTimedSettingStepsSettingsNonNegative": "時間ベース制御のステップ設定はゼロ以上でなければなりません",
+        "valveTimedSettingStepsTimesDistinct": "時間ベース制御のステップは時間を共有してはなりません",
+        "valveTimedSettingStepsTimesInSequence": "時間ベース制御のステップ時間は順序通りでなければなりません"
       },
       "summary_one": "問題が 1 件見つかりました",
       "summary_other": "問題が {{count}} 件見つかりました",

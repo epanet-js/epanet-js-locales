@@ -936,7 +936,10 @@
         "valveCurveIdValid": "Titik kurva katup tidak valid",
         "valveLevelOpeningControlOpenBelowClose": "Level terbuka kontrol berbasis level harus di bawah level tertutup",
         "valveLevelOpeningControlWithinTankLevels": "Level kontrol berbasis level harus berada di antara level minimum dan maksimum tangki",
-        "valveLevelOpeningTankActive": "Tangki target kontrol berbasis level harus aktif"
+        "valveLevelOpeningTankActive": "Tangki target kontrol berbasis level harus aktif",
+        "valveTimedSettingStepsSettingsNonNegative": "Pengaturan langkah kontrol berbasis waktu harus bernilai nol atau lebih besar",
+        "valveTimedSettingStepsTimesDistinct": "Langkah kontrol berbasis waktu tidak boleh memiliki waktu yang sama",
+        "valveTimedSettingStepsTimesInSequence": "Waktu langkah kontrol berbasis waktu harus berurutan"
       },
       "summary_one": "1 masalah ditemukan",
       "summary_other": "{{count}} masalah ditemukan",

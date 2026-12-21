@@ -711,7 +711,10 @@
         "valveCurveIdValid": "Los puntos de la curva de la válvula no son válidos",
         "valveLevelOpeningControlOpenBelowClose": "El nivel de apertura del control basado en nivel debe ser inferior al nivel de cierre",
         "valveLevelOpeningControlWithinTankLevels": "Los niveles de control basado en nivel deben estar dentro de los niveles mínimo y máximo del tanque",
-        "valveLevelOpeningTankActive": "El tanque objetivo del control basado en nivel debe estar activo"
+        "valveLevelOpeningTankActive": "El tanque objetivo del control basado en nivel debe estar activo",
+        "valveTimedSettingStepsSettingsNonNegative": "Los ajustes de los pasos de control basados en tiempo deben ser cero o mayores",
+        "valveTimedSettingStepsTimesDistinct": "Los pasos de control basados en tiempo no deben compartir un mismo tiempo",
+        "valveTimedSettingStepsTimesInSequence": "Los tiempos de los pasos de control basados en tiempo deben estar en orden"
       },
       "summary_one": "1 problema encontrado",
       "summary_other": "{{count}} problemas encontrados",

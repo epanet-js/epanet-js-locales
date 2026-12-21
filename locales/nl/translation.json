@@ -698,7 +698,10 @@
         "valveCurveIdValid": "Ventiel curvepunten zijn ongeldig",
         "valveLevelOpeningControlOpenBelowClose": "Niveaugebaseerde regeling op niveau moet onder het uit-niveau liggen",
         "valveLevelOpeningControlWithinTankLevels": "Niveaugebaseerde regelniveaus moeten binnen de minimale en maximale niveaus van de tank liggen",
-        "valveLevelOpeningTankActive": "Niveaugebaseerde regeldoeltank moet actief zijn"
+        "valveLevelOpeningTankActive": "Niveaugebaseerde regeldoeltank moet actief zijn",
+        "valveTimedSettingStepsSettingsNonNegative": "Tijdgebaseerde regelstapsinstellingen moeten nul of groter zijn",
+        "valveTimedSettingStepsTimesDistinct": "Tijdgebaseerde regelstappen mogen geen tijd delen",
+        "valveTimedSettingStepsTimesInSequence": "Tijdgebaseerde regelstaptijden moeten in volgorde zijn"
       },
       "summary_one": "1 probleem gevonden",
       "summary_other": "{{count}} problemen gevonden",
