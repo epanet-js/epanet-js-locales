@@ -2025,8 +2025,6 @@
       "remoteSetpointNodeMissing_other": "{{count}} PRV's hebben een remote setpoint op een knooppunt dat zich niet in het netwerk bevindt, dus deze zijn geïmporteerd met drukreductie bij hun eigen uitlaten",
       "remoteSetpointPsvUnsupported_one": "1 PSV heeft een remote setpoint, wat niet wordt ondersteund, dus deze is geïmporteerd met drukhandhaving bij de eigen inlaat",
       "remoteSetpointPsvUnsupported_other": "{{count}} PSV's hebben een remote setpoint, wat niet wordt ondersteund, dus deze zijn geïmporteerd met drukhandhaving bij hun eigen inlaten",
-      "remoteSetpointScheduleUnsupported_one": "1 PRV met een remote setpoint heeft een instelschema, wat niet wordt ondersteund, dus het schema is geïmporteerd maar zal niet werken zoals in de bron",
-      "remoteSetpointScheduleUnsupported_other": "{{count}} PRV's met een remote setpoint hebben instelschema's, wat niet wordt ondersteund, dus hun schema's zijn geïmporteerd maar zullen niet werken zoals in de bron",
       "valveBuiltinCurveUnknown_one": "1 ventiel staat gedeeltelijk open via een niet-ondersteunde ingebouwde curve, dus het is geïmporteerd als een TCV zonder instelling",
       "valveBuiltinCurveUnknown_other": "{{count}} ventielen staan gedeeltelijk open via niet-ondersteunde ingebouwde curves, dus deze zijn geïmporteerd als TCV's zonder instelling",
       "valveParallelRegulatorSeparated_one": "1 regelventiel deelt hetzelfde knooppunt als een ander, wat EPANET niet kan oplossen, dus het regelt op een eigen knooppunt dat is verbonden met dat knooppunt via een leiding van 1 m",

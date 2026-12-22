@@ -2025,8 +2025,6 @@
       "remoteSetpointNodeMissing_other": "{{count}} PRV memiliki setpoint jarak jauh pada node yang tidak ada di jaringan, sehingga diimpor dengan mengurangi tekanan di outlet mereka sendiri",
       "remoteSetpointPsvUnsupported_one": "1 PSV memiliki setpoint jarak jauh, yang tidak didukung, sehingga diimpor dengan mempertahankan tekanan di inlet-nya sendiri",
       "remoteSetpointPsvUnsupported_other": "{{count}} PSV memiliki setpoint jarak jauh, yang tidak didukung, sehingga diimpor dengan mempertahankan tekanan di inlet mereka sendiri",
-      "remoteSetpointScheduleUnsupported_one": "1 PRV dengan setpoint jarak jauh memiliki jadwal pengaturan, yang tidak didukung, sehingga jadwalnya diimpor tetapi tidak akan berfungsi seperti di sumbernya",
-      "remoteSetpointScheduleUnsupported_other": "{{count}} PRV dengan setpoint jarak jauh memiliki jadwal pengaturan, yang tidak didukung, sehingga jadwalnya diimpor tetapi tidak akan berfungsi seperti di sumbernya",
       "valveBuiltinCurveUnknown_one": "1 Katup terbuka sebagian menggunakan kurva bawaan yang tidak didukung, sehingga diimpor sebagai TCV tanpa pengaturan",
       "valveBuiltinCurveUnknown_other": "{{count}} Katup terbuka sebagian menggunakan kurva bawaan yang tidak didukung, sehingga diimpor sebagai TCV tanpa pengaturan",
       "valveParallelRegulatorSeparated_one": "1 Katup pengatur menahan node yang sama dengan yang lain, yang tidak dapat dipecahkan oleh EPANET, sehingga ia meregulasi pada sambungannya sendiri yang dihubungkan ke node tersebut dengan pipa 1 m",

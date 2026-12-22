@@ -2025,8 +2025,6 @@
       "remoteSetpointNodeMissing_other": "{{count}}個のPRVはネットワーク内にないノードにリモート設定点を持っているため、それぞれの出口での圧力を減圧するようにインポートされました",
       "remoteSetpointPsvUnsupported_one": "1つのPSVにはサポートされていないリモート設定点があるため、自身の入口での圧力を維持するようにインポートされました",
       "remoteSetpointPsvUnsupported_other": "{{count}}個のPSVにはサポートされていないリモート設定点があるため、それぞれの入口での圧力を維持するようにインポートされました",
-      "remoteSetpointScheduleUnsupported_one": "リモート設定点を持つ1つのPRVにはサポートされていない設定スケジュールがあるため、スケジュールはインポートされましたがソース通りには動作しません",
-      "remoteSetpointScheduleUnsupported_other": "リモート設定点を持つ{{count}}個のPRVにはサポートされていない設定スケジュールがあるため、スケジュールはインポートされましたがソース通りには動作しません",
       "valveBuiltinCurveUnknown_one": "1つの弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました",
       "valveBuiltinCurveUnknown_other": "{{count}}個の弁はサポートされていない内蔵曲線を使用して部分的に開いているため、設定なしのTCVとしてインポートされました",
       "valveParallelRegulatorSeparated_one": "EPANETでは解決できないため、1つの調整弁が他の弁と同じノードを保持しているため、そのノードに1 mの管で接続された独自の接点で調整を行います",

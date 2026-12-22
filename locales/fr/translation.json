@@ -2025,8 +2025,6 @@
       "remoteSetpointNodeMissing_other": "{{count}} PRV ont un point de consigne distant à un nœud qui n'est pas dans le réseau, elles ont donc été importées en réduisant la pression à leur propre sortie",
       "remoteSetpointPsvUnsupported_one": "1 PSV a un point de consigne distant, ce qui n'est pas supporté, elle a donc été importée en maintenant la pression à sa propre entrée",
       "remoteSetpointPsvUnsupported_other": "{{count}} PSV ont un point de consigne distant, ce qui n'est pas supporté, elles ont donc été importées en maintenant la pression à leur propre entrée",
-      "remoteSetpointScheduleUnsupported_one": "1 PRV avec un point de consigne distant a un programme de réglage, ce qui n'est pas supporté, son programme a donc été importé mais ne fonctionnera pas comme dans la source",
-      "remoteSetpointScheduleUnsupported_other": "{{count}} PRV avec un point de consigne distant ont des programmes de réglage, ce qui n'est pas supporté, leurs programmes ont donc été importés mais ne fonctionneront pas comme dans la source",
       "valveBuiltinCurveUnknown_one": "1 Vanne est partiellement ouverte en utilisant une courbe intégrée non supportée, elle a donc été importée comme une TCV sans réglage",
       "valveBuiltinCurveUnknown_other": "{{count}} Vannes sont partiellement ouvertes en utilisant des courbes intégrées non supportées, elles ont donc été importées comme des TCV sans réglage",
       "valveParallelRegulatorSeparated_one": "1 vanne régulatrice maintient le même nœud qu'une autre, ce qu'EPANET ne peut pas résoudre, elle régule donc au niveau d'un nœud qui lui est propre, relié à ce nœud par une conduite de 1 m",
