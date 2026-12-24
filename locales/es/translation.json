@@ -2588,5 +2588,17 @@
   "recentNetworksUnsupportedBrowser": "Los proyectos recientes solo están disponibles al usar navegadores basados en Chromium (Chrome, Edge...).",
   "clipboardCopyFailed": "El navegador no permitió la copia. Inténtalo de nuevo.",
   "clipboardCopyFocusLost": "Cambiaste de aplicación antes de que terminara la copia, por lo que el navegador no lo permitió. Vuelve a copiar y quédate en esta pestaña hasta que se complete.",
-  "clipboardPasteUnsupported": "Este navegador no permite que la aplicación lea el portapapeles. Presiona Ctrl+V (⌘V en Mac) para pegar en su lugar."
+  "clipboardPasteUnsupported": "Este navegador no permite que la aplicación lea el portapapeles. Presiona Ctrl+V (⌘V en Mac) para pegar en su lugar.",
+  "simulationResultsLost": "Resultados de simulación ya no disponibles",
+  "simulationResultsLostExplain": "Esto puede suceder cuando se libera espacio en tu navegador. Ejecuta la simulación de nuevo para ver los resultados.",
+  "simulationStorageFull": "Espacio insuficiente para los resultados",
+  "simulationStorageFullAction": "Liberar espacio",
+  "simulationStorageFullCallout": "Tu navegador se quedó sin espacio de almacenamiento",
+  "simulationStorageFullCloseTabs": "Cerrar tus otras pestañas abiertas de epanet-js liberaría aproximadamente {{1}}. Ciérralas primero y luego libera espacio aquí.",
+  "simulationStorageFullExplain": "La simulación se ejecutó con éxito, pero sus resultados no pudieron guardarse. Libera espacio y luego ejecuta la simulación de nuevo.",
+  "simulationStorageFullNothingToFree": "La simulación se ejecutó con éxito, pero sus resultados no pudieron guardarse. Libera espacio en disco en tu dispositivo y luego ejecuta la simulación de nuevo.",
+  "simulationStorageFullOtherTabs": "Resultados en otras pestañas abiertas ({{1}})",
+  "simulationStorageFullOtherTabsHint": "Esas pestañas perderán sus resultados de simulación y necesitarán ejecutar la simulación de nuevo.",
+  "simulationStorageFullSavedRuns": "Resultados guardados que no están en pantalla en esta pestaña ({{1}})",
+  "simulationStorageFullSavedRunsHint": "Necesitarás ejecutar la simulación de nuevo para verlos."
 }

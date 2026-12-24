@@ -2581,5 +2581,17 @@
   "recentNetworksUnsupportedBrowser": "Recente projecten zijn alleen beschikbaar bij gebruik van op Chromium gebaseerde browsers (Chrome, Edge...).",
   "clipboardCopyFailed": "De browser stond het kopiëren niet toe. Probeer het opnieuw.",
   "clipboardCopyFocusLost": "U bent van de app weggeschakeld voordat het kopiëren was voltooid, dus de browser stond dit niet toe. Kopieer opnieuw en blijf op dit tabblad totdat het is voltooid.",
-  "clipboardPasteUnsupported": "Deze browser laat de app het klembord niet lezen. Druk op Ctrl+V (⌘V op Mac) om te plakken."
+  "clipboardPasteUnsupported": "Deze browser laat de app het klembord niet lezen. Druk op Ctrl+V (⌘V op Mac) om te plakken.",
+  "simulationResultsLost": "Simululatieresultaten niet langer beschikbaar",
+  "simulationResultsLostExplain": "Dit kan gebeuren wanneer er ruimte wordt vrijgemaakt in uw browser. Voer de simulatie opnieuw uit om de resultaten te bekijken.",
+  "simulationStorageFull": "Niet genoeg ruimte voor de resultaten",
+  "simulationStorageFullAction": "Ruimte vrijmaken",
+  "simulationStorageFullCallout": "De opslagruimte van uw browser is vol",
+  "simulationStorageFullCloseTabs": "Het sluiten van uw andere open epanet-js tabbladen zou ongeveer {{1}} vrijmaken. Sluit deze eerst en maak hier vervolgens ruimte vrij.",
+  "simulationStorageFullExplain": "De simulatie is succesvol uitgevoerd, maar de resultaten konden niet worden opgeslagen. Maak ruimte vrij en voer de simulatie daarna opnieuw uit.",
+  "simulationStorageFullNothingToFree": "De simulatie is succesvol uitgevoerd, maar de resultaten konden niet worden opgeslagen. Maak schijfruimte vrij op uw apparaat en voer de simulatie daarna opnieuw uit.",
+  "simulationStorageFullOtherTabs": "Resultaten in andere open tabbladen ({{1}})",
+  "simulationStorageFullOtherTabsHint": "Die tabbladen verliezen hun simululatieresultaten en moeten de simulatie opnieuw uitvoeren.",
+  "simulationStorageFullSavedRuns": "Opgeslagen resultaten die niet op het scherm staan in dit tabblad ({{1}})",
+  "simulationStorageFullSavedRunsHint": "U moet de simulatie opnieuw uitvoeren om ze te bekijken."
 }

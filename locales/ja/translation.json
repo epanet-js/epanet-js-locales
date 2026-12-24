@@ -2581,5 +2581,17 @@
   "recentNetworksUnsupportedBrowser": "最近のプロジェクトは、Chromiumベースのブラウザ（Chrome、Edgeなど）を使用している場合にのみ利用可能です。",
   "clipboardCopyFailed": "ブラウザがコピーを許可しませんでした。もう一度お試しください。",
   "clipboardCopyFocusLost": "コピーが完了する前にアプリから離れたため、ブラウザが許可しませんでした。もう一度コピーし、完了するまでこのタブにとどまってください。",
-  "clipboardPasteUnsupported": "このブラウザではアプリによるクリップボードの読み取りが許可されていません。代わりにCtrl+V（Macでは⌘V）を押して貼り付けてください。"
+  "clipboardPasteUnsupported": "このブラウザではアプリによるクリップボードの読み取りが許可されていません。代わりにCtrl+V（Macでは⌘V）を押して貼り付けてください。",
+  "simulationResultsLost": "シミュレーション結果は利用できません",
+  "simulationResultsLostExplain": "これはブラウザの空き容量が解放されたときに発生することがあります。結果を表示するには、シミュレーションを再度実行してください。",
+  "simulationStorageFull": "結果のための十分な空き容量がありません",
+  "simulationStorageFullAction": "容量を空ける",
+  "simulationStorageFullCallout": "ブラウザのストレージ容量が不足しました",
+  "simulationStorageFullCloseTabs": "他の開いている epanet-js タブを閉じると、約 {{1}} が解放されます。まずそれらを閉じてから、ここで容量を空けてください。",
+  "simulationStorageFullExplain": "シミュレーションは正常に実行されましたが、結果を保存できませんでした。容量を空けてから、シミュレーションを再度実行してください。",
+  "simulationStorageFullNothingToFree": "シミュレーションは正常に実行されましたが、結果を保存できませんでした。デバイスのディスク空き容量を増やしてから、シミュレーションを再度実行してください。",
+  "simulationStorageFullOtherTabs": "他の開いているタブの結果 ({{1}})",
+  "simulationStorageFullOtherTabsHint": "これらのタブはシミュレーション結果を失い、シミュレーションを再実行する必要があります。",
+  "simulationStorageFullSavedRuns": "このタブの画面に表示されていない保存済み結果 ({{1}})",
+  "simulationStorageFullSavedRunsHint": "それらを表示するには、シミュレーションを再度実行する必要があります。"
 }

@@ -2581,5 +2581,17 @@
   "recentNetworksUnsupportedBrowser": "Projetos recentes estão disponíveis apenas ao usar navegadores baseados em Chromium (Chrome, Edge...).",
   "clipboardCopyFailed": "O navegador não permitiu a cópia. Tente novamente.",
   "clipboardCopyFocusLost": "Você saiu do aplicativo antes de a cópia terminar, portanto o navegador não permitiu. Copie novamente e permaneça nesta aba até que o processo seja concluído.",
-  "clipboardPasteUnsupported": "Este navegador não permite que o aplicativo leia a área de transferência. Pressione Ctrl+V (⌘V no Mac) para colar."
+  "clipboardPasteUnsupported": "Este navegador não permite que o aplicativo leia a área de transferência. Pressione Ctrl+V (⌘V no Mac) para colar.",
+  "simulationResultsLost": "Resultados da simulação não estão mais disponíveis",
+  "simulationResultsLostExplain": "Isso pode acontecer quando o espaço é liberado no seu navegador. Execute a simulação novamente para ver os resultados.",
+  "simulationStorageFull": "Espaço insuficiente para os resultados",
+  "simulationStorageFullAction": "Liberar espaço",
+  "simulationStorageFullCallout": "Seu navegador ficou sem espaço de armazenamento",
+  "simulationStorageFullCloseTabs": "Fechar suas outras abas abertas do epanet-js liberaria cerca de {{1}}. Feche-as primeiro e, em seguida, libere espaço aqui.",
+  "simulationStorageFullExplain": "A simulação foi executada com sucesso, mas seus resultados não puderam ser salvos. Libere espaço e execute a simulação novamente.",
+  "simulationStorageFullNothingToFree": "A simulação foi executada com sucesso, mas seus resultados não puderam ser salvos. Libere espaço em disco no seu dispositivo e execute a simulação novamente.",
+  "simulationStorageFullOtherTabs": "Resultados em outras abas abertas ({{1}})",
+  "simulationStorageFullOtherTabsHint": "Essas abas perderão seus resultados de simulação e precisarão executar a simulação novamente.",
+  "simulationStorageFullSavedRuns": "Resultados salvos que não estão na tela nesta aba ({{1}})",
+  "simulationStorageFullSavedRunsHint": "Você precisará executar a simulação novamente para vê-los."
 }

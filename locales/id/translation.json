@@ -2581,5 +2581,17 @@
   "recentNetworksUnsupportedBrowser": "Proyek terbaru hanya tersedia saat menggunakan browser berbasis Chromium (Chrome, Edge...).",
   "clipboardCopyFailed": "Browser tidak mengizinkan penyalinan. Coba lagi.",
   "clipboardCopyFocusLost": "Anda beralih dari aplikasi sebelum penyalinan selesai, sehingga browser tidak mengizinkannya. Salin lagi dan tetap berada di tab ini hingga selesai.",
-  "clipboardPasteUnsupported": "Browser ini tidak mengizinkan aplikasi membaca papan klip. Tekan Ctrl+V (⌘V di Mac) untuk menempelkan sebagai gantinya."
+  "clipboardPasteUnsupported": "Browser ini tidak mengizinkan aplikasi membaca papan klip. Tekan Ctrl+V (⌘V di Mac) untuk menempelkan sebagai gantinya.",
+  "simulationResultsLost": "Hasil simulasi tidak lagi tersedia",
+  "simulationResultsLostExplain": "Ini dapat terjadi saat ruang dikosongkan di browser Anda. Jalankan simulasi lagi untuk melihat hasilnya.",
+  "simulationStorageFull": "Tidak ada cukup ruang untuk hasil",
+  "simulationStorageFullAction": "Kosongkan ruang",
+  "simulationStorageFullCallout": "Browser Anda kehabisan ruang penyimpanan",
+  "simulationStorageFullCloseTabs": "Menutup tab epanet-js Anda yang lain yang terbuka akan mengosongkan sekitar {{1}}. Tutup tab tersebut terlebih dahulu, lalu kosongkan ruang di sini.",
+  "simulationStorageFullExplain": "Simulasi berhasil dijalankan, tetapi hasilnya tidak dapat disimpan. Kosongkan ruang, lalu jalankan simulasi lagi.",
+  "simulationStorageFullNothingToFree": "Simulasi berhasil dijalankan, tetapi hasilnya tidak dapat disimpan. Kosongkan ruang disk pada perangkat Anda, lalu jalankan simulasi lagi.",
+  "simulationStorageFullOtherTabs": "Hasil di tab terbuka lainnya ({{1}})",
+  "simulationStorageFullOtherTabsHint": "Tab tersebut akan kehilangan hasil simulasinya dan harus menjalankan simulasi lagi.",
+  "simulationStorageFullSavedRuns": "Hasil tersimpan tidak ada di layar pada tab ini ({{1}})",
+  "simulationStorageFullSavedRunsHint": "Anda perlu menjalankan simulasi lagi untuk melihatnya."
 }

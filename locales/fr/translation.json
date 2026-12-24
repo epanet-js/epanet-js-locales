@@ -2581,5 +2581,17 @@
   "recentNetworksUnsupportedBrowser": "Les projets récents sont uniquement disponibles lors de l'utilisation de navigateurs basés sur Chromium (Chrome, Edge...).",
   "clipboardCopyFailed": "Le navigateur n'a pas autorisé la copie. Réessayez.",
   "clipboardCopyFocusLost": "Vous avez quitté l'application avant la fin de la copie, le navigateur l'a donc refusée. Copiez à nouveau et restez sur cet onglet jusqu'à ce qu'elle soit terminée.",
-  "clipboardPasteUnsupported": "Ce navigateur ne permet pas à l'application de lire le presse-papiers. Appuyez sur Ctrl+V (⌘V sur Mac) pour coller à la place."
+  "clipboardPasteUnsupported": "Ce navigateur ne permet pas à l'application de lire le presse-papiers. Appuyez sur Ctrl+V (⌘V sur Mac) pour coller à la place.",
+  "simulationResultsLost": "Résultats de simulation non disponibles",
+  "simulationResultsLostExplain": "Cela peut se produire lorsque de l'espace est libéré dans votre navigateur. Relancez la simulation pour voir les résultats.",
+  "simulationStorageFull": "Espace insuffisant pour les résultats",
+  "simulationStorageFullAction": "Libérer de l'espace",
+  "simulationStorageFullCallout": "L'espace de stockage de votre navigateur est saturé",
+  "simulationStorageFullCloseTabs": "Fermer vos autres onglets epanet-js ouverts libérerait environ {{1}}. Fermez-les d'abord, puis libérez de l'espace ici.",
+  "simulationStorageFullExplain": "La simulation s'est déroulée avec succès, mais ses résultats n'ont pas pu être enregistrés. Libérez de l'espace, puis relancez la simulation.",
+  "simulationStorageFullNothingToFree": "La simulation s'est déroulée avec succès, mais ses résultats n'ont pas pu être enregistrés. Libérez de l'espace disque sur votre appareil, puis relancez la simulation.",
+  "simulationStorageFullOtherTabs": "Résultats dans d'autres onglets ouverts ({{1}})",
+  "simulationStorageFullOtherTabsHint": "Ces onglets perdront leurs résultats de simulation et devront relancer la simulation.",
+  "simulationStorageFullSavedRuns": "Résultats enregistrés non affichés dans cet onglet ({{1}})",
+  "simulationStorageFullSavedRunsHint": "Vous devrez relancer la simulation pour les voir."
 }
